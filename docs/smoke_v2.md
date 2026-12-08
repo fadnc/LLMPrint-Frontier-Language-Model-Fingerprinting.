@@ -8,13 +8,13 @@ python scripts/reproduce_v2.py
 python scripts/transfer_v2.py
 python scripts/domain_v2.py
 python scripts/embed_v2.py
-python scripts/train_v2.py lusr
+python scripts/train_v2.py lusr lexical dense
 python scripts/contrastive_v2.py
 python scripts/specialists_v2.py
 python scripts/rerank_v2.py
 python scripts/evaluate_v2.py
-python scripts/robustness_v2.py rerank_combined_geometric_strength3
-python scripts/release_v2.py rerank_combined_geometric_strength3
+python scripts/robustness_v2.py rerank_extended_geometric_strength3
+python scripts/release_v2.py rerank_extended_geometric_strength3
 python scripts/rehearse.py kaggle/submission_v2.ipynb
 python -m pytest
 ```

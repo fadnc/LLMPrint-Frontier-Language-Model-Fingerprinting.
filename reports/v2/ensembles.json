@@ -1,4 +1,25 @@
 {
+  "encoder_lexical_rank": {
+    "components": [
+      "lexical",
+      "lusr"
+    ],
+    "method": "rank"
+  },
+  "encoder_lexical_geometric": {
+    "components": [
+      "lexical",
+      "lusr"
+    ],
+    "method": "geometric"
+  },
+  "encoder_lexical_arithmetic": {
+    "components": [
+      "lexical",
+      "lusr"
+    ],
+    "method": "arithmetic"
+  },
   "encoder_only_rank": {
     "components": [
       "lusr",

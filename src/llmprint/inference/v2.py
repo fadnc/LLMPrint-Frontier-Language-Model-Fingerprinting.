@@ -147,6 +147,7 @@ def write_submission(directory: Path, data_dir: Path, output: Path) -> pd.DataFr
     """Load a release recipe, predict and verify identical Parquet row IDs."""
     test = read_passages(data_dir / "test.csv")
     spec, bundle = load_recipe(directory, data_dir / "train.csv")
+    print(f"Loaded offline recipe {spec['name']}", flush=True)
     start = perf_counter()
     matrix = predict(spec, bundle, test.text.tolist(), directory)
     labels = np.asarray(MODEL_LABELS)[matrix.argmax(axis=1)]

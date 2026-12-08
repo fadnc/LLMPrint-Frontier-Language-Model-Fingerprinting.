@@ -1,0 +1,8 @@
+{
+  "selected": "rerank_extended_geometric_strength3",
+  "reference": "rerank_combined_geometric_strength3",
+  "paired_prompt_bootstrap_ci": [
+    0.015184750186428037,
+    0.03369382048121262
+  ]
+}

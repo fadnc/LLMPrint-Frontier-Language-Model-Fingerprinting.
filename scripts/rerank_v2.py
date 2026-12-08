@@ -29,14 +29,14 @@ def run() -> None:
         *components,
         *(name for name in ("lexical", "contextual") if name in arrays),
     ]
-    arrays["combined_geometric"] = aggregate(
-        [arrays[k] for k in components], "geometric"
-    )
-    arrays["combined_rank"] = aggregate([arrays[k] for k in components], "rank")
+    composition = {"combined_geometric": components, "combined_rank": components}
     if extensions != components:
-        arrays["extended_geometric"] = aggregate(
-            [arrays[k] for k in extensions], "geometric"
-        )
+        composition["extended_geometric"] = extensions
+    if {"lexical", "lusr", "contrastive"}.issubset(arrays):
+        composition["multiview_geometric"] = ["lexical", "lusr", "contrastive"]
+    for name, members in composition.items():
+        method = "rank" if name == "combined_rank" else "geometric"
+        arrays[name] = aggregate([arrays[k] for k in members], method)
     # Rank scores are less sharp and need a power transform before competition.
     arrays["combined_rank"] **= 2
     arrays["combined_rank"] /= arrays["combined_rank"].sum(axis=1, keepdims=True)
@@ -81,11 +81,7 @@ def run() -> None:
                     "fit_seconds": fit_times,
                     "inference_seconds": inference_times,
                     "strength": strength,
-                    "components": components
-                    if name.startswith("combined_")
-                    else extensions
-                    if name == "extended_geometric"
-                    else [name],
+                    "components": composition.get(name, [name]),
                     "method": "geometric" if name.endswith("_geometric") else "rank",
                     "rank_power": 2 if name == "combined_rank" else 1,
                 },

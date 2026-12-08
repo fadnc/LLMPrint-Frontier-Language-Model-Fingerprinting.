@@ -5,7 +5,12 @@ from pathlib import Path
 
 import matplotlib
 import matplotlib.pyplot as plt
+import numpy as np
 import pandas as pd
+
+from llmprint.constants import MODEL_LABELS
+from llmprint.evaluation.smoke import read_oof
+from llmprint.training.v2 import ROOT, load_data
 
 REPORTS = Path("reports/v2")
 matplotlib.use("Agg")
@@ -106,10 +111,12 @@ Frozen LUSR logistic reached {metrics.loc["lusr"].balanced_accuracy:.2%} and its
 ```mermaid
 flowchart LR
     T[Passage text] --> A[Character and word TF-IDF plus stylometry]
+    T --> M[Multiview lexical style classifier]
     T --> B[Frozen LUSR vectors]
     B --> C[Regularized style classifier]
     B --> D[Prompt-blocked contrastive head]
     A --> E[Geometric probability aggregation]
+    M --> E
     C --> E
     D --> E
     T --> G[Text-only topic neighborhood]
@@ -152,14 +159,57 @@ No assumption of a fixed hidden class balance was used. Recovery of topic neighb
     fig.tight_layout()
     fig.savefig(figures / "length_bands.png", dpi=140)
     plt.close(fig)
+    fig, ax = plt.subplots(figsize=(10, 9))
+    fractions = matrix.div(matrix.sum(axis=1), axis=0)
+    heat = ax.imshow(fractions, vmin=0, vmax=1, cmap="Blues")
+    ax.set_xticks(range(len(MODEL_LABELS)), MODEL_LABELS, rotation=90)
+    ax.set_yticks(range(len(MODEL_LABELS)), MODEL_LABELS)
+    ax.set_xlabel("Predicted model")
+    ax.set_ylabel("True model")
+    fig.colorbar(heat, ax=ax, label="Share within true class")
+    fig.tight_layout()
+    fig.savefig(figures / "selected_confusion.png", dpi=140)
+    plt.close(fig)
+    truth, folds = load_data()
+    p, prediction = read_oof(ROOT / "oof_predictions" / f"{name}.csv", truth, folds)
+    confidence = p.max(axis=1)
+    bins = np.minimum((confidence * 10).astype(int), 9)
+    calibration_data = pd.DataFrame(
+        {"bin": bins, "confidence": confidence, "correct": prediction == truth.model}
+    )
+    calibration = calibration_data.groupby("bin").agg(
+        count=("correct", "size"),
+        confidence=("confidence", "mean"),
+        accuracy=("correct", "mean"),
+    )
+    calibration.to_csv(REPORTS / "tables/selected_calibration.csv")
+    fig, ax = plt.subplots(figsize=(5, 5))
+    ax.plot([0, 1], [0, 1], linestyle="--", color="gray")
+    ax.plot(calibration.confidence, calibration.accuracy, marker="o")
+    ax.set_xlabel("Mean predicted confidence")
+    ax.set_ylabel("Observed accuracy")
+    fig.tight_layout()
+    fig.savefig(figures / "selected_calibration.png", dpi=140)
+    plt.close(fig)
     curve = external[external.model.str.startswith("external_linear_balanced_")].copy()
     if not curve.empty:
-        curve["nominal_ratio"] = curve.model.str.rsplit("_", n=1).str[-1].astype(float) / 100
+        curve["nominal_ratio"] = (
+            curve.model.str.rsplit("_", n=1).str[-1].astype(float) / 100
+        )
         curve = curve.sort_values("nominal_ratio")
         fig, ax = plt.subplots(figsize=(7, 4))
-        ax.plot(curve.nominal_ratio, curve.balanced_accuracy, marker="o", label="Class-balanced pool")
-        ax.axhline(metrics.loc["external_official", "balanced_accuracy"], linestyle="--",
-                   color="gray", label="Official-only fit")
+        ax.plot(
+            curve.nominal_ratio,
+            curve.balanced_accuracy,
+            marker="o",
+            label="Class-balanced pool",
+        )
+        ax.axhline(
+            metrics.loc["external_official", "balanced_accuracy"],
+            linestyle="--",
+            color="gray",
+            label="Official-only fit",
+        )
         ax.set_xlabel("Nominal external-to-official training ratio")
         ax.set_ylabel("Official grouped balanced accuracy")
         ax.legend()

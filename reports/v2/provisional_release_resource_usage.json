@@ -1,0 +1,59 @@
+{
+  "recipe": {
+    "components": [
+      "fused",
+      "lusr",
+      "contrastive"
+    ],
+    "method": "geometric",
+    "rerank": true,
+    "strength": 3.0,
+    "rank_power": 1,
+    "name": "rerank_combined_geometric_strength3",
+    "config": {
+      "seed": 42,
+      "threads": 2,
+      "style_iterations": 150,
+      "style_depth": 4,
+      "external_ratios": [
+        0.5,
+        1.0
+      ],
+      "official_weight": 3.0,
+      "models": [
+        "dense",
+        "contextual",
+        "lexical",
+        "external_all",
+        "external_balanced",
+        "external_weighted",
+        "lusr"
+      ]
+    },
+    "contrastive_config": {
+      "seed": 42,
+      "epochs": 25,
+      "batch_prompts": 6,
+      "temperature": 0.15,
+      "contrastive_weight": 0.2
+    },
+    "official_sha256": "40a22ce8d88c5f46feb4637a099db815bef5f713ffe53e89dbe1b7b21de77707",
+    "runtime": {
+      "scikit-learn": "1.7.1",
+      "numpy": "2.3.5",
+      "scipy": "1.18.0",
+      "joblib": "1.5.1"
+    }
+  },
+  "fit_seconds": 244.10066490000463,
+  "example_rows": 3,
+  "benchmark_rows": 4000,
+  "benchmark_seconds": 182.79595229998813,
+  "archive_bytes": 487491831,
+  "model_bytes": 17227665,
+  "model_sha256": "1f1de36294d4d43844a426e1e6d8d4067baebfeb5138c0ee6602ce9974fe3e83",
+  "build_and_benchmark_peak_working_set_bytes_observed": 1409429504,
+  "lusr_4000_peak_cuda_allocated_bytes": 327487488,
+  "lusr_4000_encoding_seconds": 82.87,
+  "sha256_of_release_bundle_verified": true
+}

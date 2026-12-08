@@ -3,13 +3,14 @@
     "components": [
       "fused",
       "lusr",
-      "contrastive"
+      "contrastive",
+      "lexical"
     ],
     "method": "geometric",
     "rerank": true,
     "strength": 3.0,
     "rank_power": 1,
-    "name": "rerank_combined_geometric_strength3",
+    "name": "rerank_extended_geometric_strength3",
     "config": {
       "seed": 42,
       "threads": 2,
@@ -45,15 +46,15 @@
       "joblib": "1.5.1"
     }
   },
-  "fit_seconds": 244.10066490000463,
+  "fit_seconds": 396.36298279999755,
   "example_rows": 3,
   "benchmark_rows": 4000,
-  "benchmark_seconds": 182.79595229998813,
-  "archive_bytes": 487491831,
-  "model_bytes": 17227665,
-  "model_sha256": "1f1de36294d4d43844a426e1e6d8d4067baebfeb5138c0ee6602ce9974fe3e83",
-  "build_and_benchmark_peak_working_set_bytes_observed": 1409429504,
+  "benchmark_seconds": 156.19985130001442,
+  "archive_bytes": 507004684,
+  "model_bytes": 36738365,
+  "model_sha256": "09c7a8291979731219df63cf2f9c853697bd3ad01ff5b3e570a1991eb165b53b",
+  "build_and_benchmark_peak_working_set_bytes_observed": 2259025920,
   "lusr_4000_peak_cuda_allocated_bytes": 327487488,
-  "lusr_4000_encoding_seconds": 82.87,
+  "lusr_4000_encoding_seconds": 85.49,
   "sha256_of_release_bundle_verified": true
 }
