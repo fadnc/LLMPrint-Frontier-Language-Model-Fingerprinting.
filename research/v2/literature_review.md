@@ -1,0 +1,6 @@
+# Style representation research
+
+- **Learning Universal Authorship Representations**, Rivera-Soto et al., EMNLP 2021. Cross-domain transfer depends on training data and the invariance induced by episode construction. This motivates cross-prompt positives and same-prompt negatives. [Paper](https://aclanthology.org/2021.emnlp-main.70/)
+- **Same Author or Just Same Topic? Towards Content-Independent Style Representations**, Wegmann, Schraagen and Nguyen, 2022. Conversation-controlled triplets improve the content independence of the learned representation in the paper’s tests. [Paper](https://aclanthology.org/2022.repl4nlp-1.26/)
+- **Unsupervised Style Representation Learning for AI-Text Detection via Paraphrase Inversion**, Rivera-Soto et al., 2026. The encoder is trained to recover surface characteristics of an original post given a paraphrase and a separate frozen semantic embedding. The paper reports human versus machine detection and verification results. Fine-grained 18-model attribution is our transfer question. [Paper](https://arxiv.org/abs/2606.10099)
+- The public competition implementation shows a testable topic-context method specific to this contest. This motivates evaluating precision of text-inferred neighbors with official validation prompt IDs only as retrospective diagnostics. [Repository](https://github.com/jerrythomas/name-that-llm)

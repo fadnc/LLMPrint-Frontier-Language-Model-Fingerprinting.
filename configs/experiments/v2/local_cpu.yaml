@@ -1,0 +1,7 @@
+seed: 42
+threads: 2
+style_iterations: 150
+style_depth: 4
+external_ratios: [0.5, 1.0]
+official_weight: 3.0
+models: [dense, contextual, lexical, external_all, external_balanced, external_weighted, lusr]

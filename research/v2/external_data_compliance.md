@@ -1,0 +1,7 @@
+# External input compliance
+
+Kaggle's overview explicitly allows freely and publicly available external data and pretrained models. The public rules route did not expose readable rule text during this run. The official Data page reports CC BY-SA 4.0. No model or collection was approved merely because it was locally present. [Competition overview](https://www.kaggle.com/competitions/name-that-llm/overview/description) · [Rules route](https://www.kaggle.com/competitions/name-that-llm/rules)
+
+The credential-free Kaggle metadata endpoint confirmed public dataset ID 14129793 and CC BY 4.0. The canonical public train.csv was byte-identical to the local copy. Credit Kaggle publisher **alisheryusufov** and carry forward [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) and the accompanying WordNet notice if packaging any derived artifact that includes the external corpus. Harmonization adds provenance, normalizes only exact evidenced serving aliases, and excludes risky ancestries and unresolved versions. [Public metadata](https://www.kaggle.com/api/v1/datasets/view/alisheryusufov/name-that-llm-13k-api-responses-with-provenance)
+
+The Claude collection documents API generations and claims CC0 in its local README. Public distribution of this exact collection could not be independently established. It remains quarantined, including all 3,857 known prompt replays. Its collection pilot also calibrated generation settings on a subset of official training prompts.

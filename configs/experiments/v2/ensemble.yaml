@@ -1,0 +1,3 @@
+components: [fused, contextual, lexical, lusr]
+aggregation: [rank, geometric, arithmetic]
+selection_note: Exploratory same-fold comparison with paired prompt-bootstrap intervals

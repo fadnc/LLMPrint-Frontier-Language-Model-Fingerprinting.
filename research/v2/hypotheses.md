@@ -1,0 +1,3 @@
+# Prespecified V2 hypotheses
+
+Same-topic passage neighborhoods can reduce topic variance in stylometric features. This uses only unlabeled text at prediction time and does not assume fixed model counts. Public external passages with native, matching model IDs may improve under subject-matter shift, but source-specific style and corpus imbalance can hurt. Evaluate ratios and official emphasis against an identical official-only estimator. A frozen style-trained encoder should outperform the semantic MiniLM baseline. Test its complementarity with the lexical baseline and the contextual classifier on the original five grouped folds.

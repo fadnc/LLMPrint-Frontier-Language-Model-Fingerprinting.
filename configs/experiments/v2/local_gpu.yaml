@@ -1,0 +1,4 @@
+checkpoint: artifacts/v2/embeddings/lusr
+revision: ab7852825ad1be40112bbfdaf1f9e2315a1727b7
+max_length: 256
+batch_size: 12

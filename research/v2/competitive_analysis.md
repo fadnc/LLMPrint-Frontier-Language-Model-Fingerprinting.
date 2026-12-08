@@ -1,0 +1,5 @@
+# Public competitive methods
+
+Kaggle documents 18-model attribution, unseen test prompts, balanced accuracy, offline notebooks and freely/publicly available external inputs. The V1 public result of 34.80% and the 80–83.1% leaders are historical observations supplied in the project brief. This sprint used no leaderboard queries for selection. [Competition overview](https://www.kaggle.com/competitions/name-that-llm/overview/description) · [Official data description](https://www.kaggle.com/competitions/name-that-llm/data)
+
+A public competition repository describes multiview stylistic features, text-only prompt clustering, group centering, and joint assignment. Its ideas motivate batch-local text similarity and continuous candidate penalties here. This implementation uses no known prompt IDs at prediction time, preserves all candidate labels for each passage, and sets no required class counts. The public repository is evidence of a disclosed method, with no independently verified score attached to it here. [Public repository](https://github.com/jerrythomas/name-that-llm)
