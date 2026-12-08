@@ -1,0 +1,364 @@
+{
+  "branch": "smoke-v2",
+  "v1_tag": "v0.1-kaggle-0348",
+  "selected": "rerank_extended_geometric_strength3",
+  "source_revision": "45efcc4c834b73d2db7d248f0fa27b9ffa6b0101",
+  "status": "local_package_verified",
+  "checks": {
+    "cli_parquet": true,
+    "kaggle_zip": true,
+    "executed_submission_notebook": true,
+    "sklearn_161_refit": true,
+    "fixed_word_style_baseline": true,
+    "research_gpu_pilot": true
+  },
+  "completed_experiments": {
+    "rerank_extended_geometric_strength3": {
+      "components": [
+        "fused",
+        "lusr",
+        "contrastive",
+        "lexical"
+      ],
+      "method": "geometric",
+      "strength": 3.0
+    },
+    "rerank_extended_geometric_strength2": {
+      "components": [
+        "fused",
+        "lusr",
+        "contrastive",
+        "lexical"
+      ],
+      "method": "geometric",
+      "strength": 2.0
+    },
+    "rerank_extended_geometric": {
+      "components": [
+        "fused",
+        "lusr",
+        "contrastive",
+        "lexical"
+      ],
+      "method": "geometric",
+      "strength": 1.2
+    },
+    "rerank_combined_geometric_strength3": {
+      "components": [
+        "fused",
+        "lusr",
+        "contrastive"
+      ],
+      "method": "geometric",
+      "strength": 3.0
+    },
+    "rerank_multiview_geometric_strength3": {
+      "components": [
+        "lexical",
+        "lusr",
+        "contrastive"
+      ],
+      "method": "geometric",
+      "strength": 3.0
+    },
+    "rerank_combined_geometric_strength2": {
+      "components": [
+        "fused",
+        "lusr",
+        "contrastive"
+      ],
+      "method": "geometric",
+      "strength": 2.0
+    },
+    "rerank_multiview_geometric_strength2": {
+      "components": [
+        "lexical",
+        "lusr",
+        "contrastive"
+      ],
+      "method": "geometric",
+      "strength": 2.0
+    },
+    "rerank_combined_rank": {
+      "components": [
+        "fused",
+        "lusr",
+        "contrastive"
+      ],
+      "method": "rank",
+      "strength": 1.2
+    },
+    "rerank_combined_geometric": {
+      "components": [
+        "fused",
+        "lusr",
+        "contrastive"
+      ],
+      "method": "geometric",
+      "strength": 1.2
+    },
+    "rerank_multiview_geometric": {
+      "components": [
+        "lexical",
+        "lusr",
+        "contrastive"
+      ],
+      "method": "geometric",
+      "strength": 1.2
+    },
+    "rerank_lexical": {
+      "components": [
+        "lexical"
+      ],
+      "method": "rank",
+      "strength": 1.2
+    },
+    "rerank_lexical_strength2": {
+      "components": [
+        "lexical"
+      ],
+      "method": "rank",
+      "strength": 2.0
+    },
+    "rerank_combined_rank_strength2": {
+      "components": [
+        "fused",
+        "lusr",
+        "contrastive"
+      ],
+      "method": "rank",
+      "strength": 2.0
+    },
+    "rerank_lexical_strength3": {
+      "components": [
+        "lexical"
+      ],
+      "method": "rank",
+      "strength": 3.0
+    },
+    "encoder_lexical_geometric": {},
+    "lexical_style_encoder_geometric": {},
+    "provider_specialists": {
+      "specialist_weight": 0.35
+    },
+    "encoder_lexical_arithmetic": {},
+    "lexical_style_encoder_rank": {},
+    "encoder_lexical_rank": {},
+    "rerank_fused_strength2": {
+      "components": [
+        "fused"
+      ],
+      "method": "rank",
+      "strength": 2.0
+    },
+    "rerank_fused": {
+      "components": [
+        "fused"
+      ],
+      "method": "rank",
+      "strength": 1.2
+    },
+    "rerank_fused_strength3": {
+      "components": [
+        "fused"
+      ],
+      "method": "rank",
+      "strength": 3.0
+    },
+    "rerank_combined_rank_strength3": {
+      "components": [
+        "fused",
+        "lusr",
+        "contrastive"
+      ],
+      "method": "rank",
+      "strength": 3.0
+    },
+    "rerank_contrastive_strength3": {
+      "components": [
+        "contrastive"
+      ],
+      "method": "rank",
+      "strength": 3.0
+    },
+    "rerank_contrastive_strength2": {
+      "components": [
+        "contrastive"
+      ],
+      "method": "rank",
+      "strength": 2.0
+    },
+    "lexical_style_encoder_arithmetic": {},
+    "lexical": {
+      "run_id": "lexical-84aaed76cce2-official",
+      "config": {
+        "seed": 42,
+        "threads": 2,
+        "style_iterations": 150,
+        "style_depth": 4,
+        "external_ratios": [
+          0.5,
+          1.0
+        ],
+        "official_weight": 3.0,
+        "models": [
+          "dense",
+          "contextual",
+          "lexical",
+          "external_all",
+          "external_balanced",
+          "external_weighted",
+          "lusr"
+        ]
+      }
+    },
+    "rerank_contrastive": {
+      "components": [
+        "contrastive"
+      ],
+      "method": "rank",
+      "strength": 1.2
+    },
+    "encoder_only_geometric": {},
+    "encoder_only_rank": {},
+    "encoder_only_arithmetic": {},
+    "contrastive": {
+      "config": {
+        "seed": 42,
+        "epochs": 25,
+        "batch_prompts": 6,
+        "temperature": 0.15,
+        "contrastive_weight": 0.2
+      }
+    },
+    "frozen_mlp": {
+      "config": {
+        "seed": 42,
+        "epochs": 25,
+        "batch_prompts": 6,
+        "temperature": 0.15,
+        "contrastive_weight": 0.2
+      }
+    },
+    "rerank_lusr": {
+      "components": [
+        "lusr"
+      ],
+      "method": "rank",
+      "strength": 1.2
+    },
+    "fused": {},
+    "rerank_lusr_strength2": {
+      "components": [
+        "lusr"
+      ],
+      "method": "rank",
+      "strength": 2.0
+    },
+    "lusr": {
+      "run_id": "lusr-e04cd9b439d4-3c292ce5",
+      "config": {
+        "seed": 42,
+        "threads": 4,
+        "style_iterations": 420,
+        "style_depth": 5,
+        "external_ratios": [
+          0.5,
+          1.0
+        ],
+        "official_weight": 3.0,
+        "models": [
+          "dense",
+          "contextual",
+          "lexical",
+          "external_all",
+          "external_balanced",
+          "external_weighted",
+          "lusr"
+        ]
+      }
+    },
+    "rerank_lusr_strength3": {
+      "components": [
+        "lusr"
+      ],
+      "method": "rank",
+      "strength": 3.0
+    },
+    "dense": {
+      "run_id": "dense-d1d1daa20cda-official",
+      "config": {
+        "seed": 42,
+        "threads": 2,
+        "style_iterations": 150,
+        "style_depth": 4,
+        "external_ratios": [
+          0.5,
+          1.0
+        ],
+        "official_weight": 3.0,
+        "models": [
+          "dense",
+          "contextual",
+          "lexical",
+          "external_all",
+          "external_balanced",
+          "external_weighted",
+          "lusr"
+        ]
+      }
+    },
+    "external_official": {
+      "external_rows": 0,
+      "official_weight": 1.0
+    },
+    "external_linear_weighted": {
+      "external_rows": 1888,
+      "official_weight": 3.0
+    },
+    "external_linear_balanced_25": {
+      "external_rows": 474,
+      "official_weight": 1.0
+    },
+    "external_linear_balanced_100": {
+      "external_rows": 1888,
+      "official_weight": 1.0
+    },
+    "external_linear_balanced_50": {
+      "external_rows": 943,
+      "official_weight": 1.0
+    },
+    "external_linear_all": {
+      "external_rows": 7014,
+      "official_weight": 1.0
+    },
+    "external_linear_quality": {
+      "external_rows": 6447,
+      "official_weight": 1.0
+    }
+  },
+  "failed_attempts": [
+    {
+      "name": "high_concurrency_inventory_restart",
+      "reason": "Windows memory allocation failure during CSV inventory",
+      "resolution": "Reduced concurrent CPU model loads and reran audit successfully"
+    },
+    {
+      "name": "initial_catboost_profile",
+      "reason": "Stopped overlapping high-capacity runs to restore available memory",
+      "resolution": "Reduced tree depth and iteration budget for bounded official comparison; used matched linear transfer study"
+    }
+  ],
+  "skipped_or_pending": {
+    "scoring_image": "No authenticated scoring run, publication or submission",
+    "external_claude": "Exact public distribution not verified; all 24153 rows quarantined",
+    "external_pretraining_and_auxiliary_supervision": "Deferred after negative transfer and limited exact eligible class coverage",
+    "luar_mud_and_cisr": "Tested pinned LUSR; CISR redistribution terms were unverified",
+    "transformer_full_cv": "Single-fold tail-layer score below frozen head",
+    "byte_cnn_pos_and_likelihood": "Lower priority than tested style encoder and robust batch correction",
+    "independent_topic_holdout": "No independently sourced benchmark or genuine untouched prompt holdout",
+    "cross_fitted_stacking": "Fold-safe component outputs and fixed blend comparisons available; no nested stacking evaluated",
+    "catboost_transfer_grid": "Bounded official-only dense confirmation and seven common-estimator transfer trials cover the source question",
+    "contextual_dense_classifier": "One-fold linear pilot scored 25.19% after a 212-second fit; broader contextual dense CV was stopped under resource contention"
+  }
+}
