@@ -1,0 +1,9 @@
+train_filename: train.csv
+test_filename: test.csv
+sample_submission_filename: sample_submission.parquet
+text_column: text
+target_column: model
+group_column: prompt_id
+id_column: id
+expected_classes: 18
+kaggle_input_dir: /kaggle/input/name-that-llm

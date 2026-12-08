@@ -1,0 +1,16 @@
+project_name: LLMPrint
+seed: 42
+paths:
+  raw: data/raw
+  interim: data/interim
+  processed: data/processed
+  external: data/external
+  splits: data/splits
+  artifacts: artifacts
+logging:
+  level: INFO
+  format: "%(asctime)s %(levelname)s %(name)s: %(message)s"
+device: auto
+experiment_tracking:
+  backend: csv
+  registry: experiments/registry.csv
