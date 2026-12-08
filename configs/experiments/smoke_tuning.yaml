@@ -1,0 +1,4 @@
+seed: 42
+data_dir: data/raw
+threads: 2
+word_c: [0.5, 4.0, 12.0]

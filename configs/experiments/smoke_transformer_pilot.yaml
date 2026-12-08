@@ -1,0 +1,12 @@
+seed: 42
+data_dir: data/raw
+outer_fold: 0
+pilot_training_prompts: 30
+max_length: 160
+batch_size: 8
+accumulation_steps: 2
+epochs: 2
+learning_rate: 0.00003
+weight_decay: 0.01
+patience: 1
+dropout: 0.1

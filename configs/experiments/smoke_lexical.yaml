@@ -1,0 +1,4 @@
+seed: 42
+data_dir: data/raw
+models: [word_trigram, fused, char_boundary]
+threads: 2

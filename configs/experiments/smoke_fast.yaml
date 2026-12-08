@@ -1,0 +1,4 @@
+seed: 42
+data_dir: data/raw
+models: [uniform, majority, length, character, svm, word, combined, style, trees]
+threads: 4

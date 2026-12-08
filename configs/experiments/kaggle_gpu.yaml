@@ -1,0 +1,4 @@
+seed: 42
+data_dir: /kaggle/input/competitions/name-that-llm
+models: [character, word, fused, catboost]
+threads: 4

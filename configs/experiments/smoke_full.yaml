@@ -1,0 +1,4 @@
+seed: 42
+data_dir: data/raw
+models: [character_wide, char_boundary, word_trigram, fused, punctuation, structure, function, style_no_length, style_no_punctuation, style_no_format, catboost, hierarchy]
+threads: 4

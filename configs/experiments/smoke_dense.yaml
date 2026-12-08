@@ -1,0 +1,4 @@
+seed: 42
+data_dir: data/raw
+models: [word, style, trees, style_c_low, style_no_length, style_no_punctuation, style_no_format, hierarchy, function, punctuation, structure, catboost]
+threads: 2
