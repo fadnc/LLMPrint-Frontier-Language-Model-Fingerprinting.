@@ -20,9 +20,17 @@ def memory() -> int | None:
 
         class Counters(ctypes.Structure):
             _fields_ = [("size", ctypes.c_ulong), ("faults", ctypes.c_ulong)] + [
-                (name, ctypes.c_size_t) for name in
-                ("peak", "current", "peak_paged", "paged", "peak_nonpaged",
-                 "nonpaged", "pagefile", "peak_pagefile")
+                (name, ctypes.c_size_t)
+                for name in (
+                    "peak",
+                    "current",
+                    "peak_paged",
+                    "paged",
+                    "peak_nonpaged",
+                    "nonpaged",
+                    "pagefile",
+                    "peak_pagefile",
+                )
             ]
 
         counters = Counters()
@@ -30,7 +38,9 @@ def memory() -> int | None:
         ctypes.windll.kernel32.GetCurrentProcess.restype = ctypes.c_void_p
         handle = ctypes.windll.kernel32.GetCurrentProcess()
         if ctypes.windll.psapi.GetProcessMemoryInfo(
-            ctypes.c_void_p(handle), ctypes.byref(counters), counters.size,
+            ctypes.c_void_p(handle),
+            ctypes.byref(counters),
+            counters.size,
         ):
             return counters.peak
         return None
@@ -54,16 +64,32 @@ def main() -> None:
     if len(predictions) != len(texts):
         raise RuntimeError("Incomplete inference benchmark")
     report = {
-        "python": platform.python_version(), "platform": platform.platform(),
-        "logical_cores": os.cpu_count(), "disk_free_bytes": shutil.disk_usage(".").free,
-        "packages": {name: version(name) for name in (
-            "numpy", "pandas", "scipy", "scikit-learn", "pyarrow", "joblib",
-        )}, "inference_rows": len(texts), "batch_size": 128, "inference_seconds": elapsed,
-        "model_load_seconds": load_seconds, "process_peak_rss_bytes": memory(),
+        "python": platform.python_version(),
+        "platform": platform.platform(),
+        "logical_cores": os.cpu_count(),
+        "disk_free_bytes": shutil.disk_usage(".").free,
+        "packages": {
+            name: version(name)
+            for name in (
+                "numpy",
+                "pandas",
+                "scipy",
+                "scikit-learn",
+                "pyarrow",
+                "joblib",
+            )
+        },
+        "inference_rows": len(texts),
+        "batch_size": 128,
+        "inference_seconds": elapsed,
+        "model_load_seconds": load_seconds,
+        "process_peak_rss_bytes": memory(),
         "artifact_bytes": path.stat().st_size,
         "artifact_sha256": hashlib.sha256(path.read_bytes()).hexdigest(),
     }
-    Path("reports/smoke_resource_usage.json").write_text(json.dumps(report, indent=2), encoding="utf-8")
+    Path("reports/smoke_resource_usage.json").write_text(
+        json.dumps(report, indent=2), encoding="utf-8"
+    )
     print(json.dumps(report, indent=2))
 
 

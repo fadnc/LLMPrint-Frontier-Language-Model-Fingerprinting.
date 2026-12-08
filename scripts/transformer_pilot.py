@@ -14,8 +14,11 @@ from sklearn.metrics import balanced_accuracy_score, classification_report, f1_s
 from sklearn.model_selection import StratifiedGroupKFold
 from torch.utils.data import DataLoader
 from transformers import (
-    AutoModelForSequenceClassification, AutoTokenizer, DataCollatorWithPadding,
-    get_linear_schedule_with_warmup, set_seed,
+    AutoModelForSequenceClassification,
+    AutoTokenizer,
+    DataCollatorWithPadding,
+    get_linear_schedule_with_warmup,
+    set_seed,
 )
 
 from llmprint.constants import MODEL_LABELS
@@ -35,7 +38,9 @@ def run(config_path: Path) -> None:
     outer = grouped_folds(data, cfg["seed"]) == cfg["outer_fold"]
     development, test = data.loc[~outer], data.loc[outer]
     split = StratifiedGroupKFold(4, shuffle=True, random_state=cfg["seed"])
-    fit, validation = next(split.split(development, development.model, development.prompt_id))
+    fit, validation = next(
+        split.split(development, development.model, development.prompt_id)
+    )
     train, dev = development.iloc[fit], development.iloc[validation]
     candidates = sorted(train.prompt_id.unique())
     rng = np.random.default_rng(cfg["seed"])
@@ -48,28 +53,45 @@ def run(config_path: Path) -> None:
     checkpoint = snapshot_path()
     tokenizer = AutoTokenizer.from_pretrained(checkpoint, local_files_only=True)
     lengths = tokenizer(train.text.tolist(), truncation=False)["input_ids"]
-    length_stats = np.quantile([len(row) for row in lengths], [0.5, 0.9, 0.95, 1]).tolist()
+    length_stats = np.quantile(
+        [len(row) for row in lengths], [0.5, 0.9, 0.95, 1]
+    ).tolist()
     collator = DataCollatorWithPadding(tokenizer, pad_to_multiple_of=8)
 
     def loader(frame: pd.DataFrame, shuffle: bool = False) -> DataLoader:
-        tokens = tokenizer(frame.text.tolist(), truncation=True, max_length=cfg["max_length"])
+        tokens = tokenizer(
+            frame.text.tolist(), truncation=True, max_length=cfg["max_length"]
+        )
         examples = [
             {**{k: v[i] for k, v in tokens.items()}, "labels": label_order.index(label)}
             for i, label in enumerate(frame.model)
         ]
-        return DataLoader(examples, batch_size=cfg["batch_size"], shuffle=shuffle, collate_fn=collator)
+        return DataLoader(
+            examples, batch_size=cfg["batch_size"], shuffle=shuffle, collate_fn=collator
+        )
 
     model = AutoModelForSequenceClassification.from_pretrained(
-        checkpoint, local_files_only=True, num_labels=len(label_order),
-        id2label=dict(enumerate(label_order)), label2id={code: i for i, code in enumerate(label_order)},
+        checkpoint,
+        local_files_only=True,
+        num_labels=len(label_order),
+        id2label=dict(enumerate(label_order)),
+        label2id={code: i for i, code in enumerate(label_order)},
         classifier_dropout=cfg["dropout"],
     ).to("cuda")
-    train_batches, dev_batches, test_batches = loader(train, True), loader(dev), loader(test)
+    train_batches, dev_batches, test_batches = (
+        loader(train, True),
+        loader(dev),
+        loader(test),
+    )
     optimizer = torch.optim.AdamW(
-        model.parameters(), lr=cfg["learning_rate"], weight_decay=cfg["weight_decay"],
+        model.parameters(),
+        lr=cfg["learning_rate"],
+        weight_decay=cfg["weight_decay"],
     )
     steps = math.ceil(len(train_batches) / cfg["accumulation_steps"]) * cfg["epochs"]
-    scheduler = get_linear_schedule_with_warmup(optimizer, max(1, int(0.1 * steps)), steps)
+    scheduler = get_linear_schedule_with_warmup(
+        optimizer, max(1, int(0.1 * steps)), steps
+    )
     scaler = torch.amp.GradScaler("cuda")
     output = Path("artifacts/checkpoints/smoke_transformer_pilot")
     output.mkdir(parents=True, exist_ok=True)
@@ -85,7 +107,9 @@ def run(config_path: Path) -> None:
         for batch in batches:
             targets.extend(batch.pop("labels").numpy())
             with torch.autocast("cuda", dtype=torch.float16):
-                logits = model(**{key: value.to("cuda") for key, value in batch.items()}).logits
+                logits = model(
+                    **{key: value.to("cuda") for key, value in batch.items()}
+                ).logits
             probabilities.extend(logits.float().softmax(dim=1).cpu().numpy())
         return np.asarray(targets), np.asarray(probabilities)
 
@@ -113,8 +137,13 @@ def run(config_path: Path) -> None:
                 optimizer.zero_grad()
         y, p = evaluate(dev_batches)
         score = balanced_accuracy_score(y, p.argmax(axis=1))
-        history.append({"epoch": epoch + 1, "loss": float(np.mean(losses)),
-                        "inner_balanced_accuracy": score})
+        history.append(
+            {
+                "epoch": epoch + 1,
+                "loss": float(np.mean(losses)),
+                "inner_balanced_accuracy": score,
+            }
+        )
         print(history[-1], flush=True)
         if score > best:
             stale = 0
@@ -125,31 +154,49 @@ def run(config_path: Path) -> None:
             stale += 1
             if stale >= cfg["patience"]:
                 break
-    model = AutoModelForSequenceClassification.from_pretrained(output, local_files_only=True).to("cuda")
+    model = AutoModelForSequenceClassification.from_pretrained(
+        output, local_files_only=True
+    ).to("cuda")
     y, p = evaluate(test_batches)
     pred = p.argmax(axis=1)
     metrics = {
-        "pretrained": MODEL_ID, "revision": REVISION, "config": cfg, "history": history,
-        "train_rows": len(train), "inner_validation_rows": len(dev), "outer_validation_rows": len(test),
-        "token_length_quantiles": length_stats, "elapsed_seconds": perf_counter() - started,
+        "pretrained": MODEL_ID,
+        "revision": REVISION,
+        "config": cfg,
+        "history": history,
+        "train_rows": len(train),
+        "inner_validation_rows": len(dev),
+        "outer_validation_rows": len(test),
+        "token_length_quantiles": length_stats,
+        "elapsed_seconds": perf_counter() - started,
         "cuda_peak_allocated_bytes": torch.cuda.max_memory_allocated(),
         "outer_balanced_accuracy": balanced_accuracy_score(y, pred),
         "outer_macro_f1": f1_score(y, pred, average="macro", zero_division=0),
         "outer_classification": classification_report(
-            y, pred, labels=list(range(len(label_order))), target_names=label_order,
-            output_dict=True, zero_division=0,
+            y,
+            pred,
+            labels=list(range(len(label_order))),
+            target_names=label_order,
+            output_dict=True,
+            zero_division=0,
         ),
     }
     pd.DataFrame(p, columns=label_order).assign(id=test.id.to_numpy()).to_csv(
-        "artifacts/oof_predictions/transformer_pilot_outer_fold.csv", index=False,
+        "artifacts/oof_predictions/transformer_pilot_outer_fold.csv",
+        index=False,
     )
     Path("reports/smoke_transformer_pilot.json").write_text(
-        json.dumps(metrics, indent=2), encoding="utf-8",
+        json.dumps(metrics, indent=2),
+        encoding="utf-8",
     )
     print(f"Outer pilot balanced accuracy {metrics['outer_balanced_accuracy']:.4f}")
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--config", type=Path, default=Path("configs/experiments/smoke_transformer_pilot.yaml"))
+    parser.add_argument(
+        "--config",
+        type=Path,
+        default=Path("configs/experiments/smoke_transformer_pilot.yaml"),
+    )
     run(parser.parse_args().config)

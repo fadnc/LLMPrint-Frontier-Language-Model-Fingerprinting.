@@ -26,13 +26,32 @@ def explore(data_dir: Path, reports: Path = Path("reports")) -> pd.DataFrame:
     tables.mkdir(parents=True, exist_ok=True)
     figures.mkdir(parents=True, exist_ok=True)
     selected = [
-        "length_words", "word_mean", "sentence_mean", "sentence_std", "lexical_diversity",
-        "word_entropy", "char_entropy", "contraction_rate", "rough_readability",
-        "punct_—", "punct_-", "punct_:", "punct_;", "punct_(", "format_newlines",
-        "format_heading", "format_bold", "format_bullet", "format_code",
+        "length_words",
+        "word_mean",
+        "sentence_mean",
+        "sentence_std",
+        "lexical_diversity",
+        "word_entropy",
+        "char_entropy",
+        "contraction_rate",
+        "rough_readability",
+        "punct_—",
+        "punct_-",
+        "punct_:",
+        "punct_;",
+        "punct_(",
+        "format_newlines",
+        "format_heading",
+        "format_bold",
+        "format_bullet",
+        "format_code",
     ]
-    values.groupby(frame.model).agg(["mean", "std"]).to_csv(tables / "eda_model_features.csv")
-    values.groupby(frame.provider).agg(["mean", "std"]).to_csv(tables / "eda_provider_features.csv")
+    values.groupby(frame.model).agg(["mean", "std"]).to_csv(
+        tables / "eda_model_features.csv"
+    )
+    values.groupby(frame.provider).agg(["mean", "std"]).to_csv(
+        tables / "eda_provider_features.csv"
+    )
     values[selected].corr().to_csv(tables / "eda_feature_correlations.csv")
 
     # Remove prompt means, then adjust for prompt-centered log passage length.
@@ -68,18 +87,24 @@ def explore(data_dir: Path, reports: Path = Path("reports")) -> pd.DataFrame:
     adjusted[order] = np.minimum.accumulate(
         (p_values[order] * len(order) / np.arange(1, len(order) + 1))[::-1]
     )[::-1].clip(max=1)
-    total = (matrix ** 2).sum(axis=0)
+    total = (matrix**2).sum(axis=0)
     eta = np.divide(observed, total, out=np.zeros_like(total), where=total > 0)
-    tests = pd.DataFrame({
-        "feature": measured.columns, "prompt_length_adjusted_eta_squared": eta,
-        "permutation_p": p_values, "bh_q": adjusted,
-    }).sort_values("prompt_length_adjusted_eta_squared", ascending=False)
+    tests = pd.DataFrame(
+        {
+            "feature": measured.columns,
+            "prompt_length_adjusted_eta_squared": eta,
+            "permutation_p": p_values,
+            "bh_q": adjusted,
+        }
+    ).sort_values("prompt_length_adjusted_eta_squared", ascending=False)
     tests.to_csv(tables / "eda_prompt_adjusted.csv", index=False)
 
     plot_data = frame[["model", "provider"]].join(values[selected])
     pca = PCA(2, random_state=42)
     components = pca.fit_transform(StandardScaler().fit_transform(values[selected]))
-    pca_frame = plot_data[["model", "provider"]].assign(PC1=components[:, 0], PC2=components[:, 1])
+    pca_frame = plot_data[["model", "provider"]].assign(
+        PC1=components[:, 0], PC2=components[:, 1]
+    )
     pca_frame.to_csv(tables / "eda_pca.csv", index=False)
     sns.set_theme(style="whitegrid")
 
@@ -92,8 +117,11 @@ def explore(data_dir: Path, reports: Path = Path("reports")) -> pd.DataFrame:
     sns.countplot(data=frame, y="model", order=MODEL_LABELS)
     save("class_distribution")
     plt.figure(figsize=(13, 7))
-    sns.heatmap(pd.crosstab(frame.prompt_id, frame.model).loc[:, list(MODEL_LABELS)],
-                yticklabels=False, cbar=False)
+    sns.heatmap(
+        pd.crosstab(frame.prompt_id, frame.model).loc[:, list(MODEL_LABELS)],
+        yticklabels=False,
+        cbar=False,
+    )
     save("prompt_model_coverage")
     plt.figure(figsize=(10, 7))
     sns.boxplot(data=plot_data, x="length_words", y="model", order=MODEL_LABELS)
@@ -119,7 +147,8 @@ def explore(data_dir: Path, reports: Path = Path("reports")) -> pd.DataFrame:
         "# Stylometric exploration\n\nStrongest prompt- and length-adjusted associations\n\n"
         + "\n".join(
             f"- `{row.feature}` — η² {row.prompt_length_adjusted_eta_squared:.3f}, "
-            f"BH q {row.bh_q:.3f}" for row in tests.head(8).itertuples()
+            f"BH q {row.bh_q:.3f}"
+            for row in tests.head(8).itertuples()
         )
         + f"\n\nThe first two descriptive PCA components explain "
         f"{pca.explained_variance_ratio_.sum():.1%} of selected standardized feature variance. "

@@ -26,14 +26,17 @@ def snapshot_path() -> Path:
 @lru_cache(maxsize=1)
 def encoder():
     """Load frozen MiniLM from local weights."""
-    from sentence_transformers import SentenceTransformer
     import torch
+    from sentence_transformers import SentenceTransformer
 
     snapshot = snapshot_path()
     device = "cuda" if torch.cuda.is_available() else "cpu"
     model = SentenceTransformer(str(snapshot), device=device)
-    print(f"Using {MODEL_ID}@{REVISION} on {device} with sentence-transformers "
-          f"{version('sentence-transformers')}", flush=True)
+    print(
+        f"Using {MODEL_ID}@{REVISION} on {device} with sentence-transformers "
+        f"{version('sentence-transformers')}",
+        flush=True,
+    )
     return model
 
 
@@ -43,7 +46,10 @@ def frozen_embeddings(texts) -> np.ndarray:
     if missing:
         model = encoder()
         encoded = model.encode(
-            missing, batch_size=16, normalize_embeddings=True, show_progress_bar=False,
+            missing,
+            batch_size=16,
+            normalize_embeddings=True,
+            show_progress_bar=False,
         )
         _CACHE.update(zip(missing, encoded))
     result = np.stack([_CACHE[text] for text in texts])

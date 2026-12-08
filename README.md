@@ -50,7 +50,7 @@ The Kaggle provenance download is kept in `data/external/extras-anonymous/` for 
 - `notebooks/`, `experiments/`, and `reports/` for analysis plans and experimental records
 - `research/`, `docs/`, and `kaggle/` for research design, technical notes, and submission workflow
 
-Phase 0 establishes the structure and research plan. The official dataset audit and model experiments are scheduled in the [roadmap](ROADMAP.md).
+The smoke sprint implements and runs the official data audit, grouped model comparison, and offline submission rehearsal. See the [smoke report](reports/smoke_final_report.md) for results and [smoke runbook](docs/smoke.md) for reproduction.
 
 ## Submission and attribution
 

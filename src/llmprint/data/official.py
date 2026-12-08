@@ -38,7 +38,9 @@ def grouped_folds(frame: pd.DataFrame, seed: int = 42) -> np.ndarray:
     ):
         if set(frame.prompt_id.iloc[train]) & set(frame.prompt_id.iloc[valid]):
             raise ValueError("Prompt leakage")
-        if any(set(frame.model.iloc[idx]) != set(MODEL_LABELS) for idx in (train, valid)):
+        if any(
+            set(frame.model.iloc[idx]) != set(MODEL_LABELS) for idx in (train, valid)
+        ):
             raise ValueError(f"Missing class in fold {fold}")
         if np.any(assignments[valid] != -1):
             raise ValueError("Repeated validation rows")
@@ -90,29 +92,38 @@ def audit(data_dir: Path, report_dir: Path = Path("reports")) -> dict:
     )
     names = re.compile(
         r"(?i)\b(?:chatgpt|openai|anthropic|google|deepmind|gemini|claude|qwen|moonshot|"
-        + "|".join(map(re.escape, MODEL_LABELS)) + r")\b"
+        + "|".join(map(re.escape, MODEL_LABELS))
+        + r")\b"
     )
     quality = frame[["id", "prompt_id", "model"]].assign(
         words=frame.text.str.split().str.len(),
         replacement_character=frame.text.str.contains("\ufffd", regex=False),
-        model_or_provider_mention=frame.text.map(lambda value: bool(names.search(value))),
+        model_or_provider_mention=frame.text.map(
+            lambda value: bool(names.search(value))
+        ),
         control_character=frame.text.str.contains(r"[\x00-\x08\x0b\x0c\x0e-\x1f]"),
     )
     quality.to_csv(tables / "data_quality_issues.csv", index=False)
-    vectors = TfidfVectorizer(analyzer="char", ngram_range=(4, 4), min_df=2).fit_transform(
-        frame.text
-    )
+    vectors = TfidfVectorizer(
+        analyzer="char", ngram_range=(4, 4), min_df=2
+    ).fit_transform(frame.text)
     pairs = []
     for start in range(0, len(frame), 128):
-        sims = (vectors[start:start + 128] @ vectors.T).tocoo()
+        sims = (vectors[start : start + 128] @ vectors.T).tocoo()
         for i, j, score in zip(sims.row + start, sims.col, sims.data):
             if i < j and score >= 0.90:
-                pairs.append((frame.id.iat[i], frame.id.iat[j], float(score),
-                              frame.prompt_id.iat[i] == frame.prompt_id.iat[j],
-                              frame.text.iat[i] == frame.text.iat[j]))
-    pd.DataFrame(pairs, columns=["id_a", "id_b", "cosine", "same_prompt", "exact"]).to_csv(
-        tables / "duplicate_analysis.csv", index=False
-    )
+                pairs.append(
+                    (
+                        frame.id.iat[i],
+                        frame.id.iat[j],
+                        float(score),
+                        frame.prompt_id.iat[i] == frame.prompt_id.iat[j],
+                        frame.text.iat[i] == frame.text.iat[j],
+                    )
+                )
+    pd.DataFrame(
+        pairs, columns=["id_a", "id_b", "cosine", "same_prompt", "exact"]
+    ).to_csv(tables / "duplicate_analysis.csv", index=False)
     summary = {
         "training_rows": len(frame),
         "interactive_test_rows": len(test),
@@ -132,10 +143,14 @@ def audit(data_dir: Path, report_dir: Path = Path("reports")) -> dict:
         "unicode_replacement_rows": int(quality.replacement_character.sum()),
         "control_character_rows": int(quality.control_character.sum()),
     }
-    pd.Series(summary, name="value").rename_axis("metric").to_csv(tables / "dataset_summary.csv")
+    pd.Series(summary, name="value").rename_axis("metric").to_csv(
+        tables / "dataset_summary.csv"
+    )
     (report_dir / "dataset_audit.md").write_text(
         "# Official dataset audit\n\n"
-        + "\n".join(f"- {key.replace('_', ' ')} — {value}" for key, value in summary.items())
+        + "\n".join(
+            f"- {key.replace('_', ' ')} — {value}" for key, value in summary.items()
+        )
         + "\n\nNear duplicates use character 4-gram cosine ≥ 0.90. Name mentions include "
         "incidental references and require manual interpretation. Text is kept intact.\n",
         encoding="utf-8",

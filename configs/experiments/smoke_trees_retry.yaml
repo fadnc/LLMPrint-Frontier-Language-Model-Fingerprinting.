@@ -1,0 +1,4 @@
+seed: 42
+data_dir: data/raw
+models: [trees]
+threads: 2

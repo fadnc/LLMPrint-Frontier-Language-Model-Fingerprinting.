@@ -13,9 +13,15 @@ from llmprint.data.official import read_passages
 def aligned_probabilities(estimator, texts) -> np.ndarray:
     """Return finite probabilities in competition taxonomy order."""
     lookup = {label: i for i, label in enumerate(estimator.classes_)}
-    matrix = np.asarray(estimator.predict_proba(texts))[:, [lookup[c] for c in MODEL_LABELS]]
-    if (matrix.shape != (len(texts), len(MODEL_LABELS)) or not np.isfinite(matrix).all()
-            or (matrix < 0).any() or not np.allclose(matrix.sum(axis=1), 1)):
+    matrix = np.asarray(estimator.predict_proba(texts))[
+        :, [lookup[c] for c in MODEL_LABELS]
+    ]
+    if (
+        matrix.shape != (len(texts), len(MODEL_LABELS))
+        or not np.isfinite(matrix).all()
+        or (matrix < 0).any()
+        or not np.allclose(matrix.sum(axis=1), 1)
+    ):
         raise ValueError("Invalid class probabilities")
     return matrix
 
@@ -38,16 +44,20 @@ class Predictor:
             return np.empty((0, len(MODEL_LABELS)))
         batches = []
         for start in range(0, len(texts), batch_size):
-            batch = texts[start:start + batch_size]
-            batches.append(sum(
-                aligned_probabilities(model, batch) * weight
-                for model, weight in self.models
-            ))
+            batch = texts[start : start + batch_size]
+            batches.append(
+                sum(
+                    aligned_probabilities(model, batch) * weight
+                    for model, weight in self.models
+                )
+            )
         return np.concatenate(batches)
 
     def predict_batch(self, texts, batch_size: int = 128) -> list[str]:
         """Predict model names in input order."""
-        return np.asarray(MODEL_LABELS)[self.predict_proba(texts, batch_size).argmax(axis=1)].tolist()
+        return np.asarray(MODEL_LABELS)[
+            self.predict_proba(texts, batch_size).argmax(axis=1)
+        ].tolist()
 
     def predict(self, text: str) -> str:
         """Predict the author of one passage."""
@@ -68,7 +78,9 @@ def submit(test_path: Path, artifact: Path, output: Path) -> pd.DataFrame:
     """Generate and round-trip validate an offline parquet submission."""
     test = read_passages(test_path)
     predictor = Predictor(artifact)
-    submission = pd.DataFrame({"id": test.id, "model": predictor.predict_batch(test.text)})
+    submission = pd.DataFrame(
+        {"id": test.id, "model": predictor.predict_batch(test.text)}
+    )
     validate_submission(submission, test)
     output.parent.mkdir(parents=True, exist_ok=True)
     submission.to_parquet(output, index=False)

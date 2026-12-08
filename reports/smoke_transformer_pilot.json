@@ -1,0 +1,166 @@
+{
+  "pretrained": "sentence-transformers/all-MiniLM-L6-v2",
+  "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "config": {
+    "seed": 42,
+    "data_dir": "data/raw",
+    "outer_fold": 0,
+    "pilot_training_prompts": 30,
+    "max_length": 160,
+    "batch_size": 8,
+    "accumulation_steps": 2,
+    "epochs": 2,
+    "learning_rate": 3e-05,
+    "weight_decay": 0.01,
+    "patience": 1,
+    "dropout": 0.1
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 2.8935546875,
+      "inner_balanced_accuracy": 0.07037037037037036
+    },
+    {
+      "epoch": 2,
+      "loss": 2.8880543428308822,
+      "inner_balanced_accuracy": 0.07037037037037036
+    }
+  ],
+  "train_rows": 540,
+  "inner_validation_rows": 540,
+  "outer_validation_rows": 540,
+  "token_length_quantiles": [
+    133.5,
+    261.20000000000005,
+    300.04999999999995,
+    343.0
+  ],
+  "elapsed_seconds": 10.906024900003104,
+  "cuda_peak_allocated_bytes": 549334528,
+  "outer_balanced_accuracy": 0.0537037037037037,
+  "outer_macro_f1": 0.03088518187281869,
+  "outer_classification": {
+    "gpt-5.5": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 30.0
+    },
+    "gpt-5.6-luna": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 30.0
+    },
+    "gpt-5.6-sol": {
+      "precision": 0.06060606060606061,
+      "recall": 0.26666666666666666,
+      "f1-score": 0.09876543209876543,
+      "support": 30.0
+    },
+    "gpt-5.6-terra": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 30.0
+    },
+    "gpt-6-astra": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 30.0
+    },
+    "gemini-3.1-pro-preview": {
+      "precision": 0.03571428571428571,
+      "recall": 0.06666666666666667,
+      "f1-score": 0.046511627906976744,
+      "support": 30.0
+    },
+    "gemini-3.6-flash": {
+      "precision": 0.06451612903225806,
+      "recall": 0.2,
+      "f1-score": 0.0975609756097561,
+      "support": 30.0
+    },
+    "gemini-3.7-flash": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 30.0
+    },
+    "gemini-3.8-flash": {
+      "precision": 0.2,
+      "recall": 0.03333333333333333,
+      "f1-score": 0.05714285714285714,
+      "support": 30.0
+    },
+    "claude-fable-5": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 30.0
+    },
+    "claude-opus-4-6": {
+      "precision": 0.05555555555555555,
+      "recall": 0.03333333333333333,
+      "f1-score": 0.041666666666666664,
+      "support": 30.0
+    },
+    "claude-opus-4-8": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 30.0
+    },
+    "claude-opus-5": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 30.0
+    },
+    "claude-sonnet-5": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 30.0
+    },
+    "qwen3.8-max": {
+      "precision": 0.03125,
+      "recall": 0.1,
+      "f1-score": 0.047619047619047616,
+      "support": 30.0
+    },
+    "glm-5.3": {
+      "precision": 0.041666666666666664,
+      "recall": 0.06666666666666667,
+      "f1-score": 0.05128205128205128,
+      "support": 30.0
+    },
+    "glm-5.3-flash": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 30.0
+    },
+    "kimi-k3": {
+      "precision": 0.08108108108108109,
+      "recall": 0.2,
+      "f1-score": 0.11538461538461539,
+      "support": 30.0
+    },
+    "accuracy": 0.053703703703703705,
+    "macro avg": {
+      "precision": 0.03168832103643932,
+      "recall": 0.0537037037037037,
+      "f1-score": 0.03088518187281869,
+      "support": 540.0
+    },
+    "weighted avg": {
+      "precision": 0.031688321036439315,
+      "recall": 0.053703703703703705,
+      "f1-score": 0.030885181872818687,
+      "support": 540.0
+    }
+  }
+}

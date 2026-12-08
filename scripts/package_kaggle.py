@@ -26,7 +26,13 @@ def package(output: Path, artifact: Path) -> None:
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--output", type=Path, default=Path("artifacts/submissions/smoke_kaggle.zip"))
-    parser.add_argument("--artifact", type=Path, default=Path("artifacts/checkpoints/smoke_final.joblib"))
+    parser.add_argument(
+        "--output", type=Path, default=Path("artifacts/submissions/smoke_kaggle.zip")
+    )
+    parser.add_argument(
+        "--artifact",
+        type=Path,
+        default=Path("artifacts/checkpoints/smoke_final.joblib"),
+    )
     args = parser.parse_args()
     package(args.output, args.artifact)

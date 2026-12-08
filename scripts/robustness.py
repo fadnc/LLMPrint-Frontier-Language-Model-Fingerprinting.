@@ -18,7 +18,9 @@ from llmprint.inference.smoke import aligned_probabilities
 def evaluate(model_name: str) -> None:
     """Use the original fold checkpoints and transform validation passages only."""
     registry = pd.read_csv("experiments/registry.csv")
-    run = registry.loc[registry.model_name.eq(model_name) & registry.status.eq("completed")].iloc[-1]
+    run = registry.loc[
+        registry.model_name.eq(model_name) & registry.status.eq("completed")
+    ].iloc[-1]
     frame = read_passages(Path("data/raw/train.csv"), training=True)
     folds = grouped_folds(frame, int(run.seed))
     transforms = {
@@ -29,10 +31,16 @@ def evaluate(model_name: str) -> None:
         "punctuation_removed": lambda text: "".join(
             char for char in text if not unicodedata.category(char).startswith("P")
         ),
-        "first_75_words": lambda text: text[:next(
-            (match.start() for i, match in enumerate(re.finditer(r"\S+", text)) if i == 75),
-            len(text),
-        )],
+        "first_75_words": lambda text: text[
+            : next(
+                (
+                    match.start()
+                    for i, match in enumerate(re.finditer(r"\S+", text))
+                    if i == 75
+                ),
+                len(text),
+            )
+        ],
         "numbers_normalized": lambda text: re.sub(r"\d+", "0", text),
     }
     predictions = {name: np.empty(len(frame), dtype=object) for name in transforms}
@@ -44,9 +52,16 @@ def evaluate(model_name: str) -> None:
             texts = frame.text[valid].map(transform).tolist()
             probs = aligned_probabilities(estimator, texts)
             predictions[name][valid] = np.asarray(MODEL_LABELS)[probs.argmax(axis=1)]
-    scores = pd.Series({name: balanced_accuracy_score(frame.model, preds)
-                        for name, preds in predictions.items()}, name="balanced_accuracy")
-    table = scores.to_frame().assign(delta=scores - scores["original"])
+    scores = pd.Series(
+        {
+            name: balanced_accuracy_score(frame.model, preds)
+            for name, preds in predictions.items()
+        },
+        name="balanced_accuracy",
+    )
+    table = scores.to_frame().assign(
+        model=model_name, delta=scores - scores["original"]
+    )
     table.to_csv("reports/smoke_robustness_results.csv")
     print(table)
 

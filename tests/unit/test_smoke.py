@@ -1,7 +1,5 @@
 """Smoke workflow tests without network or competition downloads."""
 
-from pathlib import Path
-
 import joblib
 import numpy as np
 import pandas as pd
@@ -10,16 +8,25 @@ import pytest
 from llmprint.constants import MODEL_LABELS, MODEL_TO_PROVIDER, PROVIDERS
 from llmprint.data.official import grouped_folds, read_passages
 from llmprint.features.stylometry import features, raw_char_grams, structure
-from llmprint.inference.smoke import Predictor, aligned_probabilities, submit, validate_submission
+from llmprint.inference.smoke import (
+    Predictor,
+    aligned_probabilities,
+    submit,
+    validate_submission,
+)
 from llmprint.models.classical.smoke import build
 
 
 @pytest.fixture
 def training():
-    return pd.DataFrame([
-        (f"{group}-{label}", str(group), f"{label} and an example — # text.", label)
-        for group in range(10) for label in MODEL_LABELS
-    ], columns=["id", "prompt_id", "text", "model"])
+    return pd.DataFrame(
+        [
+            (f"{group}-{label}", str(group), f"{label} and an example — # text.", label)
+            for group in range(10)
+            for label in MODEL_LABELS
+        ],
+        columns=["id", "prompt_id", "text", "model"],
+    )
 
 
 def test_schema_and_groups(tmp_path, training):
@@ -67,7 +74,9 @@ def test_oof_and_round_trip(training, tmp_path):
     joblib.dump({"labels": MODEL_LABELS, "models": [(estimator, 1)]}, path)
     predictor = Predictor(path)
     texts = training.text.iloc[:17].tolist()
-    np.testing.assert_allclose(predictor.predict_proba(texts, 3), predictor.predict_proba(texts))
+    np.testing.assert_allclose(
+        predictor.predict_proba(texts, 3), predictor.predict_proba(texts)
+    )
     assert predictor.predict_batch([]) == []
     assert predictor.predict("") in MODEL_LABELS
     test = pd.DataFrame({"id": ["002", "001"], "text": texts[:2]})

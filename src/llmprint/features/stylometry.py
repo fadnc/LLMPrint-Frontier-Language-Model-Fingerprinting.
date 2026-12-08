@@ -11,8 +11,19 @@ from sklearn.feature_extraction.text import ENGLISH_STOP_WORDS
 WORD = re.compile(r"\b[^\W\d_]+(?:['’][^\W\d_]+)?\b", re.UNICODE)
 SENTENCE = re.compile(r"[^.!?\n]+[.!?]*")
 FUNCTION = frozenset(ENGLISH_STOP_WORDS) | {"don't", "it's", "i", "we", "you"}
-MARKERS = ("however", "therefore", "moreover", "additionally", "thus", "instead",
-           "although", "consequently", "ultimately", "finally", "meanwhile")
+MARKERS = (
+    "however",
+    "therefore",
+    "moreover",
+    "additionally",
+    "thus",
+    "instead",
+    "although",
+    "consequently",
+    "ultimately",
+    "finally",
+    "meanwhile",
+)
 PUNCTUATION = "—–-:;()[]{}“”‘’\"',.!?…/\\#*_+=<>"
 FORMATS = {
     "heading": r"(?m)^ {0,3}#{1,6} ",
@@ -55,34 +66,61 @@ def features(text: str) -> dict[str, float]:
     sentence_count = max(len(sentences), 1)
     syllables = sum(max(1, len(re.findall(r"[aeiouy]+", word))) for word in words)
     values = length_features(text)
-    values.update({
-        "word_mean": mean(lengths or [0]),
-        "word_std": pstdev(lengths or [0]),
-        "sentence_mean": mean(sentence_lengths or [0]),
-        "sentence_std": pstdev(sentence_lengths or [0]),
-        "lexical_diversity": len(counts) / word_count,
-        "hapax_rate": sum(n == 1 for n in counts.values()) / word_count,
-        "word_entropy": entropy(counts),
-        "char_entropy": entropy(chars),
-        "contraction_rate": sum("'" in w or "’" in w for w in words) / word_count,
-        "rough_readability": 206.835 - 1.015 * len(words) / sentence_count
-        - 84.6 * syllables / word_count,
-        "format_newlines": chars["\n"] / char_count,
-        "format_tabs": chars["\t"] / char_count,
-        "format_spaces": chars[" "] / char_count,
-        "format_uppercase": sum(map(str.isupper, text)) / char_count,
-        "digit_rate": sum(map(str.isdigit, text)) / char_count,
-    })
+    values.update(
+        {
+            "word_mean": mean(lengths or [0]),
+            "word_std": pstdev(lengths or [0]),
+            "sentence_mean": mean(sentence_lengths or [0]),
+            "sentence_std": pstdev(sentence_lengths or [0]),
+            "lexical_diversity": len(counts) / word_count,
+            "hapax_rate": sum(n == 1 for n in counts.values()) / word_count,
+            "word_entropy": entropy(counts),
+            "char_entropy": entropy(chars),
+            "contraction_rate": sum("'" in w or "’" in w for w in words) / word_count,
+            "rough_readability": 206.835
+            - 1.015 * len(words) / sentence_count
+            - 84.6 * syllables / word_count,
+            "format_newlines": chars["\n"] / char_count,
+            "format_tabs": chars["\t"] / char_count,
+            "format_spaces": chars[" "] / char_count,
+            "format_uppercase": sum(map(str.isupper, text)) / char_count,
+            "digit_rate": sum(map(str.isdigit, text)) / char_count,
+        }
+    )
     values.update({f"punct_{char}": chars[char] / char_count for char in PUNCTUATION})
-    values.update({f"format_{name}": len(re.findall(pattern, text)) / sentence_count
-                   for name, pattern in FORMATS.items()})
-    values.update({f"function_{word}": counts[word] / word_count
-                   for word in sorted(FUNCTION | set(MARKERS))})
+    values.update(
+        {
+            f"format_{name}": len(re.findall(pattern, text)) / sentence_count
+            for name, pattern in FORMATS.items()
+        }
+    )
+    values.update(
+        {
+            f"function_{word}": counts[word] / word_count
+            for word in sorted(FUNCTION | set(MARKERS))
+        }
+    )
     for key, position in (("start", 0), ("end", -1)):
         tokens = Counter(sentence[position] for sentence in sentences)
-        values.update({f"{key}_{w}": tokens[w] / sentence_count
-                       for w in ("i", "it", "the", "in", "this", "but", "and", "you", "however")})
-    values.update({f"word_len_{n}": lengths.count(n) / word_count for n in range(1, 13)})
+        values.update(
+            {
+                f"{key}_{w}": tokens[w] / sentence_count
+                for w in (
+                    "i",
+                    "it",
+                    "the",
+                    "in",
+                    "this",
+                    "but",
+                    "and",
+                    "you",
+                    "however",
+                )
+            }
+        )
+    values.update(
+        {f"word_len_{n}": lengths.count(n) / word_count for n in range(1, 13)}
+    )
     categories = Counter(unicodedata.category(char)[0] for char in text)
     values.update({f"unicode_{cat}": categories[cat] / char_count for cat in "CLMNPSZ"})
     return values
@@ -95,7 +133,9 @@ def punctuation(text: str) -> str:
 
 def structure(text: str) -> str:
     """Replace content words and numbers while preserving text structure."""
-    replaced = WORD.sub(lambda m: m[0].lower() if m[0].lower() in FUNCTION else "W", text)
+    replaced = WORD.sub(
+        lambda m: m[0].lower() if m[0].lower() in FUNCTION else "W", text
+    )
     return re.sub(r"\d+", "0", replaced)
 
 
@@ -108,4 +148,4 @@ def raw_char_grams(text: str, lower: int, upper: int):
     """Yield exact character windows, including repeated whitespace."""
     for size in range(lower, upper + 1):
         for start in range(len(text) - size + 1):
-            yield text[start:start + size]
+            yield text[start : start + size]
