@@ -10,8 +10,12 @@ from llmprint.features.v2 import neighborhood
 def topic_vectorizer():
     """Build the training-side topic representation used at inference."""
     return TfidfVectorizer(
-        ngram_range=(1, 2), stop_words="english", min_df=2, sublinear_tf=True,
-        max_features=35_000, dtype=np.float32,
+        ngram_range=(1, 2),
+        stop_words="english",
+        min_df=2,
+        sublinear_tf=True,
+        max_features=35_000,
+        dtype=np.float32,
     )
 
 

@@ -1,0 +1,9 @@
+{
+  "official": 2699,
+  "external_verified": 7014,
+  "quarantined": 30280,
+  "public_source": "alisheryusufov/name-that-llm-13k-api-responses-with-provenance",
+  "public_metadata_verified": true,
+  "threshold_text": 0.86,
+  "threshold_replay_prompt": 0.78
+}

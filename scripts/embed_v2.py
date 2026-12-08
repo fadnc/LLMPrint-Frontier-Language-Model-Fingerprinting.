@@ -10,5 +10,8 @@ from llmprint.features.lusr import encode
 if __name__ == "__main__":
     frame = read_passages(Path("data/raw/train.csv"), training=True)
     root = Path("artifacts/v2/embeddings")
-    np.savez_compressed(root / "official_lusr.npz", ids=frame.id.to_numpy(dtype=str),
-                        vectors=encode(frame.text.tolist(), root / "lusr"))
+    np.savez_compressed(
+        root / "official_lusr.npz",
+        ids=frame.id.to_numpy(dtype=str),
+        vectors=encode(frame.text.tolist(), root / "lusr"),
+    )

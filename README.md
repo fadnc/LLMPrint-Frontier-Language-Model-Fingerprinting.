@@ -50,7 +50,7 @@ The Kaggle provenance download is kept in `data/external/extras-anonymous/` for 
 - `notebooks/`, `experiments/`, and `reports/` for analysis plans and experimental records
 - `research/`, `docs/`, and `kaggle/` for research design, technical notes, and submission workflow
 
-The smoke sprint implements and runs the official data audit, grouped model comparison, and offline submission rehearsal. See the [smoke report](reports/smoke_final_report.md) for results and [smoke runbook](docs/smoke.md) for reproduction.
+The V1 smoke sprint established the official grouped baseline and offline submission workflow. V2 evaluates verified external inputs, frozen authorship embeddings, prompt-aware contrastive training, and soft text-only topic reranking. See the [V2 report](reports/v2/final_report.md) and [runbook](docs/smoke_v2.md). The [V1 report](reports/smoke_final_report.md) records the original results.
 
 ## Submission and attribution
 

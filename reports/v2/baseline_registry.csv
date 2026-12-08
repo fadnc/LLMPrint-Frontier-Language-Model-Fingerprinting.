@@ -1,0 +1,2 @@
+experiment_id,date,model_name,feature_set,config_path,seed,n_folds,balanced_accuracy_mean,balanced_accuracy_std,macro_f1,training_time_seconds,artifact_path,git_commit,status,notes
+fused-6af5c19692da,2026-12-08T22:20:46.410342+00:00,fused,fused,artifacts/v2/baseline.yaml,42,5,0.3456066411238825,0.015331384630791808,0.33949619256930746,148.61104239997803,artifacts/v2/oof_predictions/fused-6af5c19692da.csv,0533e20,completed,

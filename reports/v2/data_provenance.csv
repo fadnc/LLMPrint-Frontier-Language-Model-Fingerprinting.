@@ -1,0 +1,31 @@
+source,model,model_version,license,rows
+claude-extra 24k,claude-fable-5,claude-fable-5,CC0 (local claim),5569
+claude-extra 24k,claude-opus-4-6,claude-opus-4-6,CC0 (local claim),5524
+claude-extra 24k,claude-opus-4-8,claude-opus-4-8,CC0 (local claim),5566
+claude-extra 24k,claude-opus-5,claude-opus-5,CC0 (local claim),1888
+claude-extra 24k,claude-sonnet-5,claude-sonnet-5,CC0 (local claim),5606
+extras-anonymous,claude-fable-5,anthropic/claude-5-fable-20260609,CC BY 4.0,623
+extras-anonymous,claude-fable-5,claude-fable-5,CC BY 4.0,286
+extras-anonymous,claude-opus-4-6,anthropic/claude-4.6-opus-20260205,CC BY 4.0,21
+extras-anonymous,claude-opus-4-6,claude-opus-4-6,CC BY 4.0,87
+extras-anonymous,claude-opus-4-8,anthropic/claude-4.8-opus-20260528,CC BY 4.0,23
+extras-anonymous,claude-opus-4-8,claude-opus-4-8,CC BY 4.0,59
+extras-anonymous,claude-opus-5,anthropic/claude-opus-5-20260723,CC BY 4.0,23
+extras-anonymous,claude-opus-5,claude-opus-5,CC BY 4.0,87
+extras-anonymous,claude-sonnet-5,anthropic/claude-sonnet-5-20260630,CC BY 4.0,28
+extras-anonymous,claude-sonnet-5,claude-sonnet-5,CC BY 4.0,109
+extras-anonymous,gemini-3.1-pro-preview,google/gemini-3.1-pro-preview-20260219,CC BY 4.0,256
+extras-anonymous,gemini-3.6-flash,gemini-3.6-flash,CC BY 4.0,7
+extras-anonymous,gemini-3.6-flash,google/gemini-3.6-flash-20260721,CC BY 4.0,246
+extras-anonymous,gemini-3.7-flash,google/gemini-3.7-flash-20260813,CC BY 4.0,954
+extras-anonymous,gemini-3.8-flash,google/gemini-3.8-flash-20260902,CC BY 4.0,993
+extras-anonymous,glm-5.3,glm-5.3,CC BY 4.0,24
+extras-anonymous,glm-5.3,zhipu/glm-5.3,CC BY 4.0,645
+extras-anonymous,glm-5.3-flash,ZHIPU/GLM-5.3-Flash,CC BY 4.0,645
+extras-anonymous,gpt-5.5,gpt-5.5-2026-04-23,CC BY 4.0,801
+extras-anonymous,gpt-5.6-luna,gpt-5.6-luna,CC BY 4.0,1810
+extras-anonymous,gpt-5.6-sol,gpt-5.6-sol,CC BY 4.0,1810
+extras-anonymous,gpt-5.6-terra,gpt-5.6-terra,CC BY 4.0,1811
+extras-anonymous,gpt-6-astra,gpt-6-astra,CC BY 4.0,801
+extras-anonymous,kimi-k3,kimi-k3,CC BY 4.0,457
+extras-anonymous,qwen3.8-max,qwen3.8-max-0902,CC BY 4.0,535

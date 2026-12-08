@@ -28,12 +28,26 @@ if __name__ == "__main__":
     scores = []
     for fold, (fit, test) in enumerate(split.split(matched, matched.source, groups)):
         assert not set(groups.iloc[fit]) & set(groups.iloc[test])
-        model = make_pipeline(StyleNeighborhood(context=False), StandardScaler(), logistic(0.2))
+        model = make_pipeline(
+            StyleNeighborhood(context=False), StandardScaler(), logistic(0.2)
+        )
         model.fit(matched.text.iloc[fit], matched.source.iloc[fit])
         pred[test] = model.predict(matched.text.iloc[test])
-        scores.append({"fold": fold, "rows": len(test), "balanced_accuracy":
-                       balanced_accuracy_score(matched.source.iloc[test], pred[test])})
-    scores.append({"fold": "pooled", "rows": len(matched), "balanced_accuracy":
-                   balanced_accuracy_score(matched.source, pred)})
+        scores.append(
+            {
+                "fold": fold,
+                "rows": len(test),
+                "balanced_accuracy": balanced_accuracy_score(
+                    matched.source.iloc[test], pred[test]
+                ),
+            }
+        )
+    scores.append(
+        {
+            "fold": "pooled",
+            "rows": len(matched),
+            "balanced_accuracy": balanced_accuracy_score(matched.source, pred),
+        }
+    )
     pd.DataFrame(scores).to_csv("reports/v2/source_domain_probe.csv", index=False)
     print(scores[-1])

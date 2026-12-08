@@ -1,0 +1,35 @@
+{
+  "outer_fold": 0,
+  "revision": "ab7852825ad1be40112bbfdaf1f9e2315a1727b7",
+  "debug_loss_initial": 3.107666015625,
+  "debug_loss_final": 0.04733848571777344,
+  "train_rows": 1727,
+  "inner_rows": 432,
+  "outer_rows": 540,
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 2.466533660888672,
+      "inner_ba": 0.23842592592592593
+    },
+    {
+      "epoch": 2,
+      "loss": 2.0163889990912542,
+      "inner_ba": 0.2777777777777778
+    },
+    {
+      "epoch": 3,
+      "loss": 1.8760275586887643,
+      "inner_ba": 0.26620370370370366
+    },
+    {
+      "epoch": 4,
+      "loss": 1.8041567156712215,
+      "inner_ba": 0.27314814814814814
+    }
+  ],
+  "outer_ba": 0.26481481481481484,
+  "outer_macro_f1": 0.20762262325724878,
+  "seconds": 85.27362839999842,
+  "peak_vram_bytes": 900467200
+}

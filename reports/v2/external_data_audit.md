@@ -1,0 +1,9 @@
+# External dataset audit
+
+The inventory counts alternate file representations without treating them as additional responses. The community collection contains 13,141 responses and 18 label strings, with prompt text, original ancestry, requested and reported model identity, and route evidence. The Claude collection contains 24,153 responses and five class labels. Its CSV and Parquet are alternate representations and the README describes prompt construction, generation settings, and text normalization.
+
+The public community source byte-matched its canonical training file. After exact-model and ancestry screening, 7,014 examples across eight classes were eligible. The pool remains highly imbalanced and its median passage length before eligibility filtering was 66 words, versus 101 official. A source classifier correctly separated official and external responses at 86.19% balanced accuracy across 2,114 class-matched, ancestry-grouped examples. This measures domain shift across the shared model labels. The classifier consumes passage text only. The quality-filtered condition requires 40–250 whitespace-delimited words and no Unicode replacement marker. Version-bearing identifiers that differ from the competition taxonomy are retained as provenance and excluded from exact-model training. [Eligibility](data_eligibility.csv) · [Provenance](data_provenance.csv) · [Source statistics](data_source_comparison.csv) · [Domain probe](source_domain_probe.csv)
+
+The Claude collection’s local README claims CC0 and describes legitimate API generation. This sprint could not verify free public distribution of the exact collection, so all 24,153 examples remain quarantined. This includes 3,857 known official-prompt replays. No auxiliary corpus cleared a separate eligibility gate.
+
+The exact-title public metadata, public bytes, and license evidence are recorded in the compliance note. [Compliance](../../research/v2/external_data_compliance.md)

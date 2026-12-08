@@ -24,9 +24,19 @@ def run() -> None:
         path = directory / f"{component}.csv"
         if path.is_file() and path.with_suffix(".json").is_file():
             arrays[component] = read_oof(path, frame, folds)[0]
-    components = list(arrays)
-    arrays["combined_geometric"] = aggregate([arrays[k] for k in components], "geometric")
+    components = [name for name in ("fused", "lusr", "contrastive") if name in arrays]
+    extensions = [
+        *components,
+        *(name for name in ("lexical", "contextual") if name in arrays),
+    ]
+    arrays["combined_geometric"] = aggregate(
+        [arrays[k] for k in components], "geometric"
+    )
     arrays["combined_rank"] = aggregate([arrays[k] for k in components], "rank")
+    if extensions != components:
+        arrays["extended_geometric"] = aggregate(
+            [arrays[k] for k in extensions], "geometric"
+        )
     # Rank scores are less sharp and need a power transform before competition.
     arrays["combined_rank"] **= 2
     arrays["combined_rank"] /= arrays["combined_rank"].sum(axis=1, keepdims=True)
@@ -43,10 +53,16 @@ def run() -> None:
         graph = neighborhood(model.transform(frame.text[valid]))
         groups = frame.prompt_id[valid].to_numpy()
         rows, cols = graph.nonzero()
-        diagnostic.append({
-            "fold": fold, "pairs": len(rows), "precision": np.mean(groups[rows] == groups[cols]),
-            "weighted_same_prompt_share": float(graph.multiply(groups[:, None] == groups).sum() / graph.sum()),
-        })
+        diagnostic.append(
+            {
+                "fold": fold,
+                "pairs": len(rows),
+                "precision": np.mean(groups[rows] == groups[cols]),
+                "weighted_same_prompt_share": float(
+                    graph.multiply(groups[:, None] == groups).sum() / graph.sum()
+                ),
+            }
+        )
         for name, strength in candidates:
             result[name, strength][valid] = rerank(arrays[name][valid], graph, strength)
         inference_times.append(perf_counter() - start)
@@ -59,12 +75,23 @@ def run() -> None:
         suffix = "" if strength == 1.2 else f"_strength{int(strength)}"
         path = directory / f"rerank_{name}{suffix}.csv"
         output.to_csv(path, index=False)
-        path.with_suffix(".json").write_text(json.dumps({
-            "fit_seconds": fit_times, "inference_seconds": inference_times, "strength": strength,
-            "components": components if name.startswith("combined_") else [name],
-            "method": "geometric" if name == "combined_geometric" else "rank",
-            "rank_power": 2 if name == "combined_rank" else 1,
-        }, indent=2))
+        path.with_suffix(".json").write_text(
+            json.dumps(
+                {
+                    "fit_seconds": fit_times,
+                    "inference_seconds": inference_times,
+                    "strength": strength,
+                    "components": components
+                    if name.startswith("combined_")
+                    else extensions
+                    if name == "extended_geometric"
+                    else [name],
+                    "method": "geometric" if name.endswith("_geometric") else "rank",
+                    "rank_power": 2 if name == "combined_rank" else 1,
+                },
+                indent=2,
+            )
+        )
     print(pd.DataFrame(diagnostic).to_string(index=False))
 
 

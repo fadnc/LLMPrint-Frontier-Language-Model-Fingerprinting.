@@ -12,7 +12,13 @@ import joblib
 import yaml
 
 from llmprint.data.official import read_passages
-from llmprint.inference.v2 import EMBEDDED, fit_recipe, predict, runtime, write_submission
+from llmprint.inference.v2 import (
+    EMBEDDED,
+    fit_recipe,
+    predict,
+    runtime,
+    write_submission,
+)
 from llmprint.training.v2 import CONFIG, REPORTS, ROOT
 
 
@@ -20,19 +26,29 @@ def release(name: str, benchmark_rows: int) -> None:
     """Package the named experiment and associated version-independent fallback recipe."""
     ensembles = json.loads((REPORTS / "ensembles.json").read_text())
     cfg = yaml.safe_load(CONFIG.read_text())
-    contrastive = yaml.safe_load(Path("configs/experiments/v2/contrastive.yaml").read_text())
+    contrastive = yaml.safe_load(
+        Path("configs/experiments/v2/contrastive.yaml").read_text()
+    )
     recipe = ensembles.get(name, {"components": [name], "method": "arithmetic"}).copy()
     if name.startswith("rerank_"):
         meta = json.loads((ROOT / "oof_predictions" / f"{name}.json").read_text())
-        recipe.update(components=meta["components"], method=meta.get("method", "rank"), rerank=True,
-                      strength=meta["strength"], rank_power=meta.get("rank_power", 1))
+        recipe.update(
+            components=meta["components"],
+            method=meta.get("method", "rank"),
+            rerank=True,
+            strength=meta["strength"],
+            rank_power=meta.get("rank_power", 1),
+        )
     directory = ROOT / "release"
     directory.mkdir(parents=True, exist_ok=True)
     data_dir = Path("data/raw")
     train_path = data_dir / "train.csv"
     recipe.update(
-        name=name, config=cfg, contrastive_config=contrastive,
-        official_sha256=sha256(train_path.read_bytes()).hexdigest(), runtime=runtime(recipe["components"]),
+        name=name,
+        config=cfg,
+        contrastive_config=contrastive,
+        official_sha256=sha256(train_path.read_bytes()).hexdigest(),
+        runtime=runtime(recipe["components"]),
     )
     (directory / "release_v2.json").write_text(json.dumps(recipe, indent=2))
     selected_files = []
@@ -78,10 +94,14 @@ def release(name: str, benchmark_rows: int) -> None:
         if archive.testzip() is not None:
             raise ValueError("Packaged archive failed CRC verification")
     details = {
-        "recipe": recipe, "fit_seconds": fit_seconds, "example_rows": len(submission),
-        "benchmark_rows": benchmark_rows, "benchmark_seconds": duration,
+        "recipe": recipe,
+        "fit_seconds": fit_seconds,
+        "example_rows": len(submission),
+        "benchmark_rows": benchmark_rows,
+        "benchmark_seconds": duration,
         "archive_bytes": zip_path.stat().st_size,
-        "model_bytes": model.stat().st_size, "model_sha256": sha256(model.read_bytes()).hexdigest(),
+        "model_bytes": model.stat().st_size,
+        "model_sha256": sha256(model.read_bytes()).hexdigest(),
     }
     (REPORTS / "resource_usage.json").write_text(json.dumps(details, indent=2))
     print(json.dumps(details, indent=2))

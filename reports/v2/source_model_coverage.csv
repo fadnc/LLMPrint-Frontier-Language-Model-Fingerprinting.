@@ -1,0 +1,42 @@
+source,model,size,min,median,max
+claude-extra 24k,claude-fable-5,5569,37,99.0,266
+claude-extra 24k,claude-opus-4-6,5524,39,101.0,296
+claude-extra 24k,claude-opus-4-8,5566,38,100.0,262
+claude-extra 24k,claude-opus-5,1888,39,105.0,266
+claude-extra 24k,claude-sonnet-5,5606,35,107.0,286
+extras-anonymous,claude-fable-5,909,29,66.0,299
+extras-anonymous,claude-opus-4-6,108,35,68.0,311
+extras-anonymous,claude-opus-4-8,82,29,67.0,293
+extras-anonymous,claude-opus-5,110,36,70.0,300
+extras-anonymous,claude-sonnet-5,137,34,65.0,260
+extras-anonymous,gemini-3.1-pro-preview,256,38,65.0,285
+extras-anonymous,gemini-3.6-flash,253,37,64.0,285
+extras-anonymous,gemini-3.7-flash,954,34,60.5,292
+extras-anonymous,gemini-3.8-flash,993,34,61.0,292
+extras-anonymous,glm-5.3,669,32,73.0,853
+extras-anonymous,glm-5.3-flash,645,35,71.0,321
+extras-anonymous,gpt-5.5,801,35,64.0,292
+extras-anonymous,gpt-5.6-luna,1810,35,69.0,303
+extras-anonymous,gpt-5.6-sol,1810,30,70.0,286
+extras-anonymous,gpt-5.6-terra,1811,32,68.0,300
+extras-anonymous,gpt-6-astra,801,27,65.0,286
+extras-anonymous,kimi-k3,457,35,65.0,321
+extras-anonymous,qwen3.8-max,535,34,65.0,305
+official,claude-fable-5,149,39,100.0,252
+official,claude-opus-4-6,150,42,98.5,274
+official,claude-opus-4-8,150,42,109.0,251
+official,claude-opus-5,150,39,116.5,257
+official,claude-sonnet-5,150,39,99.5,267
+official,gemini-3.1-pro-preview,150,38,104.0,262
+official,gemini-3.6-flash,150,40,95.5,238
+official,gemini-3.7-flash,150,40,101.5,252
+official,gemini-3.8-flash,150,41,84.0,238
+official,glm-5.3,150,36,96.0,244
+official,glm-5.3-flash,150,37,112.0,256
+official,gpt-5.5,150,39,103.5,245
+official,gpt-5.6-luna,150,38,104.5,246
+official,gpt-5.6-sol,150,40,111.5,261
+official,gpt-5.6-terra,150,43,100.5,239
+official,gpt-6-astra,150,36,105.5,256
+official,kimi-k3,150,39,89.0,239
+official,qwen3.8-max,150,39,98.5,265

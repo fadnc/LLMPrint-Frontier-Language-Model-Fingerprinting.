@@ -1,0 +1,47 @@
+{
+  "encoder_only_rank": {
+    "components": [
+      "lusr",
+      "contrastive"
+    ],
+    "method": "rank"
+  },
+  "encoder_only_geometric": {
+    "components": [
+      "lusr",
+      "contrastive"
+    ],
+    "method": "geometric"
+  },
+  "encoder_only_arithmetic": {
+    "components": [
+      "lusr",
+      "contrastive"
+    ],
+    "method": "arithmetic"
+  },
+  "lexical_style_encoder_rank": {
+    "components": [
+      "fused",
+      "lusr",
+      "contrastive"
+    ],
+    "method": "rank"
+  },
+  "lexical_style_encoder_geometric": {
+    "components": [
+      "fused",
+      "lusr",
+      "contrastive"
+    ],
+    "method": "geometric"
+  },
+  "lexical_style_encoder_arithmetic": {
+    "components": [
+      "fused",
+      "lusr",
+      "contrastive"
+    ],
+    "method": "arithmetic"
+  }
+}

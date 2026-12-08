@@ -1,0 +1,9 @@
+# V2 findings
+
+1. **Topic context added information.** A geometric blend of lexical fusion, frozen LUSR logistic and a contrastive style head reached 39.82% before candidate correction and 44.16% with correction on the same five grouped folds. The inferred neighborhood assigns approximately 99% of weight to the same held-out prompt. The result is conditional on comparable topic structure in future unlabeled batches.
+2. **Style-trained embeddings transferred.** Frozen LUSR reached 34.19% compared with V1's 13.49% semantic MiniLM. A shallow neural head reached 35.53%. Adding cross-prompt contrastive and provider supervision reached 35.90%. These experiments establish complementarity on official development prompts.
+3. **External eligibility did not guarantee positive transfer.** In matched stylometric classifier comparisons, all verified public examples reduced balanced accuracy from 29.82% to 28.04%. Quality filtering reached 27.56%. Stronger official weighting recovered 29.52%. This result applies to the evaluated supervised transfer recipe and leaves other pretraining methods open.
+4. **The transformer learns, but the pilot underperformed.** A minibatch overfit test reduced cross entropy from 3.108 to 0.047. The inner-selected tail-layer model reached 26.48% on one outer fold. This improves on the historical pilot while remaining below frozen classifier quality.
+5. **Context helps with missing peers, with a smaller margin at low density.** With 65% of passages retained, corrected balanced accuracy was 43.82%, compared with 39.69% without correction. At 35% retention it was 41.20%, compared with 39.82% without correction. These random thinning tests leave distributional changes in topic mix and class composition unverified.
+
+[Full V2 report](../../reports/v2/final_report.md) · [Transfer comparisons](../../reports/v2/external_data_ablation.csv) · [Robustness analysis](../../reports/v2/robustness_results.csv)

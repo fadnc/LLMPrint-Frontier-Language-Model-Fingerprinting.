@@ -40,8 +40,10 @@ def pilot(checkpoint: Path, epochs: int = 5, outer: int = 0) -> dict:
         data = data.reset_index(drop=True)
         tokens = tokenizer(data.text.tolist(), truncation=True, max_length=256)
         examples = [
-            {**{key: value[i] for key, value in tokens.items()},
-             "labels": MODEL_LABELS.index(data.model.iat[i])}
+            {
+                **{key: value[i] for key, value in tokens.items()},
+                "labels": MODEL_LABELS.index(data.model.iat[i]),
+            }
             for i in range(len(data))
         ]
         return DataLoader(examples, batch_size=8, shuffle=shuffle, collate_fn=collator)
@@ -52,7 +54,9 @@ def pilot(checkpoint: Path, epochs: int = 5, outer: int = 0) -> dict:
             self.encoder = AutoModel.from_pretrained(checkpoint, local_files_only=True)
             self.encoder.requires_grad_(False)
             self.encoder.encoder.layer[-2:].requires_grad_(True)
-            self.head = nn.Sequential(nn.LayerNorm(768), nn.Dropout(0.1), nn.Linear(768, 18))
+            self.head = nn.Sequential(
+                nn.LayerNorm(768), nn.Dropout(0.1), nn.Linear(768, 18)
+            )
 
         def forward(self, fields):
             hidden = self.encoder(**fields).last_hidden_state.float()
@@ -60,10 +64,16 @@ def pilot(checkpoint: Path, epochs: int = 5, outer: int = 0) -> dict:
             return self.head((hidden * mask).sum(1) / mask.sum(1))
 
     def optimizer_for(model):
-        return torch.optim.AdamW([
-            {"params": model.head.parameters(), "lr": 0.0005},
-            {"params": model.encoder.encoder.layer[-2:].parameters(), "lr": 0.000025},
-        ], weight_decay=0.02)
+        return torch.optim.AdamW(
+            [
+                {"params": model.head.parameters(), "lr": 0.0005},
+                {
+                    "params": model.encoder.encoder.layer[-2:].parameters(),
+                    "lr": 0.000025,
+                },
+            ],
+            weight_decay=0.02,
+        )
 
     def step(model, batch):
         label = batch["labels"].to("cuda")
@@ -84,9 +94,12 @@ def pilot(checkpoint: Path, epochs: int = 5, outer: int = 0) -> dict:
         return np.asarray(result), np.asarray(labels)
 
     model = Network().to("cuda")
-    initial_state = {name: tensor.detach().cpu().clone() for name, tensor in model.state_dict().items()
-                     if dict(model.named_parameters()).get(name) is not None
-                     and dict(model.named_parameters())[name].requires_grad}
+    initial_state = {
+        name: tensor.detach().cpu().clone()
+        for name, tensor in model.state_dict().items()
+        if dict(model.named_parameters()).get(name) is not None
+        and dict(model.named_parameters())[name].requires_grad
+    }
     debug_batch = next(iter(loader(development.sample(n=36, random_state=42))))
     optimizer = optimizer_for(model)
     scaler = torch.amp.GradScaler("cuda")
@@ -117,7 +130,9 @@ def pilot(checkpoint: Path, epochs: int = 5, outer: int = 0) -> dict:
         losses = []
         for i, batch in enumerate(train_batches):
             loss, _, _ = step(model, batch)
-            accumulation = 1 if len(train_batches) % 2 and i + 1 == len(train_batches) else 2
+            accumulation = (
+                1 if len(train_batches) % 2 and i + 1 == len(train_batches) else 2
+            )
             scaler.scale(loss / accumulation).backward()
             losses.append(loss.item())
             if (i + 1) % 2 == 0 or i + 1 == len(train_batches):
@@ -128,12 +143,20 @@ def pilot(checkpoint: Path, epochs: int = 5, outer: int = 0) -> dict:
                 optimizer.zero_grad()
         probability, y = scores(model, valid_batches)
         score = balanced_accuracy_score(y, probability.argmax(1))
-        history.append({"epoch": epoch + 1, "loss": float(np.mean(losses)), "inner_ba": score})
+        history.append(
+            {"epoch": epoch + 1, "loss": float(np.mean(losses)), "inner_ba": score}
+        )
         print(history[-1], flush=True)
         if score > best:
             best, stale = score, 0
-            torch.save({k: v.detach().cpu() for k, v in model.state_dict().items()
-                        if k in initial_state}, path)
+            torch.save(
+                {
+                    k: v.detach().cpu()
+                    for k, v in model.state_dict().items()
+                    if k in initial_state
+                },
+                path,
+            )
         else:
             stale += 1
             if stale == 2:
@@ -141,20 +164,30 @@ def pilot(checkpoint: Path, epochs: int = 5, outer: int = 0) -> dict:
     model.load_state_dict(torch.load(path, weights_only=True), strict=False)
     probability, y = scores(model, loader(test))
     result = {
-        "outer_fold": outer, "revision": REVISION, "debug_loss_initial": debug_losses[0],
-        "debug_loss_final": debug_losses[-1], "train_rows": len(development),
-        "inner_rows": len(validation), "outer_rows": len(test), "history": history,
+        "outer_fold": outer,
+        "revision": REVISION,
+        "debug_loss_initial": debug_losses[0],
+        "debug_loss_final": debug_losses[-1],
+        "train_rows": len(development),
+        "inner_rows": len(validation),
+        "outer_rows": len(test),
+        "history": history,
         "outer_ba": balanced_accuracy_score(y, probability.argmax(1)),
         "outer_macro_f1": f1_score(y, probability.argmax(1), average="macro"),
-        "seconds": perf_counter() - start, "peak_vram_bytes": torch.cuda.max_memory_allocated(),
+        "seconds": perf_counter() - start,
+        "peak_vram_bytes": torch.cuda.max_memory_allocated(),
     }
     REPORTS.mkdir(parents=True, exist_ok=True)
     (REPORTS / f"transformer_pilot_outer{outer}.json").write_text(
-        json.dumps(result, indent=2), encoding="utf-8",
+        json.dumps(result, indent=2),
+        encoding="utf-8",
     )
     output = ROOT / "oof_predictions"
     output.mkdir(parents=True, exist_ok=True)
-    pd.DataFrame(probability, columns=MODEL_LABELS).assign(id=test.id.to_numpy()).to_csv(
-        output / f"lusr_tuned_pilot_outer{outer}.csv", index=False,
+    pd.DataFrame(probability, columns=MODEL_LABELS).assign(
+        id=test.id.to_numpy()
+    ).to_csv(
+        output / f"lusr_tuned_pilot_outer{outer}.csv",
+        index=False,
     )
     return result

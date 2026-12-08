@@ -1,0 +1,4 @@
+model,retained_fraction,rows,balanced_accuracy,independent_row_baseline
+rerank_combined_geometric_strength3,1.0,2699,0.44157593835446185,0.39822271936365894
+rerank_combined_geometric_strength3,0.65,1754,0.438232897758294,0.3969128201707086
+rerank_combined_geometric_strength3,0.35,944,0.41202513428260773,0.3981524505519418

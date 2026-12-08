@@ -28,7 +28,9 @@ EMBEDDED = {"lusr", "frozen_mlp", "contrastive"}
 def runtime(components: list[str]) -> dict[str, str]:
     """Version match all libraries whose types occur in the fitted bundle."""
     dependencies = ["scikit-learn", "numpy", "scipy", "joblib"]
-    if any(c in {"dense", "contextual"} or c.startswith("external_") for c in components):
+    if any(
+        c in {"dense", "contextual"} or c.startswith("external_") for c in components
+    ):
         dependencies.append("catboost")
     return {name: version(name) for name in dependencies}
 
@@ -38,7 +40,9 @@ def fit_recipe(spec: dict, train_path: Path, directory: Path) -> dict:
     if sha256(train_path.read_bytes()).hexdigest() != spec["official_sha256"]:
         raise ValueError("Official training digest differs from the V2 recipe")
     frame = read_passages(train_path, training=True)
-    text, labels, groups = (frame[col].to_numpy() for col in ("text", "model", "prompt_id"))
+    text, labels, groups = (
+        frame[col].to_numpy() for col in ("text", "model", "prompt_id")
+    )
     components = spec["components"]
     cfg = spec["config"]
     vectors = None
@@ -53,13 +57,26 @@ def fit_recipe(spec: dict, train_path: Path, directory: Path) -> dict:
             if name == "fused":
                 model = build_v1("fused", cfg["seed"], cfg["threads"]).fit(text, labels)
             elif name in {"frozen_mlp", "contrastive"}:
-                model = StyleHead(spec["contrastive_config"], cfg["seed"], name == "contrastive")
+                model = StyleHead(
+                    spec["contrastive_config"], cfg["seed"], name == "contrastive"
+                )
                 model.fit(vectors, labels, groups)
             else:
                 estimator = build(name, cfg, cfg["seed"])
-                external = pd.read_parquet(directory / "external_verified.parquet") if name.startswith("external_") else None
-                model = fit(estimator, name, vectors if name == "lusr" else text, labels,
-                            external, cfg, cfg["seed"])
+                external = (
+                    pd.read_parquet(directory / "external_verified.parquet")
+                    if name.startswith("external_")
+                    else None
+                )
+                model = fit(
+                    estimator,
+                    name,
+                    vectors if name == "lusr" else text,
+                    labels,
+                    external,
+                    cfg,
+                    cfg["seed"],
+                )
             models[name] = model
         topic = topic_vectorizer().fit(text) if spec.get("rerank") else None
     return {"models": models, "topic": topic, "class_order": MODEL_LABELS}
@@ -69,10 +86,16 @@ def load_recipe(directory: Path, train_path: Path, force_refit: bool = False):
     """Use exact-version artifacts or rebuild before deserializing anything."""
     spec = json.loads((directory / "release_v2.json").read_text(encoding="utf-8"))
     path = directory / "v2_final.joblib"
-    if not force_refit and path.is_file() and runtime(spec["components"]) == spec["runtime"]:
+    if (
+        not force_refit
+        and path.is_file()
+        and runtime(spec["components"]) == spec["runtime"]
+    ):
         bundle = joblib.load(path)
     else:
-        print("Fitting the published recipe with the active library versions.", flush=True)
+        print(
+            "Fitting the published recipe with the active library versions.", flush=True
+        )
         bundle = fit_recipe(spec, train_path, directory)
     if tuple(bundle["class_order"]) != MODEL_LABELS:
         raise ValueError("Bundle taxonomy does not match")
@@ -84,7 +107,11 @@ def predict(spec: dict, bundle: dict, texts: list[str], directory: Path) -> np.n
     if not texts:
         return np.empty((0, len(MODEL_LABELS)))
     arrays = []
-    vectors = encode(texts, directory / "lusr") if EMBEDDED.intersection(spec["components"]) else None
+    vectors = (
+        encode(texts, directory / "lusr")
+        if EMBEDDED.intersection(spec["components"])
+        else None
+    )
     with threadpool_limits(limits=spec["config"]["threads"]):
         for name in spec["components"]:
             estimator = bundle["models"][name]
@@ -92,19 +119,27 @@ def predict(spec: dict, bundle: dict, texts: list[str], directory: Path) -> np.n
             if name == "contextual":
                 array = aligned_probabilities(estimator, source)
             else:
-                array = np.vstack([
-                    aligned_probabilities(estimator, source[i:i + 128])
-                    for i in range(0, len(texts), 128)
-                ])
+                array = np.vstack(
+                    [
+                        aligned_probabilities(estimator, source[i : i + 128])
+                        for i in range(0, len(texts), 128)
+                    ]
+                )
             arrays.append(array)
     use_rank = spec.get("rank_power", 1) != 1
-    probabilities = arrays[0] if len(arrays) == 1 and not use_rank else aggregate(arrays, spec["method"])
+    probabilities = (
+        arrays[0]
+        if len(arrays) == 1 and not use_rank
+        else aggregate(arrays, spec["method"])
+    )
     power = spec.get("rank_power", 1)
     if power != 1:
-        probabilities = probabilities ** power
+        probabilities = probabilities**power
         probabilities /= probabilities.sum(axis=1, keepdims=True)
     if spec.get("rerank"):
-        probabilities = apply_reranker(bundle["topic"], texts, probabilities, spec["strength"])
+        probabilities = apply_reranker(
+            bundle["topic"], texts, probabilities, spec["strength"]
+        )
     return probabilities
 
 

@@ -47,7 +47,16 @@ if __name__ == "__main__":
         oof.insert(0, "id", frame.id)
         path = ROOT / "oof_predictions" / f"{name}.csv"
         oof.to_csv(path, index=False)
-        path.with_suffix(".json").write_text(json.dumps({
-            "class_order": MODEL_LABELS, "config": cfg, "fit_seconds": fit,
-            "inference_seconds": infer, "artifact_sizes": sizes, "loss_history": histories,
-        }, indent=2))
+        path.with_suffix(".json").write_text(
+            json.dumps(
+                {
+                    "class_order": MODEL_LABELS,
+                    "config": cfg,
+                    "fit_seconds": fit,
+                    "inference_seconds": infer,
+                    "artifact_sizes": sizes,
+                    "loss_history": histories,
+                },
+                indent=2,
+            )
+        )

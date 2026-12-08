@@ -1,0 +1,5 @@
+source,eligibility_status,rows
+claude-extra 24k,unverified_public_distribution,24153
+extras-anonymous,external_verified,7014
+extras-anonymous,official_overlap_risk,1852
+extras-anonymous,unverified_exact_model,4275
