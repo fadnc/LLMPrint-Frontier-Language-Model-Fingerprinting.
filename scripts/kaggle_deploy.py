@@ -431,7 +431,14 @@ def main():
     parser.add_argument(
         "--cpu-variant", choices="BCD", help="Run a neural variant on CPU"
     )
+    parser.add_argument(
+        "--prepare-only",
+        action="store_true",
+        help="Validate the target notebook without submitting it",
+    )
     args = parser.parse_args()
+    if args.prepare_only and not args.variant:
+        parser.error("--prepare-only requires --variant")
     state = (
         json.loads(STATE.read_text())
         if STATE.exists()
@@ -474,17 +481,16 @@ def main():
             for kind in "ABCD"[
                 : ("ABCD".index(args.variant) + 1) if args.variant else 4
             ]:
-                submit(
+                record = remote_notebook(
                     kind,
-                    remote_notebook(
-                        kind,
-                        state,
-                        retry=args.retry_notebook == kind,
-                        force_cpu=state["notebooks"].get(kind, {}).get("accelerator")
-                        == "CPU",
-                    ),
                     state,
+                    retry=args.retry_notebook == kind,
+                    force_cpu=state["notebooks"].get(kind, {}).get("accelerator")
+                    == "CPU",
                 )
+                if args.prepare_only and kind == args.variant:
+                    break
+                submit(kind, record, state)
     except Exception as error:
         state["last_error"] = str(error)
         save(state)

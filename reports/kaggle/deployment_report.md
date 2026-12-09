@@ -1,6 +1,6 @@
 # Kaggle deployment record
 
-Updated 2026-12-09T14:02:42.247694+00:00. Kaggle CLI 2.2.5 with SDK 0.1.39 authenticated as `fad1928` and listed the account as an entrant in Name That LLM.
+Updated 2026-12-09T14:28:31.646764+00:00. Kaggle CLI 2.2.5 with SDK 0.1.39 authenticated as `fad1928` and listed the account as an entrant in Name That LLM.
 
 | Dataset | ID | Version | Files | Verified downloaded bytes | Manifest SHA-256 | Status |
 |---|---:|---:|---:|---:|---|---|
@@ -13,14 +13,15 @@ Updated 2026-12-09T14:02:42.247694+00:00. Kaggle CLI 2.2.5 with SDK 0.1.39 authe
 | [fad1928/llmprint-v2-2-debug](https://www.kaggle.com/code/fad1928/llmprint-v2-2-debug) | 2 | T4 (Kaggle GPU configuration) | fad1928/llmprint-v2-2-debug/2 has status "KernelWorkerStatus.COMPLETE" |
 | [fad1928/llmprint-v22-a](https://www.kaggle.com/code/fad1928/llmprint-v22-a) | 1 | CPU | fad1928/llmprint-v22-a/1 has status "KernelWorkerStatus.COMPLETE" |
 | [fad1928/llmprint-v22-b-cpu](https://www.kaggle.com/code/fad1928/llmprint-v22-b-cpu) | 1 | CPU | fad1928/llmprint-v22-b-cpu/1 has status "KernelWorkerStatus.COMPLETE" |
-| [fad1928/llmprint-v22-c-cpu](https://www.kaggle.com/code/fad1928/llmprint-v22-c-cpu) |  | CPU | CPU_FALLBACK_READY |
+| [fad1928/llmprint-v22-c-cpu](https://www.kaggle.com/code/fad1928/llmprint-v22-c-cpu) | 1 | CPU | fad1928/llmprint-v22-c-cpu/1 has status "KernelWorkerStatus.COMPLETE" |
+| [fad1928/llmprint-v22-d-cpu](https://www.kaggle.com/code/fad1928/llmprint-v22-d-cpu) |  | CPU | CPU_FALLBACK_READY |
 
 | Variant | Local BA | Public score | Submission | Status |
 |---|---:|---:|---:|---|
 | V1 | 34.56% | 0.348 | 59567909 | Historical complete |
 | A | 37.38% | 0.359 | 59600748 | SubmissionStatus.COMPLETE |
 | B | 40.23% | 0.398 | 59604234 | SubmissionStatus.COMPLETE |
-| C | 40.67% |  |  | Pending |
+| C | 40.67% | 0.387 | 59605185 | SubmissionStatus.COMPLETE |
 | D | 46.60% |  |  | Pending |
 
 Variant B has the highest recorded V2.2 public score, **0.398** (+0.050 versus V1).

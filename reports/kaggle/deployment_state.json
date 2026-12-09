@@ -82,10 +82,25 @@
         "neural": 1
       },
       "outputs": "artifacts/v2_2/kaggle_deploy/outputs/B-1",
-      "checked_at": "2026-12-09T13:58:26.436883+00:00"
+      "checked_at": "2026-12-09T14:02:48.407559+00:00"
     },
     "C": {
       "ref": "fad1928/llmprint-v22-c-cpu",
+      "status": "fad1928/llmprint-v22-c-cpu/1 has status \"KernelWorkerStatus.COMPLETE\"",
+      "accelerator": "CPU",
+      "prior_runs": [],
+      "started_at": "2026-12-09T14:02:54.317392+00:00",
+      "version": 1,
+      "code_sha256": "c90e37f305089d11d4780acc63da495dd05f1967e50187cc730dbff9efe7d36a",
+      "dataset_versions": {
+        "lexical": 1,
+        "neural": 1
+      },
+      "outputs": "artifacts/v2_2/kaggle_deploy/outputs/C-1",
+      "checked_at": "2026-12-09T14:04:55.477715+00:00"
+    },
+    "D": {
+      "ref": "fad1928/llmprint-v22-d-cpu",
       "status": "CPU_FALLBACK_READY",
       "accelerator": "CPU",
       "prior_runs": []
@@ -108,6 +123,15 @@
       "description": "LLMPrint V2.2 pinned B notebook v1",
       "status": "SubmissionStatus.COMPLETE",
       "publicScore": "0.398",
+      "privateScore": ""
+    },
+    "C": {
+      "ref": "59605185",
+      "fileName": "submission.parquet",
+      "date": "2026-12-09 14:05:02.897000",
+      "description": "LLMPrint V2.2 pinned C notebook v1",
+      "status": "SubmissionStatus.COMPLETE",
+      "publicScore": "0.387",
       "privateScore": ""
     }
   }
