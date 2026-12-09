@@ -458,7 +458,7 @@ def submit(kind, record, state, wait_for_quota=False):
     poll("competitions", "submissions", COMP, "-v", terminal=scored)
 
 
-def submit_prepared_rollout(state):
+def submit_prepared_rollout(state, not_before=None):
     """Wait for quota and replay only the pinned, example-validated D/E versions."""
     if not state["submissions"].get("C", {}).get("publicScore"):
         raise RuntimeError("C must score before the prepared rollout")
@@ -469,6 +469,10 @@ def submit_prepared_rollout(state):
     if not e.get("remote_validated_rows") or not e.get("remote_output_sha256"):
         raise RuntimeError("E is missing a verified Kaggle example")
     ref, version = e["remote_notebook"].rsplit("/", 1)
+    if not_before is not None:
+        print(f"First submission window opens at {not_before.isoformat()}", flush=True)
+        while (remaining := (not_before - datetime.now(UTC)).total_seconds()) > 0:
+            time.sleep(min(remaining, 60))
     for kind, notebook in (("D", d), ("E", {"ref": ref, "version": int(version)})):
         pinned = f"{notebook['ref']}/{notebook['version']}"
         if "COMPLETE" not in kaggle("kernels", "status", pinned):
@@ -491,6 +495,7 @@ def main():
         action="store_true",
         help="Wait for quota and submit verified D, then E if D scores",
     )
+    parser.add_argument("--not-before", type=datetime.fromisoformat)
     parser.add_argument(
         "--quota", action="store_true", help="Check the live Kaggle allowance"
     )
@@ -512,6 +517,10 @@ def main():
         help="Validate the target notebook without submitting it",
     )
     args = parser.parse_args()
+    if args.not_before and (
+        not args.submit_prepared_de or args.not_before.utcoffset() is None
+    ):
+        parser.error("--not-before requires --submit-prepared-de and a UTC offset")
     if args.prepare_only and not args.variant:
         parser.error("--prepare-only requires --variant")
     state = (
@@ -535,7 +544,7 @@ def main():
             return
         state.pop("last_error", None)
         if args.submit_prepared_de:
-            submit_prepared_rollout(state)
+            submit_prepared_rollout(state, not_before=args.not_before)
             return
         cpu_variant = args.cpu_variant or ("B" if args.cpu_b else None)
         if cpu_variant:

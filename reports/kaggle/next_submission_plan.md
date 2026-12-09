@@ -14,13 +14,13 @@ The four-thread local CPU rehearsal validated 4,000 rows in 960.72 seconds and 6
 
 The competition permits five entries per day. Kaggle staff has described a midnight UTC reset, equivalent to 05:30 India Standard Time. The competition CLI reports the live remaining count without a reset timestamp, so the exact reset for this competition remains to be observed. The next expected boundary from the 2026-12-09 check is 2026-12-10 at 00:00 UTC. Live positive quota is required before the submission request. [Competition rules](https://www.kaggle.com/competitions/name-that-llm/rules) · [Kaggle staff reset explanation](https://www.kaggle.com/c/dunnhumbychallenge/forums/t/901/submission-when-does-the-clock-reset)
 
-The authorized local worker polls every five minutes and submits the pinned D notebook only with positive quota. It checks the quota again for the pinned E notebook after D returns a public score. A D failure stops the rollout for diagnosis. The worker needs the workstation to remain online. The following commands can be used from the repository root after the worker has stopped.
+The authorized local worker begins the live quota check at 05:30 IST on December 10 and retries every five minutes if the quota has yet to reset. It submits the pinned D notebook only with positive quota, then checks again for the pinned E notebook after D returns a public score. A D failure stops the rollout for diagnosis. The worker needs the workstation to remain online and refreshes the deployment report when it exits. The following commands can be used from the repository root after the worker has stopped.
 
 ```powershell
 $env:PYTHONPATH = "src"
 .\.venv\Scripts\python.exe scripts/kaggle_deploy.py --quota
 .\.venv\Scripts\python.exe scripts/kaggle_cpu_results.py --remote
-.\.venv\Scripts\python.exe scripts/kaggle_deploy.py --submit-prepared-de
+.\.venv\Scripts\python.exe scripts/kaggle_deploy.py --submit-prepared-de --not-before 2026-12-10T05:30:00+05:30
 ```
 
 D goes first. Consider E after D has a definitive result and E's notebook execution, eligibility and remaining quota are verified. E does not enter the standard A–D rollout.
