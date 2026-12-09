@@ -52,7 +52,7 @@
       ],
       "retries": 1,
       "version": 2,
-      "checked_at": "2026-12-09T13:38:58.838377+00:00"
+      "checked_at": "2026-12-09T14:02:24.303559+00:00"
     },
     "A": {
       "ref": "fad1928/llmprint-v22-a",
@@ -60,7 +60,7 @@
       "version": 1,
       "code_sha256": "189716b154673aa44f1a1044ec9a2037f170967efc492abb377d7972491202b1",
       "outputs": "artifacts/v2_2/kaggle_deploy/outputs/A-1",
-      "checked_at": "2026-12-09T13:39:08.025090+00:00"
+      "checked_at": "2026-12-09T14:02:34.516420+00:00"
     },
     "B": {
       "ref": "fad1928/llmprint-v22-b-cpu",
@@ -82,7 +82,13 @@
         "neural": 1
       },
       "outputs": "artifacts/v2_2/kaggle_deploy/outputs/B-1",
-      "checked_at": "2026-12-09T13:40:45.930005+00:00"
+      "checked_at": "2026-12-09T13:58:26.436883+00:00"
+    },
+    "C": {
+      "ref": "fad1928/llmprint-v22-c-cpu",
+      "status": "CPU_FALLBACK_READY",
+      "accelerator": "CPU",
+      "prior_runs": []
     }
   },
   "submissions": {
@@ -100,8 +106,8 @@
       "fileName": "submission.parquet",
       "date": "2026-12-09 13:40:50.843000",
       "description": "LLMPrint V2.2 pinned B notebook v1",
-      "status": "SubmissionStatus.PENDING",
-      "publicScore": "",
+      "status": "SubmissionStatus.COMPLETE",
+      "publicScore": "0.398",
       "privateScore": ""
     }
   }

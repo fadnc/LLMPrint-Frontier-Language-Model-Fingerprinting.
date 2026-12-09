@@ -428,6 +428,9 @@ def main():
     parser.add_argument(
         "--cpu-b", action="store_true", help="Use the CPU fallback for B"
     )
+    parser.add_argument(
+        "--cpu-variant", choices="BCD", help="Run a neural variant on CPU"
+    )
     args = parser.parse_args()
     state = (
         json.loads(STATE.read_text())
@@ -446,17 +449,20 @@ def main():
         raise RuntimeError("Unexpected authenticated Kaggle account")
     try:
         state.pop("last_error", None)
-        if args.cpu_b:
-            existing = state["notebooks"].get("B", {})
+        cpu_variant = args.cpu_variant or ("B" if args.cpu_b else None)
+        if cpu_variant:
+            existing = state["notebooks"].get(cpu_variant, {})
             if existing.get("accelerator") != "CPU":
-                if "B" in state["submissions"]:
-                    raise RuntimeError("B already entered the submission workflow")
+                if cpu_variant in state["submissions"]:
+                    raise RuntimeError(f"{cpu_variant} already entered submission")
                 if existing and "QUEUED" not in kaggle(
                     "kernels", "status", f"{existing['ref']}/{existing['version']}"
                 ):
-                    raise RuntimeError("The GPU B version no longer reports QUEUED")
-                state["notebooks"]["B"] = {
-                    "ref": f"{OWNER}/llmprint-v22-b-cpu",
+                    raise RuntimeError(
+                        f"The GPU {cpu_variant} version is no longer queued"
+                    )
+                state["notebooks"][cpu_variant] = {
+                    "ref": f"{OWNER}/llmprint-v22-{cpu_variant.lower()}-cpu",
                     "status": "CPU_FALLBACK_READY",
                     "accelerator": "CPU",
                     "prior_runs": [existing] if existing else [],
