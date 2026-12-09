@@ -1,0 +1,12 @@
+{
+  "owner": "fad1928",
+  "competition": "name-that-llm",
+  "poll_seconds": 25,
+  "notebooks": {
+    "debug": {"source":"debug_v2_runtime.ipynb","shards":["lexical","neural","full"]},
+    "A": {"source":"submission_v2a_lexical.ipynb","shards":["lexical"]},
+    "B": {"source":"submission_v2b_lusr.ipynb","shards":["lexical","neural"]},
+    "C": {"source":"submission_v2c_independent.ipynb","shards":["lexical","neural"]},
+    "D": {"source":"submission_v2d_full.ipynb","shards":["lexical","neural","full"]}
+  }
+}
