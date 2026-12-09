@@ -163,17 +163,23 @@ def main():
     records = read_scale(
         REMOTE / "cpu_rehearsal", "kaggle_cpu", 2, diagnostic["status"]
     )
+    local_records = read_scale(LOCAL, "local_cpu", 4, "in_progress")
+    verification_records = (
+        records if "COMPLETE" in diagnostic["status"] else local_records
+    )
+    diagnostic["verification_environment"] = verification_records[0]["environment"]
     diagnostic["full_size_verified"] = (
         parity_record["label_agreement"] == 1.0
         and parity_record["max_absolute_probability_error"] <= 0.005
+        and "COMPLETE" in state["notebooks"]["D"]["status"]
         and all(
             row.get("valid_rows") == row["rows"]
             and row["inference_seconds"] + row["cold_load_seconds"] < 9 * 3600
             and row.get("gpu_label_agreement", 0) >= 0.99
-            for row in records
+            for row in verification_records
         )
     )
-    records.extend(read_scale(LOCAL, "local_cpu", 4, "in_progress"))
+    records.extend(local_records)
     production = RUN / "outputs/D-1"
     production_profile = production / "runtime_profile.csv"
     production_output = production / "submission.parquet"
