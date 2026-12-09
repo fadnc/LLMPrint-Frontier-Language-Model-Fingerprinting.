@@ -4,6 +4,7 @@
       "ref": "fad1928/llmprint-v22-lexical",
       "url": "https://www.kaggle.com/datasets/fad1928/llmprint-v22-lexical",
       "id": 14200582,
+      "version": 1,
       "status": "DATASET_READY",
       "private": true,
       "packed": false,
@@ -15,6 +16,7 @@
       "ref": "fad1928/llmprint-v22-full",
       "url": "https://www.kaggle.com/datasets/fad1928/llmprint-v22-full",
       "id": 14200880,
+      "version": 1,
       "status": "DATASET_READY",
       "private": true,
       "packed": false,
@@ -26,6 +28,7 @@
       "ref": "fad1928/llmprint-v22-neural",
       "url": "https://www.kaggle.com/datasets/fad1928/llmprint-v22-neural",
       "id": 14200952,
+      "version": 1,
       "status": "DATASET_READY",
       "private": true,
       "packed": false,
@@ -48,14 +51,16 @@
         }
       ],
       "retries": 1,
-      "version": 2
+      "version": 2,
+      "checked_at": "2026-12-09T12:41:26.633724+00:00"
     },
     "A": {
       "ref": "fad1928/llmprint-v22-a",
       "status": "fad1928/llmprint-v22-a/1 has status \"KernelWorkerStatus.COMPLETE\"",
       "version": 1,
       "code_sha256": "189716b154673aa44f1a1044ec9a2037f170967efc492abb377d7972491202b1",
-      "outputs": "artifacts/v2_2/kaggle_deploy/outputs/A-1"
+      "outputs": "artifacts/v2_2/kaggle_deploy/outputs/A-1",
+      "checked_at": "2026-12-09T12:41:34.449077+00:00"
     },
     "B": {
       "ref": "fad1928/llmprint-v22-b",
