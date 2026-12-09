@@ -73,7 +73,13 @@ def test_resume_reconciles_submission_without_resubmitting(tmp_path, monkeypatch
 
 def test_poll_retries_rate_limits(monkeypatch):
     deployment = load()
-    responses = iter([RuntimeError("429 Too Many Requests"), "COMPLETE"])
+    responses = iter(
+        [
+            RuntimeError("429 Too Many Requests"),
+            RuntimeError("ConnectionResetError(10054, 'Connection closed')"),
+            "COMPLETE",
+        ]
+    )
     sleeps = []
 
     def status(*args):
@@ -85,7 +91,8 @@ def test_poll_retries_rate_limits(monkeypatch):
     monkeypatch.setattr(deployment, "kaggle", status)
     monkeypatch.setattr(deployment.time, "sleep", sleeps.append)
     assert deployment.poll("kernels", "status", terminal=lambda s: s == "COMPLETE")
-    assert sleeps == [deployment.CONFIG["poll_seconds"]]
+    delay = deployment.CONFIG["poll_seconds"]
+    assert sleeps == [delay, delay * 2]
 
 
 def test_sensitive_error_fields_are_redacted():

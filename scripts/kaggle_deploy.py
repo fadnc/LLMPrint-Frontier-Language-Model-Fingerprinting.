@@ -247,7 +247,9 @@ def poll(*args, terminal):
             status = kaggle(*args)
         except RuntimeError as error:
             if not re.search(
-                r"\b(?:429|502|503|504)\b|timed out", str(error), re.IGNORECASE
+                r"\b(?:429|502|503|504)\b|timed out|ConnectionResetError",
+                str(error),
+                re.IGNORECASE,
             ):
                 raise
             time.sleep(delay)
