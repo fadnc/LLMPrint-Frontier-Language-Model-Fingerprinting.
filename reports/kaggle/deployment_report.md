@@ -1,0 +1,46 @@
+# Kaggle deployment record
+
+Updated 2026-12-09T12:32:58.169608+00:00. Kaggle CLI 2.2.5 with SDK 0.1.39 authenticated as `fad1928` and listed the account as an entrant in Name That LLM.
+
+| Dataset | ID | Version | Files | Verified downloaded bytes | Manifest SHA-256 | Status |
+|---|---:|---:|---:|---:|---|---|
+| [fad1928/llmprint-v22-lexical](https://www.kaggle.com/datasets/fad1928/llmprint-v22-lexical) | 14200582 | 1 | 43 | 72172839 | `459353fb28d51d80f2142687468e52f744ba692a87480fe3a3e7b7f06d7ff570` | DATASET_READY |
+| [fad1928/llmprint-v22-full](https://www.kaggle.com/datasets/fad1928/llmprint-v22-full) | 14200880 | 1 | 5 | 659687 | `ee66cbb685bd987aa48be2d9215a628b303a1dddb40bf70f7d263db742976384` | DATASET_READY |
+| [fad1928/llmprint-v22-neural](https://www.kaggle.com/datasets/fad1928/llmprint-v22-neural) | 14200952 | 1 | 15 | 461957213 | `bcf50f06f27090838544b3d7c555321136b2361d188ad33ba49c099f7b0b5702` | DATASET_READY |
+
+| Notebook | Version | Accelerator | Status |
+|---|---:|---|---|
+| [fad1928/llmprint-v2-2-debug](https://www.kaggle.com/code/fad1928/llmprint-v2-2-debug) | 2 | T4 (Kaggle GPU configuration) | fad1928/llmprint-v2-2-debug/2 has status "KernelWorkerStatus.COMPLETE" |
+| [fad1928/llmprint-v22-a](https://www.kaggle.com/code/fad1928/llmprint-v22-a) | 1 | CPU | fad1928/llmprint-v22-a/1 has status "KernelWorkerStatus.COMPLETE" |
+| [fad1928/llmprint-v22-b](https://www.kaggle.com/code/fad1928/llmprint-v22-b) | 1 | T4 (Kaggle GPU configuration) | NOTEBOOK_RUNNING |
+
+| Variant | Local BA | Public score | Submission | Status |
+|---|---:|---:|---:|---|
+| V1 | 34.56% | 0.348 | 59567909 | Historical complete |
+| A | 37.38% | 0.359 | 59600748 | SubmissionStatus.COMPLETE |
+| B | 40.23% |  |  | Pending |
+| C | 40.67% |  |  | Pending |
+| D | 46.60% |  |  | Pending |
+
+Variant A has the highest recorded V2.2 public score, **0.359** (+0.011 versus V1).
+
+## Remote Variant D diagnostic
+
+| Rows | Inference seconds | Peak RSS GiB | Peak reserved VRAM MiB |
+|---:|---:|---:|---:|
+| 3 | 31.96 | 1.56 | 280 |
+| 100 | 1.37 | 1.56 | 354 |
+| 1000 | 12.08 | 1.59 | 354 |
+| 2699 | 30.96 | 1.83 | 354 |
+| 4000 | 38.97 | 1.91 | 354 |
+| 6000 | 58.87 | 2.07 | 354 |
+
+The three dataset version numbers were verified as 1. The original diagnostic failed in Papermill because its notebook lacked a named kernelspec. The staged version 2 added Python 3 metadata and passed. Each production upload uses that metadata.
+
+Dataset staging on Windows initially failed in the CLI's resumable upload cache when given a relative path. Running the CLI inside each staging directory resolved that error. The earlier V2 and V2.1 hidden-rerun tracebacks remain unavailable.
+
+Local verification passed 17 unit tests. To run or resume the same deployment, see [Kaggle automation](../../docs/KAGGLE_AUTOMATION.md).
+
+The diagnostic never enters the submission queue. A production version advances only when its preceding variant has returned a score.
+
+The official competition pages retrieved through the Kaggle SDK allow publicly available pretrained models and require offline notebooks, a nine-hour runtime limit, and a Parquet output. The rules do not prohibit comparing unlabeled test passages within a batch. Variant D uses only the mounted test texts for those comparisons. [Competition rules](https://www.kaggle.com/competitions/name-that-llm/rules)

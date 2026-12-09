@@ -133,6 +133,17 @@ lines += [
         "failed in Papermill because its notebook lacked a named kernelspec. The staged "
         "version 2 added Python 3 metadata and passed. Each production upload uses that metadata."
     ),
+    "",
+    (
+        "Dataset staging on Windows initially failed in the CLI's resumable upload "
+        "cache when given a relative path. Running the CLI inside each staging directory "
+        "resolved that error. The earlier V2 and V2.1 hidden-rerun tracebacks remain unavailable."
+    ),
+    "",
+    (
+        "Local verification passed 17 unit tests. To run or resume the same deployment, "
+        "see [Kaggle automation](../../docs/KAGGLE_AUTOMATION.md)."
+    ),
 ]
 lines += [
     "",

@@ -1,0 +1,78 @@
+{
+  "datasets": {
+    "lexical": {
+      "ref": "fad1928/llmprint-v22-lexical",
+      "url": "https://www.kaggle.com/datasets/fad1928/llmprint-v22-lexical",
+      "id": 14200582,
+      "status": "DATASET_READY",
+      "private": true,
+      "packed": false,
+      "manifest_sha256": "459353fb28d51d80f2142687468e52f744ba692a87480fe3a3e7b7f06d7ff570",
+      "files": 43,
+      "verified_download_bytes": 72172839
+    },
+    "full": {
+      "ref": "fad1928/llmprint-v22-full",
+      "url": "https://www.kaggle.com/datasets/fad1928/llmprint-v22-full",
+      "id": 14200880,
+      "status": "DATASET_READY",
+      "private": true,
+      "packed": false,
+      "manifest_sha256": "ee66cbb685bd987aa48be2d9215a628b303a1dddb40bf70f7d263db742976384",
+      "files": 5,
+      "verified_download_bytes": 659687
+    },
+    "neural": {
+      "ref": "fad1928/llmprint-v22-neural",
+      "url": "https://www.kaggle.com/datasets/fad1928/llmprint-v22-neural",
+      "id": 14200952,
+      "status": "DATASET_READY",
+      "private": true,
+      "packed": false,
+      "manifest_sha256": "bcf50f06f27090838544b3d7c555321136b2361d188ad33ba49c099f7b0b5702",
+      "files": 15,
+      "verified_download_bytes": 461957213
+    }
+  },
+  "notebooks": {
+    "debug": {
+      "ref": "fad1928/llmprint-v2-2-debug",
+      "status": "fad1928/llmprint-v2-2-debug/2 has status \"KernelWorkerStatus.COMPLETE\"",
+      "outputs": "artifacts/v2_2/kaggle_deploy/outputs/debug-2",
+      "prior_runs": [
+        {
+          "ref": "fad1928/llmprint-v2-2-debug",
+          "version": 1,
+          "status": "fad1928/llmprint-v2-2-debug/1 has status \"KernelWorkerStatus.ERROR\"",
+          "outputs": "artifacts/v2_2/kaggle_deploy/outputs/debug-1"
+        }
+      ],
+      "retries": 1,
+      "version": 2
+    },
+    "A": {
+      "ref": "fad1928/llmprint-v22-a",
+      "status": "fad1928/llmprint-v22-a/1 has status \"KernelWorkerStatus.COMPLETE\"",
+      "version": 1,
+      "code_sha256": "189716b154673aa44f1a1044ec9a2037f170967efc492abb377d7972491202b1",
+      "outputs": "artifacts/v2_2/kaggle_deploy/outputs/A-1"
+    },
+    "B": {
+      "ref": "fad1928/llmprint-v22-b",
+      "status": "NOTEBOOK_RUNNING",
+      "version": 1,
+      "code_sha256": "de16ae33ec20d6079dfbc2c85c8709ba71c61436945831ab1b9212abc9abfcd3"
+    }
+  },
+  "submissions": {
+    "A": {
+      "ref": "59600748",
+      "fileName": "submission.parquet",
+      "date": "2026-12-09 12:20:21.483000",
+      "description": "LLMPrint V2.2 pinned A notebook v1",
+      "status": "SubmissionStatus.COMPLETE",
+      "publicScore": "0.359",
+      "privateScore": ""
+    }
+  }
+}

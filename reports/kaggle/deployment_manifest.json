@@ -1,0 +1,89 @@
+{
+  "release": "v2_2",
+  "verified_release_commit": "fd094a4",
+  "kaggle_cli": "2.2.5",
+  "kaggle_sdk": "0.1.39",
+  "owner": "fad1928",
+  "competition": "name-that-llm",
+  "datasets": {
+    "lexical": {
+      "ref": "fad1928/llmprint-v22-lexical",
+      "url": "https://www.kaggle.com/datasets/fad1928/llmprint-v22-lexical",
+      "id": 14200582,
+      "status": "DATASET_READY",
+      "private": true,
+      "packed": false,
+      "manifest_sha256": "459353fb28d51d80f2142687468e52f744ba692a87480fe3a3e7b7f06d7ff570",
+      "files": 43,
+      "verified_download_bytes": 72172839
+    },
+    "full": {
+      "ref": "fad1928/llmprint-v22-full",
+      "url": "https://www.kaggle.com/datasets/fad1928/llmprint-v22-full",
+      "id": 14200880,
+      "status": "DATASET_READY",
+      "private": true,
+      "packed": false,
+      "manifest_sha256": "ee66cbb685bd987aa48be2d9215a628b303a1dddb40bf70f7d263db742976384",
+      "files": 5,
+      "verified_download_bytes": 659687
+    },
+    "neural": {
+      "ref": "fad1928/llmprint-v22-neural",
+      "url": "https://www.kaggle.com/datasets/fad1928/llmprint-v22-neural",
+      "id": 14200952,
+      "status": "DATASET_READY",
+      "private": true,
+      "packed": false,
+      "manifest_sha256": "bcf50f06f27090838544b3d7c555321136b2361d188ad33ba49c099f7b0b5702",
+      "files": 15,
+      "verified_download_bytes": 461957213
+    }
+  },
+  "notebook_configuration": {
+    "debug": {
+      "source": "debug_v2_runtime.ipynb",
+      "shards": [
+        "lexical",
+        "neural",
+        "full"
+      ]
+    },
+    "A": {
+      "source": "submission_v2a_lexical.ipynb",
+      "shards": [
+        "lexical"
+      ]
+    },
+    "B": {
+      "source": "submission_v2b_lusr.ipynb",
+      "shards": [
+        "lexical",
+        "neural"
+      ]
+    },
+    "C": {
+      "source": "submission_v2c_independent.ipynb",
+      "shards": [
+        "lexical",
+        "neural"
+      ]
+    },
+    "D": {
+      "source": "submission_v2d_full.ipynb",
+      "shards": [
+        "lexical",
+        "neural",
+        "full"
+      ]
+    }
+  },
+  "internet_enabled": false,
+  "gpu_accelerator": "NvidiaTeslaT4",
+  "submission_order": [
+    "A",
+    "B",
+    "C",
+    "D"
+  ]
+}

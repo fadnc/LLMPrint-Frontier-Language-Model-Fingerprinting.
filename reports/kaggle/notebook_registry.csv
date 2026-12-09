@@ -1,0 +1,4 @@
+key,ref,version,status,outputs,code_sha256,retries
+debug,fad1928/llmprint-v2-2-debug,2,"fad1928/llmprint-v2-2-debug/2 has status ""KernelWorkerStatus.COMPLETE""",artifacts/v2_2/kaggle_deploy/outputs/debug-2,,1
+A,fad1928/llmprint-v22-a,1,"fad1928/llmprint-v22-a/1 has status ""KernelWorkerStatus.COMPLETE""",artifacts/v2_2/kaggle_deploy/outputs/A-1,189716b154673aa44f1a1044ec9a2037f170967efc492abb377d7972491202b1,
+B,fad1928/llmprint-v22-b,1,NOTEBOOK_RUNNING,,de16ae33ec20d6079dfbc2c85c8709ba71c61436945831ab1b9212abc9abfcd3,

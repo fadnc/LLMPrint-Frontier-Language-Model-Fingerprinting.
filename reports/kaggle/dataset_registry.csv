@@ -1,0 +1,4 @@
+key,ref,url,id,version,status,files,verified_download_bytes,manifest_sha256
+lexical,fad1928/llmprint-v22-lexical,https://www.kaggle.com/datasets/fad1928/llmprint-v22-lexical,14200582,,DATASET_READY,43,72172839,459353fb28d51d80f2142687468e52f744ba692a87480fe3a3e7b7f06d7ff570
+full,fad1928/llmprint-v22-full,https://www.kaggle.com/datasets/fad1928/llmprint-v22-full,14200880,,DATASET_READY,5,659687,ee66cbb685bd987aa48be2d9215a628b303a1dddb40bf70f7d263db742976384
+neural,fad1928/llmprint-v22-neural,https://www.kaggle.com/datasets/fad1928/llmprint-v22-neural,14200952,,DATASET_READY,15,461957213,bcf50f06f27090838544b3d7c555321136b2361d188ad33ba49c099f7b0b5702
