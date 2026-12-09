@@ -392,12 +392,9 @@ def submit(kind, record, state):
             ),
             flush=True,
         )
-    while True:
-        items = list(
-            csv.DictReader(
-                io.StringIO(kaggle("competitions", "submissions", COMP, "-v"))
-            )
-        )
+
+    def scored(response):
+        items = list(csv.DictReader(io.StringIO(response)))
         row = next((r for r in items if r["description"] == label), None)
         if row:
             submissions[kind] = row
@@ -407,12 +404,14 @@ def submit(kind, record, state):
                     f"{kind}: {row['publicScore']} (submission {row['ref']})",
                     flush=True,
                 )
-                return
+                return True
             if any(
                 t in row["status"] for t in ("COMPLETE", "ERROR", "FAILED", "CANCEL")
             ):
                 raise RuntimeError(f"Submission terminated without score: {row}")
-        time.sleep(CONFIG["poll_seconds"])
+        return False
+
+    poll("competitions", "submissions", COMP, "-v", terminal=scored)
 
 
 def main():

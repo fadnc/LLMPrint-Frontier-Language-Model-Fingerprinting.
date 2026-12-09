@@ -52,7 +52,7 @@
       ],
       "retries": 1,
       "version": 2,
-      "checked_at": "2026-12-09T12:41:26.633724+00:00"
+      "checked_at": "2026-12-09T13:38:58.838377+00:00"
     },
     "A": {
       "ref": "fad1928/llmprint-v22-a",
@@ -60,13 +60,29 @@
       "version": 1,
       "code_sha256": "189716b154673aa44f1a1044ec9a2037f170967efc492abb377d7972491202b1",
       "outputs": "artifacts/v2_2/kaggle_deploy/outputs/A-1",
-      "checked_at": "2026-12-09T12:41:34.449077+00:00"
+      "checked_at": "2026-12-09T13:39:08.025090+00:00"
     },
     "B": {
-      "ref": "fad1928/llmprint-v22-b",
-      "status": "NOTEBOOK_RUNNING",
+      "ref": "fad1928/llmprint-v22-b-cpu",
+      "status": "fad1928/llmprint-v22-b-cpu/1 has status \"KernelWorkerStatus.COMPLETE\"",
+      "accelerator": "CPU",
+      "prior_runs": [
+        {
+          "ref": "fad1928/llmprint-v22-b",
+          "status": "NOTEBOOK_RUNNING",
+          "version": 1,
+          "code_sha256": "de16ae33ec20d6079dfbc2c85c8709ba71c61436945831ab1b9212abc9abfcd3"
+        }
+      ],
+      "started_at": "2026-12-09T13:39:14.728333+00:00",
       "version": 1,
-      "code_sha256": "de16ae33ec20d6079dfbc2c85c8709ba71c61436945831ab1b9212abc9abfcd3"
+      "code_sha256": "de16ae33ec20d6079dfbc2c85c8709ba71c61436945831ab1b9212abc9abfcd3",
+      "dataset_versions": {
+        "lexical": 1,
+        "neural": 1
+      },
+      "outputs": "artifacts/v2_2/kaggle_deploy/outputs/B-1",
+      "checked_at": "2026-12-09T13:40:45.930005+00:00"
     }
   },
   "submissions": {
@@ -77,6 +93,15 @@
       "description": "LLMPrint V2.2 pinned A notebook v1",
       "status": "SubmissionStatus.COMPLETE",
       "publicScore": "0.359",
+      "privateScore": ""
+    },
+    "B": {
+      "ref": "59604234",
+      "fileName": "submission.parquet",
+      "date": "2026-12-09 13:40:50.843000",
+      "description": "LLMPrint V2.2 pinned B notebook v1",
+      "status": "SubmissionStatus.PENDING",
+      "publicScore": "",
       "privateScore": ""
     }
   }
