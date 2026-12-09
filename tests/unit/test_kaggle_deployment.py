@@ -103,3 +103,20 @@ def test_sensitive_error_fields_are_redacted():
     assert "test-value" not in result
     assert "test-key" not in result
     assert "status: 401" in result
+
+
+def test_exhausted_quota_prevents_submission(tmp_path, monkeypatch):
+    deployment = load()
+    monkeypatch.setattr(deployment, "STATE", tmp_path / "state.json")
+    monkeypatch.setattr(deployment, "REPORT", tmp_path)
+
+    def command(*args):
+        assert args[:2] == ("competitions", "submission-limits")
+        return "Submissions today: 5\nLifetime submissions: 6\nRemaining today: 0"
+
+    monkeypatch.setattr(deployment, "kaggle", command)
+    state = {"submissions": {}}
+    with pytest.raises(RuntimeError, match="quota is exhausted"):
+        deployment.submit("D", {"version": 1}, state)
+    assert state["submissions"] == {}
+    assert state["quota"]["remaining"] == 0

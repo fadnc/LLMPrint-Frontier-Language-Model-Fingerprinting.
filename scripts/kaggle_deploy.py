@@ -370,10 +370,42 @@ def remote_notebook(kind, state, retry=False, force_cpu=False):
     return record
 
 
-def submit(kind, record, state):
+def submission_quota(state, wait=False):
+    """Read Kaggle's live allowance without making a submission."""
+    while True:
+        result = kaggle("competitions", "submission-limits", COMP)
+        match = re.search(r"Remaining today:\s*(\d+)", result)
+        if not match:
+            raise RuntimeError(
+                "Kaggle did not report the remaining submission allowance"
+            )
+        remaining = int(match[1])
+        state["quota"] = {"remaining": remaining, "checked_at": now()}
+        save(state)
+        print(result, flush=True)
+        if remaining or not wait:
+            return remaining
+        time.sleep(300)
+
+
+def submit(kind, record, state, wait_for_quota=False):
     label = f"LLMPrint V2.2 pinned {kind} notebook v{record['version']}"
     submissions = state["submissions"]
     if kind not in submissions:
+        if (
+            kind == "D"
+            and record.get("accelerator") == "CPU"
+            and (
+                not state.get("diagnostics", {})
+                .get("D_cpu", {})
+                .get("full_size_verified")
+            )
+        ):
+            raise RuntimeError(
+                "Complete D's full-size CPU verification before submitting"
+            )
+        if not submission_quota(state, wait=wait_for_quota):
+            raise RuntimeError("Kaggle submission quota is exhausted")
         submissions[kind] = {"description": label, "status": "SUBMIT_PENDING"}
         save(state)
         print(
@@ -424,6 +456,14 @@ def main():
     parser.add_argument("--diagnostic", action="store_true")
     parser.add_argument("--dry-run", action="store_true")
     parser.add_argument("--status", action="store_true")
+    parser.add_argument(
+        "--quota", action="store_true", help="Check the live Kaggle allowance"
+    )
+    parser.add_argument(
+        "--wait-for-quota",
+        action="store_true",
+        help="Poll the live allowance in the foreground",
+    )
     parser.add_argument("--retry-notebook", choices=["debug", *"ABCD"])
     parser.add_argument(
         "--cpu-b", action="store_true", help="Use the CPU fallback for B"
@@ -455,6 +495,9 @@ def main():
     if not re.search(rf"(?m)^[ \t]*(?:- )?username: {re.escape(OWNER)}[ \t]*$", config):
         raise RuntimeError("Unexpected authenticated Kaggle account")
     try:
+        if args.quota:
+            submission_quota(state, wait=args.wait_for_quota)
+            return
         state.pop("last_error", None)
         cpu_variant = args.cpu_variant or ("B" if args.cpu_b else None)
         if cpu_variant:
@@ -477,6 +520,20 @@ def main():
                 save(state)
         datasets(state)
         remote_notebook("debug", state, retry=args.retry_notebook == "debug")
+        if args.prepare_only:
+            for prerequisite in "ABCD"[: "ABCD".index(args.variant)]:
+                if not state["submissions"].get(prerequisite, {}).get("publicScore"):
+                    raise RuntimeError(
+                        f"{prerequisite} must score before preparing {args.variant}"
+                    )
+            remote_notebook(
+                args.variant,
+                state,
+                retry=args.retry_notebook == args.variant,
+                force_cpu=state["notebooks"].get(args.variant, {}).get("accelerator")
+                == "CPU",
+            )
+            return
         if not args.diagnostic:
             for kind in "ABCD"[
                 : ("ABCD".index(args.variant) + 1) if args.variant else 4
@@ -488,9 +545,7 @@ def main():
                     force_cpu=state["notebooks"].get(kind, {}).get("accelerator")
                     == "CPU",
                 )
-                if args.prepare_only and kind == args.variant:
-                    break
-                submit(kind, record, state)
+                submit(kind, record, state, wait_for_quota=args.wait_for_quota)
     except Exception as error:
         state["last_error"] = str(error)
         save(state)

@@ -1,0 +1,11 @@
+{
+  "bootstrap_seed": 42,
+  "bootstrap_draws": 2000,
+  "fused_oof": "fused-6af5c19692da.csv",
+  "reranking_strengths": [1.2, 2.0, 3.0],
+  "primary_strength": 3.0,
+  "hypotheses": [
+    "The contrastive head may improve probability quality without a reliable gain in classification accuracy.",
+    "The existing topic reranker may improve the B ensemble even with the contrastive head absent."
+  ]
+}

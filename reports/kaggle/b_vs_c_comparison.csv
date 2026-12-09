@@ -1,0 +1,2625 @@
+analysis,segment,variant,value,support
+recall,gpt-5.5,B,0.4,150
+confusion_count,gpt-5.5 -> gpt-5.5,B,60.0,150
+confusion_count,gpt-5.5 -> gpt-5.6-luna,B,4.0,150
+confusion_count,gpt-5.5 -> gpt-5.6-sol,B,11.0,150
+confusion_count,gpt-5.5 -> gpt-5.6-terra,B,19.0,150
+confusion_count,gpt-5.5 -> gpt-6-astra,B,5.0,150
+confusion_count,gpt-5.5 -> gemini-3.1-pro-preview,B,1.0,150
+confusion_count,gpt-5.5 -> gemini-3.6-flash,B,1.0,150
+confusion_count,gpt-5.5 -> gemini-3.7-flash,B,0.0,150
+confusion_count,gpt-5.5 -> gemini-3.8-flash,B,0.0,150
+confusion_count,gpt-5.5 -> claude-fable-5,B,0.0,150
+confusion_count,gpt-5.5 -> claude-opus-4-6,B,0.0,150
+confusion_count,gpt-5.5 -> claude-opus-4-8,B,0.0,150
+confusion_count,gpt-5.5 -> claude-opus-5,B,3.0,150
+confusion_count,gpt-5.5 -> claude-sonnet-5,B,1.0,150
+confusion_count,gpt-5.5 -> qwen3.8-max,B,22.0,150
+confusion_count,gpt-5.5 -> glm-5.3,B,0.0,150
+confusion_count,gpt-5.5 -> glm-5.3-flash,B,0.0,150
+confusion_count,gpt-5.5 -> kimi-k3,B,23.0,150
+recall,gpt-5.6-luna,B,0.41333333333333333,150
+confusion_count,gpt-5.6-luna -> gpt-5.5,B,12.0,150
+confusion_count,gpt-5.6-luna -> gpt-5.6-luna,B,62.0,150
+confusion_count,gpt-5.6-luna -> gpt-5.6-sol,B,22.0,150
+confusion_count,gpt-5.6-luna -> gpt-5.6-terra,B,17.0,150
+confusion_count,gpt-5.6-luna -> gpt-6-astra,B,15.0,150
+confusion_count,gpt-5.6-luna -> gemini-3.1-pro-preview,B,0.0,150
+confusion_count,gpt-5.6-luna -> gemini-3.6-flash,B,1.0,150
+confusion_count,gpt-5.6-luna -> gemini-3.7-flash,B,0.0,150
+confusion_count,gpt-5.6-luna -> gemini-3.8-flash,B,0.0,150
+confusion_count,gpt-5.6-luna -> claude-fable-5,B,1.0,150
+confusion_count,gpt-5.6-luna -> claude-opus-4-6,B,0.0,150
+confusion_count,gpt-5.6-luna -> claude-opus-4-8,B,1.0,150
+confusion_count,gpt-5.6-luna -> claude-opus-5,B,1.0,150
+confusion_count,gpt-5.6-luna -> claude-sonnet-5,B,0.0,150
+confusion_count,gpt-5.6-luna -> qwen3.8-max,B,10.0,150
+confusion_count,gpt-5.6-luna -> glm-5.3,B,3.0,150
+confusion_count,gpt-5.6-luna -> glm-5.3-flash,B,1.0,150
+confusion_count,gpt-5.6-luna -> kimi-k3,B,4.0,150
+recall,gpt-5.6-sol,B,0.28,150
+confusion_count,gpt-5.6-sol -> gpt-5.5,B,16.0,150
+confusion_count,gpt-5.6-sol -> gpt-5.6-luna,B,29.0,150
+confusion_count,gpt-5.6-sol -> gpt-5.6-sol,B,42.0,150
+confusion_count,gpt-5.6-sol -> gpt-5.6-terra,B,19.0,150
+confusion_count,gpt-5.6-sol -> gpt-6-astra,B,16.0,150
+confusion_count,gpt-5.6-sol -> gemini-3.1-pro-preview,B,0.0,150
+confusion_count,gpt-5.6-sol -> gemini-3.6-flash,B,0.0,150
+confusion_count,gpt-5.6-sol -> gemini-3.7-flash,B,2.0,150
+confusion_count,gpt-5.6-sol -> gemini-3.8-flash,B,1.0,150
+confusion_count,gpt-5.6-sol -> claude-fable-5,B,1.0,150
+confusion_count,gpt-5.6-sol -> claude-opus-4-6,B,1.0,150
+confusion_count,gpt-5.6-sol -> claude-opus-4-8,B,0.0,150
+confusion_count,gpt-5.6-sol -> claude-opus-5,B,2.0,150
+confusion_count,gpt-5.6-sol -> claude-sonnet-5,B,0.0,150
+confusion_count,gpt-5.6-sol -> qwen3.8-max,B,10.0,150
+confusion_count,gpt-5.6-sol -> glm-5.3,B,1.0,150
+confusion_count,gpt-5.6-sol -> glm-5.3-flash,B,0.0,150
+confusion_count,gpt-5.6-sol -> kimi-k3,B,10.0,150
+recall,gpt-5.6-terra,B,0.2733333333333333,150
+confusion_count,gpt-5.6-terra -> gpt-5.5,B,21.0,150
+confusion_count,gpt-5.6-terra -> gpt-5.6-luna,B,32.0,150
+confusion_count,gpt-5.6-terra -> gpt-5.6-sol,B,22.0,150
+confusion_count,gpt-5.6-terra -> gpt-5.6-terra,B,41.0,150
+confusion_count,gpt-5.6-terra -> gpt-6-astra,B,12.0,150
+confusion_count,gpt-5.6-terra -> gemini-3.1-pro-preview,B,0.0,150
+confusion_count,gpt-5.6-terra -> gemini-3.6-flash,B,0.0,150
+confusion_count,gpt-5.6-terra -> gemini-3.7-flash,B,0.0,150
+confusion_count,gpt-5.6-terra -> gemini-3.8-flash,B,0.0,150
+confusion_count,gpt-5.6-terra -> claude-fable-5,B,0.0,150
+confusion_count,gpt-5.6-terra -> claude-opus-4-6,B,1.0,150
+confusion_count,gpt-5.6-terra -> claude-opus-4-8,B,1.0,150
+confusion_count,gpt-5.6-terra -> claude-opus-5,B,1.0,150
+confusion_count,gpt-5.6-terra -> claude-sonnet-5,B,0.0,150
+confusion_count,gpt-5.6-terra -> qwen3.8-max,B,14.0,150
+confusion_count,gpt-5.6-terra -> glm-5.3,B,0.0,150
+confusion_count,gpt-5.6-terra -> glm-5.3-flash,B,0.0,150
+confusion_count,gpt-5.6-terra -> kimi-k3,B,5.0,150
+recall,gpt-6-astra,B,0.6666666666666666,150
+confusion_count,gpt-6-astra -> gpt-5.5,B,8.0,150
+confusion_count,gpt-6-astra -> gpt-5.6-luna,B,12.0,150
+confusion_count,gpt-6-astra -> gpt-5.6-sol,B,8.0,150
+confusion_count,gpt-6-astra -> gpt-5.6-terra,B,5.0,150
+confusion_count,gpt-6-astra -> gpt-6-astra,B,100.0,150
+confusion_count,gpt-6-astra -> gemini-3.1-pro-preview,B,0.0,150
+confusion_count,gpt-6-astra -> gemini-3.6-flash,B,0.0,150
+confusion_count,gpt-6-astra -> gemini-3.7-flash,B,1.0,150
+confusion_count,gpt-6-astra -> gemini-3.8-flash,B,1.0,150
+confusion_count,gpt-6-astra -> claude-fable-5,B,2.0,150
+confusion_count,gpt-6-astra -> claude-opus-4-6,B,1.0,150
+confusion_count,gpt-6-astra -> claude-opus-4-8,B,2.0,150
+confusion_count,gpt-6-astra -> claude-opus-5,B,1.0,150
+confusion_count,gpt-6-astra -> claude-sonnet-5,B,1.0,150
+confusion_count,gpt-6-astra -> qwen3.8-max,B,3.0,150
+confusion_count,gpt-6-astra -> glm-5.3,B,0.0,150
+confusion_count,gpt-6-astra -> glm-5.3-flash,B,2.0,150
+confusion_count,gpt-6-astra -> kimi-k3,B,3.0,150
+recall,gemini-3.1-pro-preview,B,0.7133333333333334,150
+confusion_count,gemini-3.1-pro-preview -> gpt-5.5,B,0.0,150
+confusion_count,gemini-3.1-pro-preview -> gpt-5.6-luna,B,0.0,150
+confusion_count,gemini-3.1-pro-preview -> gpt-5.6-sol,B,0.0,150
+confusion_count,gemini-3.1-pro-preview -> gpt-5.6-terra,B,0.0,150
+confusion_count,gemini-3.1-pro-preview -> gpt-6-astra,B,0.0,150
+confusion_count,gemini-3.1-pro-preview -> gemini-3.1-pro-preview,B,107.0,150
+confusion_count,gemini-3.1-pro-preview -> gemini-3.6-flash,B,20.0,150
+confusion_count,gemini-3.1-pro-preview -> gemini-3.7-flash,B,15.0,150
+confusion_count,gemini-3.1-pro-preview -> gemini-3.8-flash,B,6.0,150
+confusion_count,gemini-3.1-pro-preview -> claude-fable-5,B,0.0,150
+confusion_count,gemini-3.1-pro-preview -> claude-opus-4-6,B,0.0,150
+confusion_count,gemini-3.1-pro-preview -> claude-opus-4-8,B,0.0,150
+confusion_count,gemini-3.1-pro-preview -> claude-opus-5,B,0.0,150
+confusion_count,gemini-3.1-pro-preview -> claude-sonnet-5,B,0.0,150
+confusion_count,gemini-3.1-pro-preview -> qwen3.8-max,B,1.0,150
+confusion_count,gemini-3.1-pro-preview -> glm-5.3,B,0.0,150
+confusion_count,gemini-3.1-pro-preview -> glm-5.3-flash,B,0.0,150
+confusion_count,gemini-3.1-pro-preview -> kimi-k3,B,1.0,150
+recall,gemini-3.6-flash,B,0.44666666666666666,150
+confusion_count,gemini-3.6-flash -> gpt-5.5,B,1.0,150
+confusion_count,gemini-3.6-flash -> gpt-5.6-luna,B,0.0,150
+confusion_count,gemini-3.6-flash -> gpt-5.6-sol,B,0.0,150
+confusion_count,gemini-3.6-flash -> gpt-5.6-terra,B,0.0,150
+confusion_count,gemini-3.6-flash -> gpt-6-astra,B,0.0,150
+confusion_count,gemini-3.6-flash -> gemini-3.1-pro-preview,B,22.0,150
+confusion_count,gemini-3.6-flash -> gemini-3.6-flash,B,67.0,150
+confusion_count,gemini-3.6-flash -> gemini-3.7-flash,B,33.0,150
+confusion_count,gemini-3.6-flash -> gemini-3.8-flash,B,21.0,150
+confusion_count,gemini-3.6-flash -> claude-fable-5,B,0.0,150
+confusion_count,gemini-3.6-flash -> claude-opus-4-6,B,1.0,150
+confusion_count,gemini-3.6-flash -> claude-opus-4-8,B,2.0,150
+confusion_count,gemini-3.6-flash -> claude-opus-5,B,0.0,150
+confusion_count,gemini-3.6-flash -> claude-sonnet-5,B,1.0,150
+confusion_count,gemini-3.6-flash -> qwen3.8-max,B,1.0,150
+confusion_count,gemini-3.6-flash -> glm-5.3,B,0.0,150
+confusion_count,gemini-3.6-flash -> glm-5.3-flash,B,0.0,150
+confusion_count,gemini-3.6-flash -> kimi-k3,B,1.0,150
+recall,gemini-3.7-flash,B,0.4266666666666667,150
+confusion_count,gemini-3.7-flash -> gpt-5.5,B,2.0,150
+confusion_count,gemini-3.7-flash -> gpt-5.6-luna,B,0.0,150
+confusion_count,gemini-3.7-flash -> gpt-5.6-sol,B,0.0,150
+confusion_count,gemini-3.7-flash -> gpt-5.6-terra,B,0.0,150
+confusion_count,gemini-3.7-flash -> gpt-6-astra,B,0.0,150
+confusion_count,gemini-3.7-flash -> gemini-3.1-pro-preview,B,12.0,150
+confusion_count,gemini-3.7-flash -> gemini-3.6-flash,B,20.0,150
+confusion_count,gemini-3.7-flash -> gemini-3.7-flash,B,64.0,150
+confusion_count,gemini-3.7-flash -> gemini-3.8-flash,B,48.0,150
+confusion_count,gemini-3.7-flash -> claude-fable-5,B,0.0,150
+confusion_count,gemini-3.7-flash -> claude-opus-4-6,B,2.0,150
+confusion_count,gemini-3.7-flash -> claude-opus-4-8,B,1.0,150
+confusion_count,gemini-3.7-flash -> claude-opus-5,B,0.0,150
+confusion_count,gemini-3.7-flash -> claude-sonnet-5,B,0.0,150
+confusion_count,gemini-3.7-flash -> qwen3.8-max,B,0.0,150
+confusion_count,gemini-3.7-flash -> glm-5.3,B,0.0,150
+confusion_count,gemini-3.7-flash -> glm-5.3-flash,B,1.0,150
+confusion_count,gemini-3.7-flash -> kimi-k3,B,0.0,150
+recall,gemini-3.8-flash,B,0.38,150
+confusion_count,gemini-3.8-flash -> gpt-5.5,B,1.0,150
+confusion_count,gemini-3.8-flash -> gpt-5.6-luna,B,2.0,150
+confusion_count,gemini-3.8-flash -> gpt-5.6-sol,B,0.0,150
+confusion_count,gemini-3.8-flash -> gpt-5.6-terra,B,0.0,150
+confusion_count,gemini-3.8-flash -> gpt-6-astra,B,0.0,150
+confusion_count,gemini-3.8-flash -> gemini-3.1-pro-preview,B,7.0,150
+confusion_count,gemini-3.8-flash -> gemini-3.6-flash,B,23.0,150
+confusion_count,gemini-3.8-flash -> gemini-3.7-flash,B,51.0,150
+confusion_count,gemini-3.8-flash -> gemini-3.8-flash,B,57.0,150
+confusion_count,gemini-3.8-flash -> claude-fable-5,B,1.0,150
+confusion_count,gemini-3.8-flash -> claude-opus-4-6,B,1.0,150
+confusion_count,gemini-3.8-flash -> claude-opus-4-8,B,1.0,150
+confusion_count,gemini-3.8-flash -> claude-opus-5,B,1.0,150
+confusion_count,gemini-3.8-flash -> claude-sonnet-5,B,1.0,150
+confusion_count,gemini-3.8-flash -> qwen3.8-max,B,1.0,150
+confusion_count,gemini-3.8-flash -> glm-5.3,B,0.0,150
+confusion_count,gemini-3.8-flash -> glm-5.3-flash,B,1.0,150
+confusion_count,gemini-3.8-flash -> kimi-k3,B,2.0,150
+recall,claude-fable-5,B,0.1476510067114094,149
+confusion_count,claude-fable-5 -> gpt-5.5,B,1.0,149
+confusion_count,claude-fable-5 -> gpt-5.6-luna,B,4.0,149
+confusion_count,claude-fable-5 -> gpt-5.6-sol,B,1.0,149
+confusion_count,claude-fable-5 -> gpt-5.6-terra,B,0.0,149
+confusion_count,claude-fable-5 -> gpt-6-astra,B,1.0,149
+confusion_count,claude-fable-5 -> gemini-3.1-pro-preview,B,1.0,149
+confusion_count,claude-fable-5 -> gemini-3.6-flash,B,1.0,149
+confusion_count,claude-fable-5 -> gemini-3.7-flash,B,1.0,149
+confusion_count,claude-fable-5 -> gemini-3.8-flash,B,1.0,149
+confusion_count,claude-fable-5 -> claude-fable-5,B,22.0,149
+confusion_count,claude-fable-5 -> claude-opus-4-6,B,8.0,149
+confusion_count,claude-fable-5 -> claude-opus-4-8,B,19.0,149
+confusion_count,claude-fable-5 -> claude-opus-5,B,17.0,149
+confusion_count,claude-fable-5 -> claude-sonnet-5,B,15.0,149
+confusion_count,claude-fable-5 -> qwen3.8-max,B,2.0,149
+confusion_count,claude-fable-5 -> glm-5.3,B,24.0,149
+confusion_count,claude-fable-5 -> glm-5.3-flash,B,26.0,149
+confusion_count,claude-fable-5 -> kimi-k3,B,5.0,149
+recall,claude-opus-4-6,B,0.52,150
+confusion_count,claude-opus-4-6 -> gpt-5.5,B,1.0,150
+confusion_count,claude-opus-4-6 -> gpt-5.6-luna,B,1.0,150
+confusion_count,claude-opus-4-6 -> gpt-5.6-sol,B,0.0,150
+confusion_count,claude-opus-4-6 -> gpt-5.6-terra,B,0.0,150
+confusion_count,claude-opus-4-6 -> gpt-6-astra,B,2.0,150
+confusion_count,claude-opus-4-6 -> gemini-3.1-pro-preview,B,2.0,150
+confusion_count,claude-opus-4-6 -> gemini-3.6-flash,B,2.0,150
+confusion_count,claude-opus-4-6 -> gemini-3.7-flash,B,1.0,150
+confusion_count,claude-opus-4-6 -> gemini-3.8-flash,B,2.0,150
+confusion_count,claude-opus-4-6 -> claude-fable-5,B,13.0,150
+confusion_count,claude-opus-4-6 -> claude-opus-4-6,B,78.0,150
+confusion_count,claude-opus-4-6 -> claude-opus-4-8,B,7.0,150
+confusion_count,claude-opus-4-6 -> claude-opus-5,B,9.0,150
+confusion_count,claude-opus-4-6 -> claude-sonnet-5,B,20.0,150
+confusion_count,claude-opus-4-6 -> qwen3.8-max,B,1.0,150
+confusion_count,claude-opus-4-6 -> glm-5.3,B,6.0,150
+confusion_count,claude-opus-4-6 -> glm-5.3-flash,B,5.0,150
+confusion_count,claude-opus-4-6 -> kimi-k3,B,0.0,150
+recall,claude-opus-4-8,B,0.30666666666666664,150
+confusion_count,claude-opus-4-8 -> gpt-5.5,B,3.0,150
+confusion_count,claude-opus-4-8 -> gpt-5.6-luna,B,1.0,150
+confusion_count,claude-opus-4-8 -> gpt-5.6-sol,B,1.0,150
+confusion_count,claude-opus-4-8 -> gpt-5.6-terra,B,2.0,150
+confusion_count,claude-opus-4-8 -> gpt-6-astra,B,2.0,150
+confusion_count,claude-opus-4-8 -> gemini-3.1-pro-preview,B,1.0,150
+confusion_count,claude-opus-4-8 -> gemini-3.6-flash,B,3.0,150
+confusion_count,claude-opus-4-8 -> gemini-3.7-flash,B,0.0,150
+confusion_count,claude-opus-4-8 -> gemini-3.8-flash,B,5.0,150
+confusion_count,claude-opus-4-8 -> claude-fable-5,B,16.0,150
+confusion_count,claude-opus-4-8 -> claude-opus-4-6,B,12.0,150
+confusion_count,claude-opus-4-8 -> claude-opus-4-8,B,46.0,150
+confusion_count,claude-opus-4-8 -> claude-opus-5,B,8.0,150
+confusion_count,claude-opus-4-8 -> claude-sonnet-5,B,25.0,150
+confusion_count,claude-opus-4-8 -> qwen3.8-max,B,6.0,150
+confusion_count,claude-opus-4-8 -> glm-5.3,B,9.0,150
+confusion_count,claude-opus-4-8 -> glm-5.3-flash,B,6.0,150
+confusion_count,claude-opus-4-8 -> kimi-k3,B,4.0,150
+recall,claude-opus-5,B,0.64,150
+confusion_count,claude-opus-5 -> gpt-5.5,B,0.0,150
+confusion_count,claude-opus-5 -> gpt-5.6-luna,B,0.0,150
+confusion_count,claude-opus-5 -> gpt-5.6-sol,B,0.0,150
+confusion_count,claude-opus-5 -> gpt-5.6-terra,B,1.0,150
+confusion_count,claude-opus-5 -> gpt-6-astra,B,2.0,150
+confusion_count,claude-opus-5 -> gemini-3.1-pro-preview,B,1.0,150
+confusion_count,claude-opus-5 -> gemini-3.6-flash,B,0.0,150
+confusion_count,claude-opus-5 -> gemini-3.7-flash,B,0.0,150
+confusion_count,claude-opus-5 -> gemini-3.8-flash,B,0.0,150
+confusion_count,claude-opus-5 -> claude-fable-5,B,9.0,150
+confusion_count,claude-opus-5 -> claude-opus-4-6,B,6.0,150
+confusion_count,claude-opus-5 -> claude-opus-4-8,B,1.0,150
+confusion_count,claude-opus-5 -> claude-opus-5,B,96.0,150
+confusion_count,claude-opus-5 -> claude-sonnet-5,B,4.0,150
+confusion_count,claude-opus-5 -> qwen3.8-max,B,1.0,150
+confusion_count,claude-opus-5 -> glm-5.3,B,10.0,150
+confusion_count,claude-opus-5 -> glm-5.3-flash,B,14.0,150
+confusion_count,claude-opus-5 -> kimi-k3,B,5.0,150
+recall,claude-sonnet-5,B,0.4066666666666667,150
+confusion_count,claude-sonnet-5 -> gpt-5.5,B,2.0,150
+confusion_count,claude-sonnet-5 -> gpt-5.6-luna,B,1.0,150
+confusion_count,claude-sonnet-5 -> gpt-5.6-sol,B,0.0,150
+confusion_count,claude-sonnet-5 -> gpt-5.6-terra,B,2.0,150
+confusion_count,claude-sonnet-5 -> gpt-6-astra,B,0.0,150
+confusion_count,claude-sonnet-5 -> gemini-3.1-pro-preview,B,0.0,150
+confusion_count,claude-sonnet-5 -> gemini-3.6-flash,B,2.0,150
+confusion_count,claude-sonnet-5 -> gemini-3.7-flash,B,0.0,150
+confusion_count,claude-sonnet-5 -> gemini-3.8-flash,B,1.0,150
+confusion_count,claude-sonnet-5 -> claude-fable-5,B,13.0,150
+confusion_count,claude-sonnet-5 -> claude-opus-4-6,B,11.0,150
+confusion_count,claude-sonnet-5 -> claude-opus-4-8,B,18.0,150
+confusion_count,claude-sonnet-5 -> claude-opus-5,B,7.0,150
+confusion_count,claude-sonnet-5 -> claude-sonnet-5,B,61.0,150
+confusion_count,claude-sonnet-5 -> qwen3.8-max,B,4.0,150
+confusion_count,claude-sonnet-5 -> glm-5.3,B,13.0,150
+confusion_count,claude-sonnet-5 -> glm-5.3-flash,B,12.0,150
+confusion_count,claude-sonnet-5 -> kimi-k3,B,3.0,150
+recall,qwen3.8-max,B,0.4533333333333333,150
+confusion_count,qwen3.8-max -> gpt-5.5,B,19.0,150
+confusion_count,qwen3.8-max -> gpt-5.6-luna,B,7.0,150
+confusion_count,qwen3.8-max -> gpt-5.6-sol,B,6.0,150
+confusion_count,qwen3.8-max -> gpt-5.6-terra,B,16.0,150
+confusion_count,qwen3.8-max -> gpt-6-astra,B,9.0,150
+confusion_count,qwen3.8-max -> gemini-3.1-pro-preview,B,1.0,150
+confusion_count,qwen3.8-max -> gemini-3.6-flash,B,2.0,150
+confusion_count,qwen3.8-max -> gemini-3.7-flash,B,1.0,150
+confusion_count,qwen3.8-max -> gemini-3.8-flash,B,2.0,150
+confusion_count,qwen3.8-max -> claude-fable-5,B,0.0,150
+confusion_count,qwen3.8-max -> claude-opus-4-6,B,1.0,150
+confusion_count,qwen3.8-max -> claude-opus-4-8,B,6.0,150
+confusion_count,qwen3.8-max -> claude-opus-5,B,0.0,150
+confusion_count,qwen3.8-max -> claude-sonnet-5,B,3.0,150
+confusion_count,qwen3.8-max -> qwen3.8-max,B,68.0,150
+confusion_count,qwen3.8-max -> glm-5.3,B,1.0,150
+confusion_count,qwen3.8-max -> glm-5.3-flash,B,1.0,150
+confusion_count,qwen3.8-max -> kimi-k3,B,7.0,150
+recall,glm-5.3,B,0.2,150
+confusion_count,glm-5.3 -> gpt-5.5,B,1.0,150
+confusion_count,glm-5.3 -> gpt-5.6-luna,B,1.0,150
+confusion_count,glm-5.3 -> gpt-5.6-sol,B,1.0,150
+confusion_count,glm-5.3 -> gpt-5.6-terra,B,4.0,150
+confusion_count,glm-5.3 -> gpt-6-astra,B,1.0,150
+confusion_count,glm-5.3 -> gemini-3.1-pro-preview,B,2.0,150
+confusion_count,glm-5.3 -> gemini-3.6-flash,B,1.0,150
+confusion_count,glm-5.3 -> gemini-3.7-flash,B,0.0,150
+confusion_count,glm-5.3 -> gemini-3.8-flash,B,0.0,150
+confusion_count,glm-5.3 -> claude-fable-5,B,27.0,150
+confusion_count,glm-5.3 -> claude-opus-4-6,B,8.0,150
+confusion_count,glm-5.3 -> claude-opus-4-8,B,7.0,150
+confusion_count,glm-5.3 -> claude-opus-5,B,20.0,150
+confusion_count,glm-5.3 -> claude-sonnet-5,B,14.0,150
+confusion_count,glm-5.3 -> qwen3.8-max,B,1.0,150
+confusion_count,glm-5.3 -> glm-5.3,B,30.0,150
+confusion_count,glm-5.3 -> glm-5.3-flash,B,27.0,150
+confusion_count,glm-5.3 -> kimi-k3,B,5.0,150
+recall,glm-5.3-flash,B,0.20666666666666667,150
+confusion_count,glm-5.3-flash -> gpt-5.5,B,2.0,150
+confusion_count,glm-5.3-flash -> gpt-5.6-luna,B,2.0,150
+confusion_count,glm-5.3-flash -> gpt-5.6-sol,B,1.0,150
+confusion_count,glm-5.3-flash -> gpt-5.6-terra,B,1.0,150
+confusion_count,glm-5.3-flash -> gpt-6-astra,B,2.0,150
+confusion_count,glm-5.3-flash -> gemini-3.1-pro-preview,B,0.0,150
+confusion_count,glm-5.3-flash -> gemini-3.6-flash,B,0.0,150
+confusion_count,glm-5.3-flash -> gemini-3.7-flash,B,0.0,150
+confusion_count,glm-5.3-flash -> gemini-3.8-flash,B,3.0,150
+confusion_count,glm-5.3-flash -> claude-fable-5,B,14.0,150
+confusion_count,glm-5.3-flash -> claude-opus-4-6,B,8.0,150
+confusion_count,glm-5.3-flash -> claude-opus-4-8,B,11.0,150
+confusion_count,glm-5.3-flash -> claude-opus-5,B,13.0,150
+confusion_count,glm-5.3-flash -> claude-sonnet-5,B,20.0,150
+confusion_count,glm-5.3-flash -> qwen3.8-max,B,3.0,150
+confusion_count,glm-5.3-flash -> glm-5.3,B,30.0,150
+confusion_count,glm-5.3-flash -> glm-5.3-flash,B,31.0,150
+confusion_count,glm-5.3-flash -> kimi-k3,B,9.0,150
+recall,kimi-k3,B,0.36,150
+confusion_count,kimi-k3 -> gpt-5.5,B,19.0,150
+confusion_count,kimi-k3 -> gpt-5.6-luna,B,5.0,150
+confusion_count,kimi-k3 -> gpt-5.6-sol,B,12.0,150
+confusion_count,kimi-k3 -> gpt-5.6-terra,B,8.0,150
+confusion_count,kimi-k3 -> gpt-6-astra,B,3.0,150
+confusion_count,kimi-k3 -> gemini-3.1-pro-preview,B,0.0,150
+confusion_count,kimi-k3 -> gemini-3.6-flash,B,0.0,150
+confusion_count,kimi-k3 -> gemini-3.7-flash,B,0.0,150
+confusion_count,kimi-k3 -> gemini-3.8-flash,B,0.0,150
+confusion_count,kimi-k3 -> claude-fable-5,B,5.0,150
+confusion_count,kimi-k3 -> claude-opus-4-6,B,2.0,150
+confusion_count,kimi-k3 -> claude-opus-4-8,B,7.0,150
+confusion_count,kimi-k3 -> claude-opus-5,B,2.0,150
+confusion_count,kimi-k3 -> claude-sonnet-5,B,3.0,150
+confusion_count,kimi-k3 -> qwen3.8-max,B,14.0,150
+confusion_count,kimi-k3 -> glm-5.3,B,6.0,150
+confusion_count,kimi-k3 -> glm-5.3-flash,B,10.0,150
+confusion_count,kimi-k3 -> kimi-k3,B,54.0,150
+provider_recall,OpenAI,B,0.9506666666666667,750
+provider_recall,Google,B,0.98,600
+provider_recall,Anthropic,B,0.8744993324432577,749
+provider_recall,Qwen,B,0.07333333333333333,150
+provider_recall,ZAI,B,0.21,300
+provider_recall,Moonshot AI,B,0.06666666666666667,150
+fold_balanced_accuracy,0,B,0.40740740740740744,540
+fold_macro_f1,0,B,0.40002537128927274,540
+fold_accuracy,0,B,0.4074074074074074,540
+fold_mean_confidence,0,B,0.27092934034954963,540
+fold_log_loss,0,B,1.8222785677686877,540
+fold_brier,0,B,0.7634123144886004,540
+fold_ece_10,0,B,0.13647806705785767,540
+fold_provider_accuracy,0,B,0.7481481481481481,540
+fold_balanced_accuracy,1,B,0.4185185185185185,540
+fold_macro_f1,1,B,0.40661041165159245,540
+fold_accuracy,1,B,0.4185185185185185,540
+fold_mean_confidence,1,B,0.2820038542039194,540
+fold_log_loss,1,B,1.7904176187034906,540
+fold_brier,1,B,0.7443621616515772,540
+fold_ece_10,1,B,0.13744277945106048,540
+fold_provider_accuracy,1,B,0.7814814814814814,540
+fold_balanced_accuracy,2,B,0.3907407407407407,540
+fold_macro_f1,2,B,0.38998833746906425,540
+fold_accuracy,2,B,0.3907407407407407,540
+fold_mean_confidence,2,B,0.2731159442205451,540
+fold_log_loss,2,B,1.8320488297265458,540
+fold_brier,2,B,0.7633325959700816,540
+fold_ece_10,2,B,0.11797014207227421,540
+fold_provider_accuracy,2,B,0.7425925925925926,540
+fold_balanced_accuracy,3,B,0.42994891443167305,539
+fold_macro_f1,3,B,0.4260668995957181,539
+fold_accuracy,3,B,0.43042671614100186,539
+fold_mean_confidence,3,B,0.25800761995976024,539
+fold_log_loss,3,B,1.8225320485629155,539
+fold_brier,3,B,0.7598582384703868,539
+fold_ece_10,3,B,0.1724190961812416,539
+fold_provider_accuracy,3,B,0.75139146567718,539
+fold_balanced_accuracy,4,B,0.3648148148148148,540
+fold_macro_f1,4,B,0.36154237083717033,540
+fold_accuracy,4,B,0.3648148148148148,540
+fold_mean_confidence,4,B,0.265080019357456,540
+fold_log_loss,4,B,1.8793252950225756,540
+fold_brier,4,B,0.7716011415288087,540
+fold_ece_10,4,B,0.1188284037461979,540
+fold_provider_accuracy,4,B,0.7555555555555555,540
+character_length_quartile_balanced_accuracy,0,B,0.32285304717583246,678
+character_length_quartile_macro_f1,0,B,0.3214574446455781,678
+character_length_quartile_accuracy,0,B,0.32890855457227136,678
+character_length_quartile_mean_confidence,0,B,0.26897388144968304,678
+character_length_quartile_log_loss,0,B,2.039999021360685,678
+character_length_quartile_brier,0,B,0.808203540651186,678
+character_length_quartile_ece_10,0,B,0.06704714664311685,678
+character_length_quartile_provider_accuracy,0,B,0.6946902654867256,678
+character_length_quartile_balanced_accuracy,1,B,0.3574543386282172,673
+character_length_quartile_macro_f1,1,B,0.34544074351734444,673
+character_length_quartile_accuracy,1,B,0.35066864784546803,673
+character_length_quartile_mean_confidence,1,B,0.2669568473261741,673
+character_length_quartile_log_loss,1,B,1.88391507526286,673
+character_length_quartile_brier,1,B,0.7793138038114819,673
+character_length_quartile_ece_10,1,B,0.08371180051929401,673
+character_length_quartile_provider_accuracy,1,B,0.7355126300148589,673
+character_length_quartile_balanced_accuracy,2,B,0.45107579535959236,673
+character_length_quartile_macro_f1,2,B,0.4478738828290639,673
+character_length_quartile_accuracy,2,B,0.4561664190193165,673
+character_length_quartile_mean_confidence,2,B,0.2683608710177474,673
+character_length_quartile_log_loss,2,B,1.7263176008685783,673
+character_length_quartile_brier,2,B,0.7380210915092725,673
+character_length_quartile_ece_10,2,B,0.18780554800156904,673
+character_length_quartile_provider_accuracy,2,B,0.7860326894502229,673
+character_length_quartile_balanced_accuracy,3,B,0.463302700147827,675
+character_length_quartile_macro_f1,3,B,0.4553695068291021,675
+character_length_quartile_accuracy,3,B,0.4740740740740741,675
+character_length_quartile_mean_confidence,3,B,0.27502627626808945,675
+character_length_quartile_log_loss,3,B,1.6659804662457935,675
+character_length_quartile_brier,3,B,0.7162928011677975,675
+character_length_quartile_ece_10,3,B,0.19980470829193875,675
+character_length_quartile_provider_accuracy,3,B,0.8074074074074075,675
+calibration_accuracy,1,B,0.22247191011235956,445
+calibration_confidence,1,B,0.17470493022774775,445
+calibration_accuracy,2,B,0.3569482288828338,1468
+calibration_confidence,2,B,0.24869317170705876,1468
+calibration_accuracy,3,B,0.5314009661835749,621
+calibration_confidence,3,B,0.33814499908625795,621
+calibration_accuracy,4,B,0.7841726618705036,139
+calibration_confidence,4,B,0.43772052783268134,139
+calibration_accuracy,5,B,0.9523809523809523,21
+calibration_confidence,5,B,0.5298261712040238,21
+calibration_accuracy,6,B,0.6666666666666666,3
+calibration_confidence,6,B,0.6212088436529264,3
+calibration_accuracy,7,B,1.0,1
+calibration_confidence,7,B,0.780267520460754,1
+calibration_accuracy,8,B,1.0,1
+calibration_confidence,8,B,0.8491410839816582,1
+recall,gpt-5.5,C,0.4266666666666667,150
+confusion_count,gpt-5.5 -> gpt-5.5,C,64.0,150
+confusion_count,gpt-5.5 -> gpt-5.6-luna,C,6.0,150
+confusion_count,gpt-5.5 -> gpt-5.6-sol,C,5.0,150
+confusion_count,gpt-5.5 -> gpt-5.6-terra,C,20.0,150
+confusion_count,gpt-5.5 -> gpt-6-astra,C,6.0,150
+confusion_count,gpt-5.5 -> gemini-3.1-pro-preview,C,1.0,150
+confusion_count,gpt-5.5 -> gemini-3.6-flash,C,0.0,150
+confusion_count,gpt-5.5 -> gemini-3.7-flash,C,0.0,150
+confusion_count,gpt-5.5 -> gemini-3.8-flash,C,0.0,150
+confusion_count,gpt-5.5 -> claude-fable-5,C,0.0,150
+confusion_count,gpt-5.5 -> claude-opus-4-6,C,0.0,150
+confusion_count,gpt-5.5 -> claude-opus-4-8,C,1.0,150
+confusion_count,gpt-5.5 -> claude-opus-5,C,2.0,150
+confusion_count,gpt-5.5 -> claude-sonnet-5,C,2.0,150
+confusion_count,gpt-5.5 -> qwen3.8-max,C,20.0,150
+confusion_count,gpt-5.5 -> glm-5.3,C,0.0,150
+confusion_count,gpt-5.5 -> glm-5.3-flash,C,0.0,150
+confusion_count,gpt-5.5 -> kimi-k3,C,23.0,150
+recall,gpt-5.6-luna,C,0.38666666666666666,150
+confusion_count,gpt-5.6-luna -> gpt-5.5,C,6.0,150
+confusion_count,gpt-5.6-luna -> gpt-5.6-luna,C,58.0,150
+confusion_count,gpt-5.6-luna -> gpt-5.6-sol,C,24.0,150
+confusion_count,gpt-5.6-luna -> gpt-5.6-terra,C,18.0,150
+confusion_count,gpt-5.6-luna -> gpt-6-astra,C,15.0,150
+confusion_count,gpt-5.6-luna -> gemini-3.1-pro-preview,C,0.0,150
+confusion_count,gpt-5.6-luna -> gemini-3.6-flash,C,0.0,150
+confusion_count,gpt-5.6-luna -> gemini-3.7-flash,C,0.0,150
+confusion_count,gpt-5.6-luna -> gemini-3.8-flash,C,1.0,150
+confusion_count,gpt-5.6-luna -> claude-fable-5,C,1.0,150
+confusion_count,gpt-5.6-luna -> claude-opus-4-6,C,1.0,150
+confusion_count,gpt-5.6-luna -> claude-opus-4-8,C,1.0,150
+confusion_count,gpt-5.6-luna -> claude-opus-5,C,1.0,150
+confusion_count,gpt-5.6-luna -> claude-sonnet-5,C,2.0,150
+confusion_count,gpt-5.6-luna -> qwen3.8-max,C,13.0,150
+confusion_count,gpt-5.6-luna -> glm-5.3,C,2.0,150
+confusion_count,gpt-5.6-luna -> glm-5.3-flash,C,3.0,150
+confusion_count,gpt-5.6-luna -> kimi-k3,C,4.0,150
+recall,gpt-5.6-sol,C,0.24666666666666667,150
+confusion_count,gpt-5.6-sol -> gpt-5.5,C,15.0,150
+confusion_count,gpt-5.6-sol -> gpt-5.6-luna,C,35.0,150
+confusion_count,gpt-5.6-sol -> gpt-5.6-sol,C,37.0,150
+confusion_count,gpt-5.6-sol -> gpt-5.6-terra,C,16.0,150
+confusion_count,gpt-5.6-sol -> gpt-6-astra,C,17.0,150
+confusion_count,gpt-5.6-sol -> gemini-3.1-pro-preview,C,0.0,150
+confusion_count,gpt-5.6-sol -> gemini-3.6-flash,C,0.0,150
+confusion_count,gpt-5.6-sol -> gemini-3.7-flash,C,2.0,150
+confusion_count,gpt-5.6-sol -> gemini-3.8-flash,C,1.0,150
+confusion_count,gpt-5.6-sol -> claude-fable-5,C,3.0,150
+confusion_count,gpt-5.6-sol -> claude-opus-4-6,C,0.0,150
+confusion_count,gpt-5.6-sol -> claude-opus-4-8,C,0.0,150
+confusion_count,gpt-5.6-sol -> claude-opus-5,C,4.0,150
+confusion_count,gpt-5.6-sol -> claude-sonnet-5,C,0.0,150
+confusion_count,gpt-5.6-sol -> qwen3.8-max,C,12.0,150
+confusion_count,gpt-5.6-sol -> glm-5.3,C,0.0,150
+confusion_count,gpt-5.6-sol -> glm-5.3-flash,C,1.0,150
+confusion_count,gpt-5.6-sol -> kimi-k3,C,7.0,150
+recall,gpt-5.6-terra,C,0.3,150
+confusion_count,gpt-5.6-terra -> gpt-5.5,C,19.0,150
+confusion_count,gpt-5.6-terra -> gpt-5.6-luna,C,32.0,150
+confusion_count,gpt-5.6-terra -> gpt-5.6-sol,C,19.0,150
+confusion_count,gpt-5.6-terra -> gpt-5.6-terra,C,45.0,150
+confusion_count,gpt-5.6-terra -> gpt-6-astra,C,11.0,150
+confusion_count,gpt-5.6-terra -> gemini-3.1-pro-preview,C,0.0,150
+confusion_count,gpt-5.6-terra -> gemini-3.6-flash,C,0.0,150
+confusion_count,gpt-5.6-terra -> gemini-3.7-flash,C,1.0,150
+confusion_count,gpt-5.6-terra -> gemini-3.8-flash,C,0.0,150
+confusion_count,gpt-5.6-terra -> claude-fable-5,C,1.0,150
+confusion_count,gpt-5.6-terra -> claude-opus-4-6,C,0.0,150
+confusion_count,gpt-5.6-terra -> claude-opus-4-8,C,2.0,150
+confusion_count,gpt-5.6-terra -> claude-opus-5,C,2.0,150
+confusion_count,gpt-5.6-terra -> claude-sonnet-5,C,1.0,150
+confusion_count,gpt-5.6-terra -> qwen3.8-max,C,11.0,150
+confusion_count,gpt-5.6-terra -> glm-5.3,C,0.0,150
+confusion_count,gpt-5.6-terra -> glm-5.3-flash,C,0.0,150
+confusion_count,gpt-5.6-terra -> kimi-k3,C,6.0,150
+recall,gpt-6-astra,C,0.6,150
+confusion_count,gpt-6-astra -> gpt-5.5,C,6.0,150
+confusion_count,gpt-6-astra -> gpt-5.6-luna,C,18.0,150
+confusion_count,gpt-6-astra -> gpt-5.6-sol,C,10.0,150
+confusion_count,gpt-6-astra -> gpt-5.6-terra,C,4.0,150
+confusion_count,gpt-6-astra -> gpt-6-astra,C,90.0,150
+confusion_count,gpt-6-astra -> gemini-3.1-pro-preview,C,1.0,150
+confusion_count,gpt-6-astra -> gemini-3.6-flash,C,0.0,150
+confusion_count,gpt-6-astra -> gemini-3.7-flash,C,1.0,150
+confusion_count,gpt-6-astra -> gemini-3.8-flash,C,0.0,150
+confusion_count,gpt-6-astra -> claude-fable-5,C,1.0,150
+confusion_count,gpt-6-astra -> claude-opus-4-6,C,1.0,150
+confusion_count,gpt-6-astra -> claude-opus-4-8,C,2.0,150
+confusion_count,gpt-6-astra -> claude-opus-5,C,1.0,150
+confusion_count,gpt-6-astra -> claude-sonnet-5,C,2.0,150
+confusion_count,gpt-6-astra -> qwen3.8-max,C,7.0,150
+confusion_count,gpt-6-astra -> glm-5.3,C,0.0,150
+confusion_count,gpt-6-astra -> glm-5.3-flash,C,3.0,150
+confusion_count,gpt-6-astra -> kimi-k3,C,3.0,150
+recall,gemini-3.1-pro-preview,C,0.6466666666666666,150
+confusion_count,gemini-3.1-pro-preview -> gpt-5.5,C,0.0,150
+confusion_count,gemini-3.1-pro-preview -> gpt-5.6-luna,C,1.0,150
+confusion_count,gemini-3.1-pro-preview -> gpt-5.6-sol,C,0.0,150
+confusion_count,gemini-3.1-pro-preview -> gpt-5.6-terra,C,0.0,150
+confusion_count,gemini-3.1-pro-preview -> gpt-6-astra,C,0.0,150
+confusion_count,gemini-3.1-pro-preview -> gemini-3.1-pro-preview,C,97.0,150
+confusion_count,gemini-3.1-pro-preview -> gemini-3.6-flash,C,27.0,150
+confusion_count,gemini-3.1-pro-preview -> gemini-3.7-flash,C,13.0,150
+confusion_count,gemini-3.1-pro-preview -> gemini-3.8-flash,C,8.0,150
+confusion_count,gemini-3.1-pro-preview -> claude-fable-5,C,0.0,150
+confusion_count,gemini-3.1-pro-preview -> claude-opus-4-6,C,1.0,150
+confusion_count,gemini-3.1-pro-preview -> claude-opus-4-8,C,1.0,150
+confusion_count,gemini-3.1-pro-preview -> claude-opus-5,C,0.0,150
+confusion_count,gemini-3.1-pro-preview -> claude-sonnet-5,C,0.0,150
+confusion_count,gemini-3.1-pro-preview -> qwen3.8-max,C,2.0,150
+confusion_count,gemini-3.1-pro-preview -> glm-5.3,C,0.0,150
+confusion_count,gemini-3.1-pro-preview -> glm-5.3-flash,C,0.0,150
+confusion_count,gemini-3.1-pro-preview -> kimi-k3,C,0.0,150
+recall,gemini-3.6-flash,C,0.4866666666666667,150
+confusion_count,gemini-3.6-flash -> gpt-5.5,C,0.0,150
+confusion_count,gemini-3.6-flash -> gpt-5.6-luna,C,0.0,150
+confusion_count,gemini-3.6-flash -> gpt-5.6-sol,C,0.0,150
+confusion_count,gemini-3.6-flash -> gpt-5.6-terra,C,0.0,150
+confusion_count,gemini-3.6-flash -> gpt-6-astra,C,0.0,150
+confusion_count,gemini-3.6-flash -> gemini-3.1-pro-preview,C,22.0,150
+confusion_count,gemini-3.6-flash -> gemini-3.6-flash,C,73.0,150
+confusion_count,gemini-3.6-flash -> gemini-3.7-flash,C,31.0,150
+confusion_count,gemini-3.6-flash -> gemini-3.8-flash,C,19.0,150
+confusion_count,gemini-3.6-flash -> claude-fable-5,C,0.0,150
+confusion_count,gemini-3.6-flash -> claude-opus-4-6,C,2.0,150
+confusion_count,gemini-3.6-flash -> claude-opus-4-8,C,1.0,150
+confusion_count,gemini-3.6-flash -> claude-opus-5,C,0.0,150
+confusion_count,gemini-3.6-flash -> claude-sonnet-5,C,2.0,150
+confusion_count,gemini-3.6-flash -> qwen3.8-max,C,0.0,150
+confusion_count,gemini-3.6-flash -> glm-5.3,C,0.0,150
+confusion_count,gemini-3.6-flash -> glm-5.3-flash,C,0.0,150
+confusion_count,gemini-3.6-flash -> kimi-k3,C,0.0,150
+recall,gemini-3.7-flash,C,0.35333333333333333,150
+confusion_count,gemini-3.7-flash -> gpt-5.5,C,1.0,150
+confusion_count,gemini-3.7-flash -> gpt-5.6-luna,C,0.0,150
+confusion_count,gemini-3.7-flash -> gpt-5.6-sol,C,0.0,150
+confusion_count,gemini-3.7-flash -> gpt-5.6-terra,C,0.0,150
+confusion_count,gemini-3.7-flash -> gpt-6-astra,C,0.0,150
+confusion_count,gemini-3.7-flash -> gemini-3.1-pro-preview,C,17.0,150
+confusion_count,gemini-3.7-flash -> gemini-3.6-flash,C,21.0,150
+confusion_count,gemini-3.7-flash -> gemini-3.7-flash,C,53.0,150
+confusion_count,gemini-3.7-flash -> gemini-3.8-flash,C,51.0,150
+confusion_count,gemini-3.7-flash -> claude-fable-5,C,0.0,150
+confusion_count,gemini-3.7-flash -> claude-opus-4-6,C,2.0,150
+confusion_count,gemini-3.7-flash -> claude-opus-4-8,C,1.0,150
+confusion_count,gemini-3.7-flash -> claude-opus-5,C,0.0,150
+confusion_count,gemini-3.7-flash -> claude-sonnet-5,C,0.0,150
+confusion_count,gemini-3.7-flash -> qwen3.8-max,C,3.0,150
+confusion_count,gemini-3.7-flash -> glm-5.3,C,0.0,150
+confusion_count,gemini-3.7-flash -> glm-5.3-flash,C,1.0,150
+confusion_count,gemini-3.7-flash -> kimi-k3,C,0.0,150
+recall,gemini-3.8-flash,C,0.41333333333333333,150
+confusion_count,gemini-3.8-flash -> gpt-5.5,C,0.0,150
+confusion_count,gemini-3.8-flash -> gpt-5.6-luna,C,0.0,150
+confusion_count,gemini-3.8-flash -> gpt-5.6-sol,C,1.0,150
+confusion_count,gemini-3.8-flash -> gpt-5.6-terra,C,0.0,150
+confusion_count,gemini-3.8-flash -> gpt-6-astra,C,1.0,150
+confusion_count,gemini-3.8-flash -> gemini-3.1-pro-preview,C,11.0,150
+confusion_count,gemini-3.8-flash -> gemini-3.6-flash,C,21.0,150
+confusion_count,gemini-3.8-flash -> gemini-3.7-flash,C,44.0,150
+confusion_count,gemini-3.8-flash -> gemini-3.8-flash,C,62.0,150
+confusion_count,gemini-3.8-flash -> claude-fable-5,C,1.0,150
+confusion_count,gemini-3.8-flash -> claude-opus-4-6,C,1.0,150
+confusion_count,gemini-3.8-flash -> claude-opus-4-8,C,1.0,150
+confusion_count,gemini-3.8-flash -> claude-opus-5,C,0.0,150
+confusion_count,gemini-3.8-flash -> claude-sonnet-5,C,1.0,150
+confusion_count,gemini-3.8-flash -> qwen3.8-max,C,3.0,150
+confusion_count,gemini-3.8-flash -> glm-5.3,C,0.0,150
+confusion_count,gemini-3.8-flash -> glm-5.3-flash,C,1.0,150
+confusion_count,gemini-3.8-flash -> kimi-k3,C,2.0,150
+recall,claude-fable-5,C,0.19463087248322147,149
+confusion_count,claude-fable-5 -> gpt-5.5,C,1.0,149
+confusion_count,claude-fable-5 -> gpt-5.6-luna,C,1.0,149
+confusion_count,claude-fable-5 -> gpt-5.6-sol,C,0.0,149
+confusion_count,claude-fable-5 -> gpt-5.6-terra,C,3.0,149
+confusion_count,claude-fable-5 -> gpt-6-astra,C,0.0,149
+confusion_count,claude-fable-5 -> gemini-3.1-pro-preview,C,1.0,149
+confusion_count,claude-fable-5 -> gemini-3.6-flash,C,1.0,149
+confusion_count,claude-fable-5 -> gemini-3.7-flash,C,2.0,149
+confusion_count,claude-fable-5 -> gemini-3.8-flash,C,1.0,149
+confusion_count,claude-fable-5 -> claude-fable-5,C,29.0,149
+confusion_count,claude-fable-5 -> claude-opus-4-6,C,6.0,149
+confusion_count,claude-fable-5 -> claude-opus-4-8,C,16.0,149
+confusion_count,claude-fable-5 -> claude-opus-5,C,18.0,149
+confusion_count,claude-fable-5 -> claude-sonnet-5,C,18.0,149
+confusion_count,claude-fable-5 -> qwen3.8-max,C,2.0,149
+confusion_count,claude-fable-5 -> glm-5.3,C,18.0,149
+confusion_count,claude-fable-5 -> glm-5.3-flash,C,27.0,149
+confusion_count,claude-fable-5 -> kimi-k3,C,5.0,149
+recall,claude-opus-4-6,C,0.58,150
+confusion_count,claude-opus-4-6 -> gpt-5.5,C,0.0,150
+confusion_count,claude-opus-4-6 -> gpt-5.6-luna,C,0.0,150
+confusion_count,claude-opus-4-6 -> gpt-5.6-sol,C,1.0,150
+confusion_count,claude-opus-4-6 -> gpt-5.6-terra,C,0.0,150
+confusion_count,claude-opus-4-6 -> gpt-6-astra,C,0.0,150
+confusion_count,claude-opus-4-6 -> gemini-3.1-pro-preview,C,2.0,150
+confusion_count,claude-opus-4-6 -> gemini-3.6-flash,C,1.0,150
+confusion_count,claude-opus-4-6 -> gemini-3.7-flash,C,1.0,150
+confusion_count,claude-opus-4-6 -> gemini-3.8-flash,C,1.0,150
+confusion_count,claude-opus-4-6 -> claude-fable-5,C,7.0,150
+confusion_count,claude-opus-4-6 -> claude-opus-4-6,C,87.0,150
+confusion_count,claude-opus-4-6 -> claude-opus-4-8,C,8.0,150
+confusion_count,claude-opus-4-6 -> claude-opus-5,C,10.0,150
+confusion_count,claude-opus-4-6 -> claude-sonnet-5,C,16.0,150
+confusion_count,claude-opus-4-6 -> qwen3.8-max,C,1.0,150
+confusion_count,claude-opus-4-6 -> glm-5.3,C,9.0,150
+confusion_count,claude-opus-4-6 -> glm-5.3-flash,C,6.0,150
+confusion_count,claude-opus-4-6 -> kimi-k3,C,0.0,150
+recall,claude-opus-4-8,C,0.29333333333333333,150
+confusion_count,claude-opus-4-8 -> gpt-5.5,C,2.0,150
+confusion_count,claude-opus-4-8 -> gpt-5.6-luna,C,0.0,150
+confusion_count,claude-opus-4-8 -> gpt-5.6-sol,C,2.0,150
+confusion_count,claude-opus-4-8 -> gpt-5.6-terra,C,3.0,150
+confusion_count,claude-opus-4-8 -> gpt-6-astra,C,4.0,150
+confusion_count,claude-opus-4-8 -> gemini-3.1-pro-preview,C,1.0,150
+confusion_count,claude-opus-4-8 -> gemini-3.6-flash,C,2.0,150
+confusion_count,claude-opus-4-8 -> gemini-3.7-flash,C,0.0,150
+confusion_count,claude-opus-4-8 -> gemini-3.8-flash,C,5.0,150
+confusion_count,claude-opus-4-8 -> claude-fable-5,C,14.0,150
+confusion_count,claude-opus-4-8 -> claude-opus-4-6,C,13.0,150
+confusion_count,claude-opus-4-8 -> claude-opus-4-8,C,44.0,150
+confusion_count,claude-opus-4-8 -> claude-opus-5,C,6.0,150
+confusion_count,claude-opus-4-8 -> claude-sonnet-5,C,30.0,150
+confusion_count,claude-opus-4-8 -> qwen3.8-max,C,4.0,150
+confusion_count,claude-opus-4-8 -> glm-5.3,C,12.0,150
+confusion_count,claude-opus-4-8 -> glm-5.3-flash,C,6.0,150
+confusion_count,claude-opus-4-8 -> kimi-k3,C,2.0,150
+recall,claude-opus-5,C,0.6333333333333333,150
+confusion_count,claude-opus-5 -> gpt-5.5,C,0.0,150
+confusion_count,claude-opus-5 -> gpt-5.6-luna,C,0.0,150
+confusion_count,claude-opus-5 -> gpt-5.6-sol,C,0.0,150
+confusion_count,claude-opus-5 -> gpt-5.6-terra,C,1.0,150
+confusion_count,claude-opus-5 -> gpt-6-astra,C,4.0,150
+confusion_count,claude-opus-5 -> gemini-3.1-pro-preview,C,1.0,150
+confusion_count,claude-opus-5 -> gemini-3.6-flash,C,0.0,150
+confusion_count,claude-opus-5 -> gemini-3.7-flash,C,0.0,150
+confusion_count,claude-opus-5 -> gemini-3.8-flash,C,0.0,150
+confusion_count,claude-opus-5 -> claude-fable-5,C,11.0,150
+confusion_count,claude-opus-5 -> claude-opus-4-6,C,6.0,150
+confusion_count,claude-opus-5 -> claude-opus-4-8,C,2.0,150
+confusion_count,claude-opus-5 -> claude-opus-5,C,95.0,150
+confusion_count,claude-opus-5 -> claude-sonnet-5,C,3.0,150
+confusion_count,claude-opus-5 -> qwen3.8-max,C,1.0,150
+confusion_count,claude-opus-5 -> glm-5.3,C,13.0,150
+confusion_count,claude-opus-5 -> glm-5.3-flash,C,9.0,150
+confusion_count,claude-opus-5 -> kimi-k3,C,4.0,150
+recall,claude-sonnet-5,C,0.4266666666666667,150
+confusion_count,claude-sonnet-5 -> gpt-5.5,C,2.0,150
+confusion_count,claude-sonnet-5 -> gpt-5.6-luna,C,1.0,150
+confusion_count,claude-sonnet-5 -> gpt-5.6-sol,C,0.0,150
+confusion_count,claude-sonnet-5 -> gpt-5.6-terra,C,0.0,150
+confusion_count,claude-sonnet-5 -> gpt-6-astra,C,1.0,150
+confusion_count,claude-sonnet-5 -> gemini-3.1-pro-preview,C,1.0,150
+confusion_count,claude-sonnet-5 -> gemini-3.6-flash,C,1.0,150
+confusion_count,claude-sonnet-5 -> gemini-3.7-flash,C,1.0,150
+confusion_count,claude-sonnet-5 -> gemini-3.8-flash,C,2.0,150
+confusion_count,claude-sonnet-5 -> claude-fable-5,C,12.0,150
+confusion_count,claude-sonnet-5 -> claude-opus-4-6,C,5.0,150
+confusion_count,claude-sonnet-5 -> claude-opus-4-8,C,20.0,150
+confusion_count,claude-sonnet-5 -> claude-opus-5,C,6.0,150
+confusion_count,claude-sonnet-5 -> claude-sonnet-5,C,64.0,150
+confusion_count,claude-sonnet-5 -> qwen3.8-max,C,5.0,150
+confusion_count,claude-sonnet-5 -> glm-5.3,C,16.0,150
+confusion_count,claude-sonnet-5 -> glm-5.3-flash,C,11.0,150
+confusion_count,claude-sonnet-5 -> kimi-k3,C,2.0,150
+recall,qwen3.8-max,C,0.46,150
+confusion_count,qwen3.8-max -> gpt-5.5,C,19.0,150
+confusion_count,qwen3.8-max -> gpt-5.6-luna,C,8.0,150
+confusion_count,qwen3.8-max -> gpt-5.6-sol,C,10.0,150
+confusion_count,qwen3.8-max -> gpt-5.6-terra,C,11.0,150
+confusion_count,qwen3.8-max -> gpt-6-astra,C,12.0,150
+confusion_count,qwen3.8-max -> gemini-3.1-pro-preview,C,0.0,150
+confusion_count,qwen3.8-max -> gemini-3.6-flash,C,2.0,150
+confusion_count,qwen3.8-max -> gemini-3.7-flash,C,1.0,150
+confusion_count,qwen3.8-max -> gemini-3.8-flash,C,3.0,150
+confusion_count,qwen3.8-max -> claude-fable-5,C,2.0,150
+confusion_count,qwen3.8-max -> claude-opus-4-6,C,2.0,150
+confusion_count,qwen3.8-max -> claude-opus-4-8,C,3.0,150
+confusion_count,qwen3.8-max -> claude-opus-5,C,0.0,150
+confusion_count,qwen3.8-max -> claude-sonnet-5,C,3.0,150
+confusion_count,qwen3.8-max -> qwen3.8-max,C,69.0,150
+confusion_count,qwen3.8-max -> glm-5.3,C,1.0,150
+confusion_count,qwen3.8-max -> glm-5.3-flash,C,0.0,150
+confusion_count,qwen3.8-max -> kimi-k3,C,4.0,150
+recall,glm-5.3,C,0.22,150
+confusion_count,glm-5.3 -> gpt-5.5,C,1.0,150
+confusion_count,glm-5.3 -> gpt-5.6-luna,C,1.0,150
+confusion_count,glm-5.3 -> gpt-5.6-sol,C,2.0,150
+confusion_count,glm-5.3 -> gpt-5.6-terra,C,0.0,150
+confusion_count,glm-5.3 -> gpt-6-astra,C,1.0,150
+confusion_count,glm-5.3 -> gemini-3.1-pro-preview,C,2.0,150
+confusion_count,glm-5.3 -> gemini-3.6-flash,C,0.0,150
+confusion_count,glm-5.3 -> gemini-3.7-flash,C,0.0,150
+confusion_count,glm-5.3 -> gemini-3.8-flash,C,2.0,150
+confusion_count,glm-5.3 -> claude-fable-5,C,23.0,150
+confusion_count,glm-5.3 -> claude-opus-4-6,C,7.0,150
+confusion_count,glm-5.3 -> claude-opus-4-8,C,9.0,150
+confusion_count,glm-5.3 -> claude-opus-5,C,20.0,150
+confusion_count,glm-5.3 -> claude-sonnet-5,C,13.0,150
+confusion_count,glm-5.3 -> qwen3.8-max,C,3.0,150
+confusion_count,glm-5.3 -> glm-5.3,C,33.0,150
+confusion_count,glm-5.3 -> glm-5.3-flash,C,28.0,150
+confusion_count,glm-5.3 -> kimi-k3,C,5.0,150
+recall,glm-5.3-flash,C,0.26666666666666666,150
+confusion_count,glm-5.3-flash -> gpt-5.5,C,2.0,150
+confusion_count,glm-5.3-flash -> gpt-5.6-luna,C,3.0,150
+confusion_count,glm-5.3-flash -> gpt-5.6-sol,C,0.0,150
+confusion_count,glm-5.3-flash -> gpt-5.6-terra,C,0.0,150
+confusion_count,glm-5.3-flash -> gpt-6-astra,C,3.0,150
+confusion_count,glm-5.3-flash -> gemini-3.1-pro-preview,C,0.0,150
+confusion_count,glm-5.3-flash -> gemini-3.6-flash,C,0.0,150
+confusion_count,glm-5.3-flash -> gemini-3.7-flash,C,1.0,150
+confusion_count,glm-5.3-flash -> gemini-3.8-flash,C,1.0,150
+confusion_count,glm-5.3-flash -> claude-fable-5,C,14.0,150
+confusion_count,glm-5.3-flash -> claude-opus-4-6,C,7.0,150
+confusion_count,glm-5.3-flash -> claude-opus-4-8,C,10.0,150
+confusion_count,glm-5.3-flash -> claude-opus-5,C,13.0,150
+confusion_count,glm-5.3-flash -> claude-sonnet-5,C,18.0,150
+confusion_count,glm-5.3-flash -> qwen3.8-max,C,3.0,150
+confusion_count,glm-5.3-flash -> glm-5.3,C,27.0,150
+confusion_count,glm-5.3-flash -> glm-5.3-flash,C,40.0,150
+confusion_count,glm-5.3-flash -> kimi-k3,C,8.0,150
+recall,kimi-k3,C,0.38666666666666666,150
+confusion_count,kimi-k3 -> gpt-5.5,C,20.0,150
+confusion_count,kimi-k3 -> gpt-5.6-luna,C,5.0,150
+confusion_count,kimi-k3 -> gpt-5.6-sol,C,10.0,150
+confusion_count,kimi-k3 -> gpt-5.6-terra,C,7.0,150
+confusion_count,kimi-k3 -> gpt-6-astra,C,6.0,150
+confusion_count,kimi-k3 -> gemini-3.1-pro-preview,C,0.0,150
+confusion_count,kimi-k3 -> gemini-3.6-flash,C,0.0,150
+confusion_count,kimi-k3 -> gemini-3.7-flash,C,0.0,150
+confusion_count,kimi-k3 -> gemini-3.8-flash,C,0.0,150
+confusion_count,kimi-k3 -> claude-fable-5,C,4.0,150
+confusion_count,kimi-k3 -> claude-opus-4-6,C,3.0,150
+confusion_count,kimi-k3 -> claude-opus-4-8,C,6.0,150
+confusion_count,kimi-k3 -> claude-opus-5,C,3.0,150
+confusion_count,kimi-k3 -> claude-sonnet-5,C,4.0,150
+confusion_count,kimi-k3 -> qwen3.8-max,C,7.0,150
+confusion_count,kimi-k3 -> glm-5.3,C,7.0,150
+confusion_count,kimi-k3 -> glm-5.3-flash,C,10.0,150
+confusion_count,kimi-k3 -> kimi-k3,C,58.0,150
+provider_recall,OpenAI,C,0.904,750
+provider_recall,Google,C,0.9616666666666667,600
+provider_recall,Anthropic,C,0.8237650200267023,749
+provider_recall,Qwen,C,0.21333333333333335,150
+provider_recall,ZAI,C,0.32,300
+provider_recall,Moonshot AI,C,0.20666666666666667,150
+fold_balanced_accuracy,0,C,0.4037037037037037,540
+fold_macro_f1,0,C,0.39593863753095826,540
+fold_accuracy,0,C,0.40370370370370373,540
+fold_mean_confidence,0,C,0.3802603822177374,540
+fold_log_loss,0,C,1.6541452170661375,540
+fold_brier,0,C,0.7240759798230639,540
+fold_ece_10,0,C,0.043734258855353925,540
+fold_provider_accuracy,0,C,0.7592592592592593,540
+fold_balanced_accuracy,1,C,0.41481481481481475,540
+fold_macro_f1,1,C,0.40738986308762853,540
+fold_accuracy,1,C,0.4148148148148148,540
+fold_mean_confidence,1,C,0.39336151310696016,540
+fold_log_loss,1,C,1.6024716130539505,540
+fold_brier,1,C,0.7075837231251713,540
+fold_ece_10,1,C,0.043846693419201575,540
+fold_provider_accuracy,1,C,0.7611111111111111,540
+fold_balanced_accuracy,2,C,0.41481481481481486,540
+fold_macro_f1,2,C,0.40769952393220693,540
+fold_accuracy,2,C,0.4148148148148148,540
+fold_mean_confidence,2,C,0.3911823399282658,540
+fold_log_loss,2,C,1.6762169534851583,540
+fold_brier,2,C,0.7186291109413135,540
+fold_ece_10,2,C,0.03472038476847129,540
+fold_provider_accuracy,2,C,0.7518518518518519,540
+fold_balanced_accuracy,3,C,0.413346104725415,539
+fold_macro_f1,3,C,0.4100018455595055,539
+fold_accuracy,3,C,0.4137291280148423,539
+fold_mean_confidence,3,C,0.3596652968581827,539
+fold_log_loss,3,C,1.6852069088495207,539
+fold_brier,3,C,0.7288545659661636,539
+fold_ece_10,3,C,0.05408599421235336,539
+fold_provider_accuracy,3,C,0.7476808905380334,539
+fold_balanced_accuracy,4,C,0.38703703703703707,540
+fold_macro_f1,4,C,0.3866087935377901,540
+fold_accuracy,4,C,0.387037037037037,540
+fold_mean_confidence,4,C,0.36905036133094665,540
+fold_log_loss,4,C,1.7389180297974274,540
+fold_brier,4,C,0.7433506763651448,540
+fold_ece_10,4,C,0.053860001079919166,540
+fold_provider_accuracy,4,C,0.7425925925925926,540
+character_length_quartile_balanced_accuracy,0,C,0.3100138106988851,678
+character_length_quartile_macro_f1,0,C,0.30679107803794864,678
+character_length_quartile_accuracy,0,C,0.3215339233038348,678
+character_length_quartile_mean_confidence,0,C,0.3725940936220492,678
+character_length_quartile_log_loss,0,C,1.9485834706948677,678
+character_length_quartile_brier,0,C,0.7973899955754906,678
+character_length_quartile_ece_10,0,C,0.05850582059601752,678
+character_length_quartile_provider_accuracy,0,C,0.672566371681416,678
+character_length_quartile_balanced_accuracy,1,C,0.3685792659505243,673
+character_length_quartile_macro_f1,1,C,0.35845841791827904,673
+character_length_quartile_accuracy,1,C,0.362555720653789,673
+character_length_quartile_mean_confidence,1,C,0.3741678508322117,673
+character_length_quartile_log_loss,1,C,1.7257805598364142,673
+character_length_quartile_brier,1,C,0.7473864132700572,673
+character_length_quartile_ece_10,1,C,0.030675179927207138,673
+character_length_quartile_provider_accuracy,1,C,0.7399702823179792,673
+character_length_quartile_balanced_accuracy,2,C,0.44890319554070296,673
+character_length_quartile_macro_f1,2,C,0.4419573730971165,673
+character_length_quartile_accuracy,2,C,0.45170876671619614,673
+character_length_quartile_mean_confidence,2,C,0.37467927727609546,673
+character_length_quartile_log_loss,2,C,1.5485864574540757,673
+character_length_quartile_brier,2,C,0.6927793430742282,673
+character_length_quartile_ece_10,2,C,0.0770294894401007,673
+character_length_quartile_provider_accuracy,2,C,0.7756315007429421,673
+character_length_quartile_balanced_accuracy,3,C,0.48368431336385775,675
+character_length_quartile_macro_f1,3,C,0.4792696743502277,675
+character_length_quartile_accuracy,3,C,0.4918518518518519,675
+character_length_quartile_mean_confidence,3,C,0.3934046881025656,675
+character_length_quartile_log_loss,3,C,1.461161344206986,675
+character_length_quartile_brier,3,C,0.6600829107754222,675
+character_length_quartile_ece_10,3,C,0.10354003242634828,675
+character_length_quartile_provider_accuracy,3,C,0.8222222222222222,675
+calibration_accuracy,1,C,0.14678899082568808,109
+calibration_confidence,1,C,0.17872270482430166,109
+calibration_accuracy,2,C,0.27002583979328165,774
+calibration_confidence,2,C,0.25676195574658817,774
+calibration_accuracy,3,C,0.3674911660777385,849
+calibration_confidence,3,C,0.34580278527858754,849
+calibration_accuracy,4,C,0.4874274661508704,517
+calibration_confidence,4,C,0.4447540655087428,517
+calibration_accuracy,5,C,0.5789473684210527,247
+calibration_confidence,5,C,0.5426118640759768,247
+calibration_accuracy,6,C,0.7264150943396226,106
+calibration_confidence,6,C,0.6408527246680241,106
+calibration_accuracy,7,C,0.8979591836734694,49
+calibration_confidence,7,C,0.748455199348543,49
+calibration_accuracy,8,C,0.9411764705882353,34
+calibration_confidence,8,C,0.8458973657368278,34
+calibration_accuracy,9,C,0.9285714285714286,14
+calibration_confidence,9,C,0.9294141124225245,14
+recall,gpt-5.5,D,0.48,150
+confusion_count,gpt-5.5 -> gpt-5.5,D,72.0,150
+confusion_count,gpt-5.5 -> gpt-5.6-luna,D,4.0,150
+confusion_count,gpt-5.5 -> gpt-5.6-sol,D,9.0,150
+confusion_count,gpt-5.5 -> gpt-5.6-terra,D,15.0,150
+confusion_count,gpt-5.5 -> gpt-6-astra,D,6.0,150
+confusion_count,gpt-5.5 -> gemini-3.1-pro-preview,D,1.0,150
+confusion_count,gpt-5.5 -> gemini-3.6-flash,D,0.0,150
+confusion_count,gpt-5.5 -> gemini-3.7-flash,D,0.0,150
+confusion_count,gpt-5.5 -> gemini-3.8-flash,D,0.0,150
+confusion_count,gpt-5.5 -> claude-fable-5,D,1.0,150
+confusion_count,gpt-5.5 -> claude-opus-4-6,D,0.0,150
+confusion_count,gpt-5.5 -> claude-opus-4-8,D,1.0,150
+confusion_count,gpt-5.5 -> claude-opus-5,D,2.0,150
+confusion_count,gpt-5.5 -> claude-sonnet-5,D,2.0,150
+confusion_count,gpt-5.5 -> qwen3.8-max,D,18.0,150
+confusion_count,gpt-5.5 -> glm-5.3,D,0.0,150
+confusion_count,gpt-5.5 -> glm-5.3-flash,D,1.0,150
+confusion_count,gpt-5.5 -> kimi-k3,D,18.0,150
+recall,gpt-5.6-luna,D,0.41333333333333333,150
+confusion_count,gpt-5.6-luna -> gpt-5.5,D,4.0,150
+confusion_count,gpt-5.6-luna -> gpt-5.6-luna,D,62.0,150
+confusion_count,gpt-5.6-luna -> gpt-5.6-sol,D,24.0,150
+confusion_count,gpt-5.6-luna -> gpt-5.6-terra,D,21.0,150
+confusion_count,gpt-5.6-luna -> gpt-6-astra,D,12.0,150
+confusion_count,gpt-5.6-luna -> gemini-3.1-pro-preview,D,2.0,150
+confusion_count,gpt-5.6-luna -> gemini-3.6-flash,D,0.0,150
+confusion_count,gpt-5.6-luna -> gemini-3.7-flash,D,0.0,150
+confusion_count,gpt-5.6-luna -> gemini-3.8-flash,D,1.0,150
+confusion_count,gpt-5.6-luna -> claude-fable-5,D,1.0,150
+confusion_count,gpt-5.6-luna -> claude-opus-4-6,D,1.0,150
+confusion_count,gpt-5.6-luna -> claude-opus-4-8,D,1.0,150
+confusion_count,gpt-5.6-luna -> claude-opus-5,D,1.0,150
+confusion_count,gpt-5.6-luna -> claude-sonnet-5,D,1.0,150
+confusion_count,gpt-5.6-luna -> qwen3.8-max,D,10.0,150
+confusion_count,gpt-5.6-luna -> glm-5.3,D,2.0,150
+confusion_count,gpt-5.6-luna -> glm-5.3-flash,D,3.0,150
+confusion_count,gpt-5.6-luna -> kimi-k3,D,4.0,150
+recall,gpt-5.6-sol,D,0.25333333333333335,150
+confusion_count,gpt-5.6-sol -> gpt-5.5,D,18.0,150
+confusion_count,gpt-5.6-sol -> gpt-5.6-luna,D,29.0,150
+confusion_count,gpt-5.6-sol -> gpt-5.6-sol,D,38.0,150
+confusion_count,gpt-5.6-sol -> gpt-5.6-terra,D,19.0,150
+confusion_count,gpt-5.6-sol -> gpt-6-astra,D,13.0,150
+confusion_count,gpt-5.6-sol -> gemini-3.1-pro-preview,D,0.0,150
+confusion_count,gpt-5.6-sol -> gemini-3.6-flash,D,0.0,150
+confusion_count,gpt-5.6-sol -> gemini-3.7-flash,D,2.0,150
+confusion_count,gpt-5.6-sol -> gemini-3.8-flash,D,1.0,150
+confusion_count,gpt-5.6-sol -> claude-fable-5,D,1.0,150
+confusion_count,gpt-5.6-sol -> claude-opus-4-6,D,0.0,150
+confusion_count,gpt-5.6-sol -> claude-opus-4-8,D,1.0,150
+confusion_count,gpt-5.6-sol -> claude-opus-5,D,3.0,150
+confusion_count,gpt-5.6-sol -> claude-sonnet-5,D,0.0,150
+confusion_count,gpt-5.6-sol -> qwen3.8-max,D,11.0,150
+confusion_count,gpt-5.6-sol -> glm-5.3,D,0.0,150
+confusion_count,gpt-5.6-sol -> glm-5.3-flash,D,1.0,150
+confusion_count,gpt-5.6-sol -> kimi-k3,D,13.0,150
+recall,gpt-5.6-terra,D,0.34,150
+confusion_count,gpt-5.6-terra -> gpt-5.5,D,13.0,150
+confusion_count,gpt-5.6-terra -> gpt-5.6-luna,D,26.0,150
+confusion_count,gpt-5.6-terra -> gpt-5.6-sol,D,21.0,150
+confusion_count,gpt-5.6-terra -> gpt-5.6-terra,D,51.0,150
+confusion_count,gpt-5.6-terra -> gpt-6-astra,D,11.0,150
+confusion_count,gpt-5.6-terra -> gemini-3.1-pro-preview,D,0.0,150
+confusion_count,gpt-5.6-terra -> gemini-3.6-flash,D,0.0,150
+confusion_count,gpt-5.6-terra -> gemini-3.7-flash,D,0.0,150
+confusion_count,gpt-5.6-terra -> gemini-3.8-flash,D,1.0,150
+confusion_count,gpt-5.6-terra -> claude-fable-5,D,2.0,150
+confusion_count,gpt-5.6-terra -> claude-opus-4-6,D,0.0,150
+confusion_count,gpt-5.6-terra -> claude-opus-4-8,D,3.0,150
+confusion_count,gpt-5.6-terra -> claude-opus-5,D,3.0,150
+confusion_count,gpt-5.6-terra -> claude-sonnet-5,D,1.0,150
+confusion_count,gpt-5.6-terra -> qwen3.8-max,D,11.0,150
+confusion_count,gpt-5.6-terra -> glm-5.3,D,1.0,150
+confusion_count,gpt-5.6-terra -> glm-5.3-flash,D,1.0,150
+confusion_count,gpt-5.6-terra -> kimi-k3,D,5.0,150
+recall,gpt-6-astra,D,0.74,150
+confusion_count,gpt-6-astra -> gpt-5.5,D,2.0,150
+confusion_count,gpt-6-astra -> gpt-5.6-luna,D,11.0,150
+confusion_count,gpt-6-astra -> gpt-5.6-sol,D,4.0,150
+confusion_count,gpt-6-astra -> gpt-5.6-terra,D,4.0,150
+confusion_count,gpt-6-astra -> gpt-6-astra,D,111.0,150
+confusion_count,gpt-6-astra -> gemini-3.1-pro-preview,D,1.0,150
+confusion_count,gpt-6-astra -> gemini-3.6-flash,D,0.0,150
+confusion_count,gpt-6-astra -> gemini-3.7-flash,D,0.0,150
+confusion_count,gpt-6-astra -> gemini-3.8-flash,D,0.0,150
+confusion_count,gpt-6-astra -> claude-fable-5,D,4.0,150
+confusion_count,gpt-6-astra -> claude-opus-4-6,D,0.0,150
+confusion_count,gpt-6-astra -> claude-opus-4-8,D,4.0,150
+confusion_count,gpt-6-astra -> claude-opus-5,D,0.0,150
+confusion_count,gpt-6-astra -> claude-sonnet-5,D,1.0,150
+confusion_count,gpt-6-astra -> qwen3.8-max,D,5.0,150
+confusion_count,gpt-6-astra -> glm-5.3,D,1.0,150
+confusion_count,gpt-6-astra -> glm-5.3-flash,D,1.0,150
+confusion_count,gpt-6-astra -> kimi-k3,D,1.0,150
+recall,gemini-3.1-pro-preview,D,0.8066666666666666,150
+confusion_count,gemini-3.1-pro-preview -> gpt-5.5,D,0.0,150
+confusion_count,gemini-3.1-pro-preview -> gpt-5.6-luna,D,0.0,150
+confusion_count,gemini-3.1-pro-preview -> gpt-5.6-sol,D,0.0,150
+confusion_count,gemini-3.1-pro-preview -> gpt-5.6-terra,D,0.0,150
+confusion_count,gemini-3.1-pro-preview -> gpt-6-astra,D,0.0,150
+confusion_count,gemini-3.1-pro-preview -> gemini-3.1-pro-preview,D,121.0,150
+confusion_count,gemini-3.1-pro-preview -> gemini-3.6-flash,D,18.0,150
+confusion_count,gemini-3.1-pro-preview -> gemini-3.7-flash,D,5.0,150
+confusion_count,gemini-3.1-pro-preview -> gemini-3.8-flash,D,3.0,150
+confusion_count,gemini-3.1-pro-preview -> claude-fable-5,D,0.0,150
+confusion_count,gemini-3.1-pro-preview -> claude-opus-4-6,D,0.0,150
+confusion_count,gemini-3.1-pro-preview -> claude-opus-4-8,D,3.0,150
+confusion_count,gemini-3.1-pro-preview -> claude-opus-5,D,0.0,150
+confusion_count,gemini-3.1-pro-preview -> claude-sonnet-5,D,0.0,150
+confusion_count,gemini-3.1-pro-preview -> qwen3.8-max,D,0.0,150
+confusion_count,gemini-3.1-pro-preview -> glm-5.3,D,0.0,150
+confusion_count,gemini-3.1-pro-preview -> glm-5.3-flash,D,0.0,150
+confusion_count,gemini-3.1-pro-preview -> kimi-k3,D,0.0,150
+recall,gemini-3.6-flash,D,0.5333333333333333,150
+confusion_count,gemini-3.6-flash -> gpt-5.5,D,0.0,150
+confusion_count,gemini-3.6-flash -> gpt-5.6-luna,D,0.0,150
+confusion_count,gemini-3.6-flash -> gpt-5.6-sol,D,1.0,150
+confusion_count,gemini-3.6-flash -> gpt-5.6-terra,D,0.0,150
+confusion_count,gemini-3.6-flash -> gpt-6-astra,D,0.0,150
+confusion_count,gemini-3.6-flash -> gemini-3.1-pro-preview,D,18.0,150
+confusion_count,gemini-3.6-flash -> gemini-3.6-flash,D,80.0,150
+confusion_count,gemini-3.6-flash -> gemini-3.7-flash,D,25.0,150
+confusion_count,gemini-3.6-flash -> gemini-3.8-flash,D,20.0,150
+confusion_count,gemini-3.6-flash -> claude-fable-5,D,0.0,150
+confusion_count,gemini-3.6-flash -> claude-opus-4-6,D,2.0,150
+confusion_count,gemini-3.6-flash -> claude-opus-4-8,D,2.0,150
+confusion_count,gemini-3.6-flash -> claude-opus-5,D,0.0,150
+confusion_count,gemini-3.6-flash -> claude-sonnet-5,D,1.0,150
+confusion_count,gemini-3.6-flash -> qwen3.8-max,D,1.0,150
+confusion_count,gemini-3.6-flash -> glm-5.3,D,0.0,150
+confusion_count,gemini-3.6-flash -> glm-5.3-flash,D,0.0,150
+confusion_count,gemini-3.6-flash -> kimi-k3,D,0.0,150
+recall,gemini-3.7-flash,D,0.38666666666666666,150
+confusion_count,gemini-3.7-flash -> gpt-5.5,D,0.0,150
+confusion_count,gemini-3.7-flash -> gpt-5.6-luna,D,0.0,150
+confusion_count,gemini-3.7-flash -> gpt-5.6-sol,D,1.0,150
+confusion_count,gemini-3.7-flash -> gpt-5.6-terra,D,0.0,150
+confusion_count,gemini-3.7-flash -> gpt-6-astra,D,1.0,150
+confusion_count,gemini-3.7-flash -> gemini-3.1-pro-preview,D,13.0,150
+confusion_count,gemini-3.7-flash -> gemini-3.6-flash,D,26.0,150
+confusion_count,gemini-3.7-flash -> gemini-3.7-flash,D,58.0,150
+confusion_count,gemini-3.7-flash -> gemini-3.8-flash,D,47.0,150
+confusion_count,gemini-3.7-flash -> claude-fable-5,D,0.0,150
+confusion_count,gemini-3.7-flash -> claude-opus-4-6,D,0.0,150
+confusion_count,gemini-3.7-flash -> claude-opus-4-8,D,1.0,150
+confusion_count,gemini-3.7-flash -> claude-opus-5,D,0.0,150
+confusion_count,gemini-3.7-flash -> claude-sonnet-5,D,0.0,150
+confusion_count,gemini-3.7-flash -> qwen3.8-max,D,1.0,150
+confusion_count,gemini-3.7-flash -> glm-5.3,D,1.0,150
+confusion_count,gemini-3.7-flash -> glm-5.3-flash,D,1.0,150
+confusion_count,gemini-3.7-flash -> kimi-k3,D,0.0,150
+recall,gemini-3.8-flash,D,0.43333333333333335,150
+confusion_count,gemini-3.8-flash -> gpt-5.5,D,0.0,150
+confusion_count,gemini-3.8-flash -> gpt-5.6-luna,D,0.0,150
+confusion_count,gemini-3.8-flash -> gpt-5.6-sol,D,2.0,150
+confusion_count,gemini-3.8-flash -> gpt-5.6-terra,D,0.0,150
+confusion_count,gemini-3.8-flash -> gpt-6-astra,D,1.0,150
+confusion_count,gemini-3.8-flash -> gemini-3.1-pro-preview,D,6.0,150
+confusion_count,gemini-3.8-flash -> gemini-3.6-flash,D,17.0,150
+confusion_count,gemini-3.8-flash -> gemini-3.7-flash,D,45.0,150
+confusion_count,gemini-3.8-flash -> gemini-3.8-flash,D,65.0,150
+confusion_count,gemini-3.8-flash -> claude-fable-5,D,1.0,150
+confusion_count,gemini-3.8-flash -> claude-opus-4-6,D,3.0,150
+confusion_count,gemini-3.8-flash -> claude-opus-4-8,D,2.0,150
+confusion_count,gemini-3.8-flash -> claude-opus-5,D,0.0,150
+confusion_count,gemini-3.8-flash -> claude-sonnet-5,D,2.0,150
+confusion_count,gemini-3.8-flash -> qwen3.8-max,D,2.0,150
+confusion_count,gemini-3.8-flash -> glm-5.3,D,0.0,150
+confusion_count,gemini-3.8-flash -> glm-5.3-flash,D,2.0,150
+confusion_count,gemini-3.8-flash -> kimi-k3,D,2.0,150
+recall,claude-fable-5,D,0.21476510067114093,149
+confusion_count,claude-fable-5 -> gpt-5.5,D,1.0,149
+confusion_count,claude-fable-5 -> gpt-5.6-luna,D,1.0,149
+confusion_count,claude-fable-5 -> gpt-5.6-sol,D,2.0,149
+confusion_count,claude-fable-5 -> gpt-5.6-terra,D,1.0,149
+confusion_count,claude-fable-5 -> gpt-6-astra,D,0.0,149
+confusion_count,claude-fable-5 -> gemini-3.1-pro-preview,D,2.0,149
+confusion_count,claude-fable-5 -> gemini-3.6-flash,D,2.0,149
+confusion_count,claude-fable-5 -> gemini-3.7-flash,D,2.0,149
+confusion_count,claude-fable-5 -> gemini-3.8-flash,D,1.0,149
+confusion_count,claude-fable-5 -> claude-fable-5,D,32.0,149
+confusion_count,claude-fable-5 -> claude-opus-4-6,D,12.0,149
+confusion_count,claude-fable-5 -> claude-opus-4-8,D,16.0,149
+confusion_count,claude-fable-5 -> claude-opus-5,D,11.0,149
+confusion_count,claude-fable-5 -> claude-sonnet-5,D,14.0,149
+confusion_count,claude-fable-5 -> qwen3.8-max,D,1.0,149
+confusion_count,claude-fable-5 -> glm-5.3,D,22.0,149
+confusion_count,claude-fable-5 -> glm-5.3-flash,D,25.0,149
+confusion_count,claude-fable-5 -> kimi-k3,D,4.0,149
+recall,claude-opus-4-6,D,0.7533333333333333,150
+confusion_count,claude-opus-4-6 -> gpt-5.5,D,0.0,150
+confusion_count,claude-opus-4-6 -> gpt-5.6-luna,D,1.0,150
+confusion_count,claude-opus-4-6 -> gpt-5.6-sol,D,1.0,150
+confusion_count,claude-opus-4-6 -> gpt-5.6-terra,D,0.0,150
+confusion_count,claude-opus-4-6 -> gpt-6-astra,D,0.0,150
+confusion_count,claude-opus-4-6 -> gemini-3.1-pro-preview,D,1.0,150
+confusion_count,claude-opus-4-6 -> gemini-3.6-flash,D,1.0,150
+confusion_count,claude-opus-4-6 -> gemini-3.7-flash,D,1.0,150
+confusion_count,claude-opus-4-6 -> gemini-3.8-flash,D,1.0,150
+confusion_count,claude-opus-4-6 -> claude-fable-5,D,6.0,150
+confusion_count,claude-opus-4-6 -> claude-opus-4-6,D,113.0,150
+confusion_count,claude-opus-4-6 -> claude-opus-4-8,D,5.0,150
+confusion_count,claude-opus-4-6 -> claude-opus-5,D,4.0,150
+confusion_count,claude-opus-4-6 -> claude-sonnet-5,D,8.0,150
+confusion_count,claude-opus-4-6 -> qwen3.8-max,D,1.0,150
+confusion_count,claude-opus-4-6 -> glm-5.3,D,2.0,150
+confusion_count,claude-opus-4-6 -> glm-5.3-flash,D,4.0,150
+confusion_count,claude-opus-4-6 -> kimi-k3,D,1.0,150
+recall,claude-opus-4-8,D,0.37333333333333335,150
+confusion_count,claude-opus-4-8 -> gpt-5.5,D,1.0,150
+confusion_count,claude-opus-4-8 -> gpt-5.6-luna,D,1.0,150
+confusion_count,claude-opus-4-8 -> gpt-5.6-sol,D,2.0,150
+confusion_count,claude-opus-4-8 -> gpt-5.6-terra,D,3.0,150
+confusion_count,claude-opus-4-8 -> gpt-6-astra,D,2.0,150
+confusion_count,claude-opus-4-8 -> gemini-3.1-pro-preview,D,1.0,150
+confusion_count,claude-opus-4-8 -> gemini-3.6-flash,D,1.0,150
+confusion_count,claude-opus-4-8 -> gemini-3.7-flash,D,3.0,150
+confusion_count,claude-opus-4-8 -> gemini-3.8-flash,D,5.0,150
+confusion_count,claude-opus-4-8 -> claude-fable-5,D,12.0,150
+confusion_count,claude-opus-4-8 -> claude-opus-4-6,D,8.0,150
+confusion_count,claude-opus-4-8 -> claude-opus-4-8,D,56.0,150
+confusion_count,claude-opus-4-8 -> claude-opus-5,D,4.0,150
+confusion_count,claude-opus-4-8 -> claude-sonnet-5,D,22.0,150
+confusion_count,claude-opus-4-8 -> qwen3.8-max,D,9.0,150
+confusion_count,claude-opus-4-8 -> glm-5.3,D,10.0,150
+confusion_count,claude-opus-4-8 -> glm-5.3-flash,D,8.0,150
+confusion_count,claude-opus-4-8 -> kimi-k3,D,2.0,150
+recall,claude-opus-5,D,0.76,150
+confusion_count,claude-opus-5 -> gpt-5.5,D,1.0,150
+confusion_count,claude-opus-5 -> gpt-5.6-luna,D,1.0,150
+confusion_count,claude-opus-5 -> gpt-5.6-sol,D,0.0,150
+confusion_count,claude-opus-5 -> gpt-5.6-terra,D,0.0,150
+confusion_count,claude-opus-5 -> gpt-6-astra,D,1.0,150
+confusion_count,claude-opus-5 -> gemini-3.1-pro-preview,D,1.0,150
+confusion_count,claude-opus-5 -> gemini-3.6-flash,D,0.0,150
+confusion_count,claude-opus-5 -> gemini-3.7-flash,D,0.0,150
+confusion_count,claude-opus-5 -> gemini-3.8-flash,D,0.0,150
+confusion_count,claude-opus-5 -> claude-fable-5,D,4.0,150
+confusion_count,claude-opus-5 -> claude-opus-4-6,D,3.0,150
+confusion_count,claude-opus-5 -> claude-opus-4-8,D,4.0,150
+confusion_count,claude-opus-5 -> claude-opus-5,D,114.0,150
+confusion_count,claude-opus-5 -> claude-sonnet-5,D,1.0,150
+confusion_count,claude-opus-5 -> qwen3.8-max,D,1.0,150
+confusion_count,claude-opus-5 -> glm-5.3,D,11.0,150
+confusion_count,claude-opus-5 -> glm-5.3-flash,D,3.0,150
+confusion_count,claude-opus-5 -> kimi-k3,D,5.0,150
+recall,claude-sonnet-5,D,0.5,150
+confusion_count,claude-sonnet-5 -> gpt-5.5,D,1.0,150
+confusion_count,claude-sonnet-5 -> gpt-5.6-luna,D,0.0,150
+confusion_count,claude-sonnet-5 -> gpt-5.6-sol,D,0.0,150
+confusion_count,claude-sonnet-5 -> gpt-5.6-terra,D,2.0,150
+confusion_count,claude-sonnet-5 -> gpt-6-astra,D,0.0,150
+confusion_count,claude-sonnet-5 -> gemini-3.1-pro-preview,D,1.0,150
+confusion_count,claude-sonnet-5 -> gemini-3.6-flash,D,1.0,150
+confusion_count,claude-sonnet-5 -> gemini-3.7-flash,D,1.0,150
+confusion_count,claude-sonnet-5 -> gemini-3.8-flash,D,1.0,150
+confusion_count,claude-sonnet-5 -> claude-fable-5,D,7.0,150
+confusion_count,claude-sonnet-5 -> claude-opus-4-6,D,7.0,150
+confusion_count,claude-sonnet-5 -> claude-opus-4-8,D,24.0,150
+confusion_count,claude-sonnet-5 -> claude-opus-5,D,3.0,150
+confusion_count,claude-sonnet-5 -> claude-sonnet-5,D,75.0,150
+confusion_count,claude-sonnet-5 -> qwen3.8-max,D,6.0,150
+confusion_count,claude-sonnet-5 -> glm-5.3,D,7.0,150
+confusion_count,claude-sonnet-5 -> glm-5.3-flash,D,10.0,150
+confusion_count,claude-sonnet-5 -> kimi-k3,D,4.0,150
+recall,qwen3.8-max,D,0.5133333333333333,150
+confusion_count,qwen3.8-max -> gpt-5.5,D,20.0,150
+confusion_count,qwen3.8-max -> gpt-5.6-luna,D,7.0,150
+confusion_count,qwen3.8-max -> gpt-5.6-sol,D,12.0,150
+confusion_count,qwen3.8-max -> gpt-5.6-terra,D,4.0,150
+confusion_count,qwen3.8-max -> gpt-6-astra,D,9.0,150
+confusion_count,qwen3.8-max -> gemini-3.1-pro-preview,D,0.0,150
+confusion_count,qwen3.8-max -> gemini-3.6-flash,D,2.0,150
+confusion_count,qwen3.8-max -> gemini-3.7-flash,D,2.0,150
+confusion_count,qwen3.8-max -> gemini-3.8-flash,D,2.0,150
+confusion_count,qwen3.8-max -> claude-fable-5,D,2.0,150
+confusion_count,qwen3.8-max -> claude-opus-4-6,D,1.0,150
+confusion_count,qwen3.8-max -> claude-opus-4-8,D,4.0,150
+confusion_count,qwen3.8-max -> claude-opus-5,D,0.0,150
+confusion_count,qwen3.8-max -> claude-sonnet-5,D,3.0,150
+confusion_count,qwen3.8-max -> qwen3.8-max,D,77.0,150
+confusion_count,qwen3.8-max -> glm-5.3,D,1.0,150
+confusion_count,qwen3.8-max -> glm-5.3-flash,D,1.0,150
+confusion_count,qwen3.8-max -> kimi-k3,D,3.0,150
+recall,glm-5.3,D,0.2,150
+confusion_count,glm-5.3 -> gpt-5.5,D,2.0,150
+confusion_count,glm-5.3 -> gpt-5.6-luna,D,1.0,150
+confusion_count,glm-5.3 -> gpt-5.6-sol,D,2.0,150
+confusion_count,glm-5.3 -> gpt-5.6-terra,D,0.0,150
+confusion_count,glm-5.3 -> gpt-6-astra,D,1.0,150
+confusion_count,glm-5.3 -> gemini-3.1-pro-preview,D,2.0,150
+confusion_count,glm-5.3 -> gemini-3.6-flash,D,1.0,150
+confusion_count,glm-5.3 -> gemini-3.7-flash,D,2.0,150
+confusion_count,glm-5.3 -> gemini-3.8-flash,D,0.0,150
+confusion_count,glm-5.3 -> claude-fable-5,D,27.0,150
+confusion_count,glm-5.3 -> claude-opus-4-6,D,8.0,150
+confusion_count,glm-5.3 -> claude-opus-4-8,D,4.0,150
+confusion_count,glm-5.3 -> claude-opus-5,D,17.0,150
+confusion_count,glm-5.3 -> claude-sonnet-5,D,14.0,150
+confusion_count,glm-5.3 -> qwen3.8-max,D,3.0,150
+confusion_count,glm-5.3 -> glm-5.3,D,30.0,150
+confusion_count,glm-5.3 -> glm-5.3-flash,D,27.0,150
+confusion_count,glm-5.3 -> kimi-k3,D,9.0,150
+recall,glm-5.3-flash,D,0.22666666666666666,150
+confusion_count,glm-5.3-flash -> gpt-5.5,D,3.0,150
+confusion_count,glm-5.3-flash -> gpt-5.6-luna,D,2.0,150
+confusion_count,glm-5.3-flash -> gpt-5.6-sol,D,2.0,150
+confusion_count,glm-5.3-flash -> gpt-5.6-terra,D,0.0,150
+confusion_count,glm-5.3-flash -> gpt-6-astra,D,1.0,150
+confusion_count,glm-5.3-flash -> gemini-3.1-pro-preview,D,0.0,150
+confusion_count,glm-5.3-flash -> gemini-3.6-flash,D,0.0,150
+confusion_count,glm-5.3-flash -> gemini-3.7-flash,D,1.0,150
+confusion_count,glm-5.3-flash -> gemini-3.8-flash,D,1.0,150
+confusion_count,glm-5.3-flash -> claude-fable-5,D,16.0,150
+confusion_count,glm-5.3-flash -> claude-opus-4-6,D,9.0,150
+confusion_count,glm-5.3-flash -> claude-opus-4-8,D,6.0,150
+confusion_count,glm-5.3-flash -> claude-opus-5,D,15.0,150
+confusion_count,glm-5.3-flash -> claude-sonnet-5,D,14.0,150
+confusion_count,glm-5.3-flash -> qwen3.8-max,D,3.0,150
+confusion_count,glm-5.3-flash -> glm-5.3,D,33.0,150
+confusion_count,glm-5.3-flash -> glm-5.3-flash,D,34.0,150
+confusion_count,glm-5.3-flash -> kimi-k3,D,10.0,150
+recall,kimi-k3,D,0.46,150
+confusion_count,kimi-k3 -> gpt-5.5,D,18.0,150
+confusion_count,kimi-k3 -> gpt-5.6-luna,D,3.0,150
+confusion_count,kimi-k3 -> gpt-5.6-sol,D,7.0,150
+confusion_count,kimi-k3 -> gpt-5.6-terra,D,6.0,150
+confusion_count,kimi-k3 -> gpt-6-astra,D,2.0,150
+confusion_count,kimi-k3 -> gemini-3.1-pro-preview,D,1.0,150
+confusion_count,kimi-k3 -> gemini-3.6-flash,D,0.0,150
+confusion_count,kimi-k3 -> gemini-3.7-flash,D,0.0,150
+confusion_count,kimi-k3 -> gemini-3.8-flash,D,0.0,150
+confusion_count,kimi-k3 -> claude-fable-5,D,5.0,150
+confusion_count,kimi-k3 -> claude-opus-4-6,D,2.0,150
+confusion_count,kimi-k3 -> claude-opus-4-8,D,7.0,150
+confusion_count,kimi-k3 -> claude-opus-5,D,7.0,150
+confusion_count,kimi-k3 -> claude-sonnet-5,D,3.0,150
+confusion_count,kimi-k3 -> qwen3.8-max,D,4.0,150
+confusion_count,kimi-k3 -> glm-5.3,D,9.0,150
+confusion_count,kimi-k3 -> glm-5.3-flash,D,7.0,150
+confusion_count,kimi-k3 -> kimi-k3,D,69.0,150
+provider_recall,OpenAI,D,0.8773333333333333,750
+provider_recall,Google,D,0.9433333333333334,600
+provider_recall,Anthropic,D,0.8144192256341789,749
+provider_recall,Qwen,D,0.36,150
+provider_recall,ZAI,D,0.32666666666666666,300
+provider_recall,Moonshot AI,D,0.29333333333333333,150
+fold_balanced_accuracy,0,D,0.4537037037037038,540
+fold_macro_f1,0,D,0.4459810729110117,540
+fold_accuracy,0,D,0.4537037037037037,540
+fold_mean_confidence,0,D,0.4456809915677751,540
+fold_log_loss,0,D,1.5848370599884105,540
+fold_brier,0,D,0.6816160345348069,540
+fold_ece_10,0,D,0.040721664710368324,540
+fold_provider_accuracy,0,D,0.7462962962962963,540
+fold_balanced_accuracy,1,D,0.4703703703703704,540
+fold_macro_f1,1,D,0.46248240885016745,540
+fold_accuracy,1,D,0.4703703703703704,540
+fold_mean_confidence,1,D,0.4694371654912718,540
+fold_log_loss,1,D,1.5436422240151442,540
+fold_brier,1,D,0.6637238228761578,540
+fold_ece_10,1,D,0.0422742790162713,540
+fold_provider_accuracy,1,D,0.7555555555555555,540
+fold_balanced_accuracy,2,D,0.49629629629629624,540
+fold_macro_f1,2,D,0.48322152430128607,540
+fold_accuracy,2,D,0.4962962962962963,540
+fold_mean_confidence,2,D,0.46434897150544874,540
+fold_log_loss,2,D,1.5322934140424191,540
+fold_brier,2,D,0.6484968063017881,540
+fold_ece_10,2,D,0.03518902710063949,540
+fold_provider_accuracy,2,D,0.7555555555555555,540
+fold_balanced_accuracy,3,D,0.4670498084291188,539
+fold_macro_f1,3,D,0.4601328118844269,539
+fold_accuracy,3,D,0.4675324675324675,539
+fold_mean_confidence,3,D,0.4212606639304563,539
+fold_log_loss,3,D,1.5857814590378978,539
+fold_brier,3,D,0.6794160597322173,539
+fold_ece_10,3,D,0.0476417350374319,539
+fold_provider_accuracy,3,D,0.7551020408163265,539
+fold_balanced_accuracy,4,D,0.44259259259259254,540
+fold_macro_f1,4,D,0.4341262037992372,540
+fold_accuracy,4,D,0.4425925925925926,540
+fold_mean_confidence,4,D,0.43050296324467313,540
+fold_log_loss,4,D,1.6506502547155089,540
+fold_brier,4,D,0.6939304188914308,540
+fold_ece_10,4,D,0.05756872961788816,540
+fold_provider_accuracy,4,D,0.7481481481481481,540
+character_length_quartile_balanced_accuracy,0,D,0.3646710335769253,678
+character_length_quartile_macro_f1,0,D,0.3561285860202085,678
+character_length_quartile_accuracy,0,D,0.3775811209439528,678
+character_length_quartile_mean_confidence,0,D,0.42937788410618855,678
+character_length_quartile_log_loss,0,D,1.887062932885659,678
+character_length_quartile_brier,0,D,0.7667902985302035,678
+character_length_quartile_ece_10,0,D,0.05559901557167649,678
+character_length_quartile_provider_accuracy,0,D,0.6651917404129793,678
+character_length_quartile_balanced_accuracy,1,D,0.4573691241473468,673
+character_length_quartile_macro_f1,1,D,0.4402874363761087,673
+character_length_quartile_accuracy,1,D,0.45022288261515603,673
+character_length_quartile_mean_confidence,1,D,0.43525387464556753,673
+character_length_quartile_log_loss,1,D,1.6588199180732563,673
+character_length_quartile_brier,1,D,0.7007045178709922,673
+character_length_quartile_ece_10,1,D,0.050173832094580505,673
+character_length_quartile_provider_accuracy,1,D,0.7280832095096582,673
+character_length_quartile_balanced_accuracy,2,D,0.4971102242793489,673
+character_length_quartile_macro_f1,2,D,0.4903475235799541,673
+character_length_quartile_accuracy,2,D,0.5022288261515602,673
+character_length_quartile_mean_confidence,2,D,0.4493961837407297,673
+character_length_quartile_log_loss,2,D,1.4391371747940331,673
+character_length_quartile_brier,2,D,0.6307611510707106,673
+character_length_quartile_ece_10,2,D,0.05494008767369968,673
+character_length_quartile_provider_accuracy,2,D,0.7860326894502229,673
+character_length_quartile_balanced_accuracy,3,D,0.5250435786566885,675
+character_length_quartile_macro_f1,3,D,0.5159082665785378,675
+character_length_quartile_accuracy,3,D,0.5348148148148149,675
+character_length_quartile_mean_confidence,3,D,0.47104541143332307,675
+character_length_quartile_log_loss,3,D,1.3311863835799482,675
+character_length_quartile_brier,3,D,0.5950211306676743,675
+character_length_quartile_ece_10,3,D,0.06600565404214247,675
+character_length_quartile_provider_accuracy,3,D,0.8296296296296296,675
+calibration_accuracy,1,D,0.15,100
+calibration_confidence,1,D,0.17640496594475047,100
+calibration_accuracy,2,D,0.2808988764044944,534
+calibration_confidence,2,D,0.2550710603138493,534
+calibration_accuracy,3,D,0.3722627737226277,685
+calibration_confidence,3,D,0.34797277824784845,685
+calibration_accuracy,4,D,0.4303030303030303,495
+calibration_confidence,4,D,0.4469429091763607,495
+calibration_accuracy,5,D,0.5769230769230769,338
+calibration_confidence,5,D,0.5447126967974785,338
+calibration_accuracy,6,D,0.6693877551020408,245
+calibration_confidence,6,D,0.646332195801937,245
+calibration_accuracy,7,D,0.7923076923076923,130
+calibration_confidence,7,D,0.7431330264624388,130
+calibration_accuracy,8,D,0.9433962264150944,106
+calibration_confidence,8,D,0.8471837429896162,106
+calibration_accuracy,9,D,0.9545454545454546,66
+calibration_confidence,9,D,0.9412691182618643,66
+recall,gpt-5.5,E_1.2,0.4866666666666667,150
+confusion_count,gpt-5.5 -> gpt-5.5,E_1.2,73.0,150
+confusion_count,gpt-5.5 -> gpt-5.6-luna,E_1.2,4.0,150
+confusion_count,gpt-5.5 -> gpt-5.6-sol,E_1.2,8.0,150
+confusion_count,gpt-5.5 -> gpt-5.6-terra,E_1.2,15.0,150
+confusion_count,gpt-5.5 -> gpt-6-astra,E_1.2,6.0,150
+confusion_count,gpt-5.5 -> gemini-3.1-pro-preview,E_1.2,1.0,150
+confusion_count,gpt-5.5 -> gemini-3.6-flash,E_1.2,1.0,150
+confusion_count,gpt-5.5 -> gemini-3.7-flash,E_1.2,0.0,150
+confusion_count,gpt-5.5 -> gemini-3.8-flash,E_1.2,0.0,150
+confusion_count,gpt-5.5 -> claude-fable-5,E_1.2,0.0,150
+confusion_count,gpt-5.5 -> claude-opus-4-6,E_1.2,0.0,150
+confusion_count,gpt-5.5 -> claude-opus-4-8,E_1.2,0.0,150
+confusion_count,gpt-5.5 -> claude-opus-5,E_1.2,3.0,150
+confusion_count,gpt-5.5 -> claude-sonnet-5,E_1.2,1.0,150
+confusion_count,gpt-5.5 -> qwen3.8-max,E_1.2,22.0,150
+confusion_count,gpt-5.5 -> glm-5.3,E_1.2,0.0,150
+confusion_count,gpt-5.5 -> glm-5.3-flash,E_1.2,2.0,150
+confusion_count,gpt-5.5 -> kimi-k3,E_1.2,14.0,150
+recall,gpt-5.6-luna,E_1.2,0.42,150
+confusion_count,gpt-5.6-luna -> gpt-5.5,E_1.2,10.0,150
+confusion_count,gpt-5.6-luna -> gpt-5.6-luna,E_1.2,63.0,150
+confusion_count,gpt-5.6-luna -> gpt-5.6-sol,E_1.2,23.0,150
+confusion_count,gpt-5.6-luna -> gpt-5.6-terra,E_1.2,21.0,150
+confusion_count,gpt-5.6-luna -> gpt-6-astra,E_1.2,11.0,150
+confusion_count,gpt-5.6-luna -> gemini-3.1-pro-preview,E_1.2,0.0,150
+confusion_count,gpt-5.6-luna -> gemini-3.6-flash,E_1.2,2.0,150
+confusion_count,gpt-5.6-luna -> gemini-3.7-flash,E_1.2,0.0,150
+confusion_count,gpt-5.6-luna -> gemini-3.8-flash,E_1.2,0.0,150
+confusion_count,gpt-5.6-luna -> claude-fable-5,E_1.2,1.0,150
+confusion_count,gpt-5.6-luna -> claude-opus-4-6,E_1.2,0.0,150
+confusion_count,gpt-5.6-luna -> claude-opus-4-8,E_1.2,0.0,150
+confusion_count,gpt-5.6-luna -> claude-opus-5,E_1.2,1.0,150
+confusion_count,gpt-5.6-luna -> claude-sonnet-5,E_1.2,1.0,150
+confusion_count,gpt-5.6-luna -> qwen3.8-max,E_1.2,10.0,150
+confusion_count,gpt-5.6-luna -> glm-5.3,E_1.2,3.0,150
+confusion_count,gpt-5.6-luna -> glm-5.3-flash,E_1.2,1.0,150
+confusion_count,gpt-5.6-luna -> kimi-k3,E_1.2,3.0,150
+recall,gpt-5.6-sol,E_1.2,0.29333333333333333,150
+confusion_count,gpt-5.6-sol -> gpt-5.5,E_1.2,18.0,150
+confusion_count,gpt-5.6-sol -> gpt-5.6-luna,E_1.2,29.0,150
+confusion_count,gpt-5.6-sol -> gpt-5.6-sol,E_1.2,44.0,150
+confusion_count,gpt-5.6-sol -> gpt-5.6-terra,E_1.2,16.0,150
+confusion_count,gpt-5.6-sol -> gpt-6-astra,E_1.2,14.0,150
+confusion_count,gpt-5.6-sol -> gemini-3.1-pro-preview,E_1.2,0.0,150
+confusion_count,gpt-5.6-sol -> gemini-3.6-flash,E_1.2,1.0,150
+confusion_count,gpt-5.6-sol -> gemini-3.7-flash,E_1.2,2.0,150
+confusion_count,gpt-5.6-sol -> gemini-3.8-flash,E_1.2,1.0,150
+confusion_count,gpt-5.6-sol -> claude-fable-5,E_1.2,1.0,150
+confusion_count,gpt-5.6-sol -> claude-opus-4-6,E_1.2,1.0,150
+confusion_count,gpt-5.6-sol -> claude-opus-4-8,E_1.2,1.0,150
+confusion_count,gpt-5.6-sol -> claude-opus-5,E_1.2,1.0,150
+confusion_count,gpt-5.6-sol -> claude-sonnet-5,E_1.2,0.0,150
+confusion_count,gpt-5.6-sol -> qwen3.8-max,E_1.2,9.0,150
+confusion_count,gpt-5.6-sol -> glm-5.3,E_1.2,1.0,150
+confusion_count,gpt-5.6-sol -> glm-5.3-flash,E_1.2,0.0,150
+confusion_count,gpt-5.6-sol -> kimi-k3,E_1.2,11.0,150
+recall,gpt-5.6-terra,E_1.2,0.34,150
+confusion_count,gpt-5.6-terra -> gpt-5.5,E_1.2,17.0,150
+confusion_count,gpt-5.6-terra -> gpt-5.6-luna,E_1.2,30.0,150
+confusion_count,gpt-5.6-terra -> gpt-5.6-sol,E_1.2,23.0,150
+confusion_count,gpt-5.6-terra -> gpt-5.6-terra,E_1.2,51.0,150
+confusion_count,gpt-5.6-terra -> gpt-6-astra,E_1.2,11.0,150
+confusion_count,gpt-5.6-terra -> gemini-3.1-pro-preview,E_1.2,0.0,150
+confusion_count,gpt-5.6-terra -> gemini-3.6-flash,E_1.2,1.0,150
+confusion_count,gpt-5.6-terra -> gemini-3.7-flash,E_1.2,0.0,150
+confusion_count,gpt-5.6-terra -> gemini-3.8-flash,E_1.2,0.0,150
+confusion_count,gpt-5.6-terra -> claude-fable-5,E_1.2,0.0,150
+confusion_count,gpt-5.6-terra -> claude-opus-4-6,E_1.2,1.0,150
+confusion_count,gpt-5.6-terra -> claude-opus-4-8,E_1.2,2.0,150
+confusion_count,gpt-5.6-terra -> claude-opus-5,E_1.2,1.0,150
+confusion_count,gpt-5.6-terra -> claude-sonnet-5,E_1.2,0.0,150
+confusion_count,gpt-5.6-terra -> qwen3.8-max,E_1.2,9.0,150
+confusion_count,gpt-5.6-terra -> glm-5.3,E_1.2,0.0,150
+confusion_count,gpt-5.6-terra -> glm-5.3-flash,E_1.2,0.0,150
+confusion_count,gpt-5.6-terra -> kimi-k3,E_1.2,4.0,150
+recall,gpt-6-astra,E_1.2,0.7333333333333333,150
+confusion_count,gpt-6-astra -> gpt-5.5,E_1.2,5.0,150
+confusion_count,gpt-6-astra -> gpt-5.6-luna,E_1.2,8.0,150
+confusion_count,gpt-6-astra -> gpt-5.6-sol,E_1.2,5.0,150
+confusion_count,gpt-6-astra -> gpt-5.6-terra,E_1.2,3.0,150
+confusion_count,gpt-6-astra -> gpt-6-astra,E_1.2,110.0,150
+confusion_count,gpt-6-astra -> gemini-3.1-pro-preview,E_1.2,0.0,150
+confusion_count,gpt-6-astra -> gemini-3.6-flash,E_1.2,0.0,150
+confusion_count,gpt-6-astra -> gemini-3.7-flash,E_1.2,0.0,150
+confusion_count,gpt-6-astra -> gemini-3.8-flash,E_1.2,1.0,150
+confusion_count,gpt-6-astra -> claude-fable-5,E_1.2,2.0,150
+confusion_count,gpt-6-astra -> claude-opus-4-6,E_1.2,1.0,150
+confusion_count,gpt-6-astra -> claude-opus-4-8,E_1.2,3.0,150
+confusion_count,gpt-6-astra -> claude-opus-5,E_1.2,0.0,150
+confusion_count,gpt-6-astra -> claude-sonnet-5,E_1.2,2.0,150
+confusion_count,gpt-6-astra -> qwen3.8-max,E_1.2,5.0,150
+confusion_count,gpt-6-astra -> glm-5.3,E_1.2,0.0,150
+confusion_count,gpt-6-astra -> glm-5.3-flash,E_1.2,2.0,150
+confusion_count,gpt-6-astra -> kimi-k3,E_1.2,3.0,150
+recall,gemini-3.1-pro-preview,E_1.2,0.82,150
+confusion_count,gemini-3.1-pro-preview -> gpt-5.5,E_1.2,0.0,150
+confusion_count,gemini-3.1-pro-preview -> gpt-5.6-luna,E_1.2,0.0,150
+confusion_count,gemini-3.1-pro-preview -> gpt-5.6-sol,E_1.2,0.0,150
+confusion_count,gemini-3.1-pro-preview -> gpt-5.6-terra,E_1.2,0.0,150
+confusion_count,gemini-3.1-pro-preview -> gpt-6-astra,E_1.2,1.0,150
+confusion_count,gemini-3.1-pro-preview -> gemini-3.1-pro-preview,E_1.2,123.0,150
+confusion_count,gemini-3.1-pro-preview -> gemini-3.6-flash,E_1.2,14.0,150
+confusion_count,gemini-3.1-pro-preview -> gemini-3.7-flash,E_1.2,8.0,150
+confusion_count,gemini-3.1-pro-preview -> gemini-3.8-flash,E_1.2,3.0,150
+confusion_count,gemini-3.1-pro-preview -> claude-fable-5,E_1.2,0.0,150
+confusion_count,gemini-3.1-pro-preview -> claude-opus-4-6,E_1.2,0.0,150
+confusion_count,gemini-3.1-pro-preview -> claude-opus-4-8,E_1.2,0.0,150
+confusion_count,gemini-3.1-pro-preview -> claude-opus-5,E_1.2,0.0,150
+confusion_count,gemini-3.1-pro-preview -> claude-sonnet-5,E_1.2,0.0,150
+confusion_count,gemini-3.1-pro-preview -> qwen3.8-max,E_1.2,1.0,150
+confusion_count,gemini-3.1-pro-preview -> glm-5.3,E_1.2,0.0,150
+confusion_count,gemini-3.1-pro-preview -> glm-5.3-flash,E_1.2,0.0,150
+confusion_count,gemini-3.1-pro-preview -> kimi-k3,E_1.2,0.0,150
+recall,gemini-3.6-flash,E_1.2,0.5,150
+confusion_count,gemini-3.6-flash -> gpt-5.5,E_1.2,1.0,150
+confusion_count,gemini-3.6-flash -> gpt-5.6-luna,E_1.2,0.0,150
+confusion_count,gemini-3.6-flash -> gpt-5.6-sol,E_1.2,0.0,150
+confusion_count,gemini-3.6-flash -> gpt-5.6-terra,E_1.2,0.0,150
+confusion_count,gemini-3.6-flash -> gpt-6-astra,E_1.2,0.0,150
+confusion_count,gemini-3.6-flash -> gemini-3.1-pro-preview,E_1.2,18.0,150
+confusion_count,gemini-3.6-flash -> gemini-3.6-flash,E_1.2,75.0,150
+confusion_count,gemini-3.6-flash -> gemini-3.7-flash,E_1.2,29.0,150
+confusion_count,gemini-3.6-flash -> gemini-3.8-flash,E_1.2,20.0,150
+confusion_count,gemini-3.6-flash -> claude-fable-5,E_1.2,0.0,150
+confusion_count,gemini-3.6-flash -> claude-opus-4-6,E_1.2,2.0,150
+confusion_count,gemini-3.6-flash -> claude-opus-4-8,E_1.2,1.0,150
+confusion_count,gemini-3.6-flash -> claude-opus-5,E_1.2,0.0,150
+confusion_count,gemini-3.6-flash -> claude-sonnet-5,E_1.2,2.0,150
+confusion_count,gemini-3.6-flash -> qwen3.8-max,E_1.2,1.0,150
+confusion_count,gemini-3.6-flash -> glm-5.3,E_1.2,0.0,150
+confusion_count,gemini-3.6-flash -> glm-5.3-flash,E_1.2,0.0,150
+confusion_count,gemini-3.6-flash -> kimi-k3,E_1.2,1.0,150
+recall,gemini-3.7-flash,E_1.2,0.4266666666666667,150
+confusion_count,gemini-3.7-flash -> gpt-5.5,E_1.2,1.0,150
+confusion_count,gemini-3.7-flash -> gpt-5.6-luna,E_1.2,0.0,150
+confusion_count,gemini-3.7-flash -> gpt-5.6-sol,E_1.2,0.0,150
+confusion_count,gemini-3.7-flash -> gpt-5.6-terra,E_1.2,0.0,150
+confusion_count,gemini-3.7-flash -> gpt-6-astra,E_1.2,0.0,150
+confusion_count,gemini-3.7-flash -> gemini-3.1-pro-preview,E_1.2,7.0,150
+confusion_count,gemini-3.7-flash -> gemini-3.6-flash,E_1.2,20.0,150
+confusion_count,gemini-3.7-flash -> gemini-3.7-flash,E_1.2,64.0,150
+confusion_count,gemini-3.7-flash -> gemini-3.8-flash,E_1.2,53.0,150
+confusion_count,gemini-3.7-flash -> claude-fable-5,E_1.2,0.0,150
+confusion_count,gemini-3.7-flash -> claude-opus-4-6,E_1.2,2.0,150
+confusion_count,gemini-3.7-flash -> claude-opus-4-8,E_1.2,1.0,150
+confusion_count,gemini-3.7-flash -> claude-opus-5,E_1.2,0.0,150
+confusion_count,gemini-3.7-flash -> claude-sonnet-5,E_1.2,0.0,150
+confusion_count,gemini-3.7-flash -> qwen3.8-max,E_1.2,1.0,150
+confusion_count,gemini-3.7-flash -> glm-5.3,E_1.2,0.0,150
+confusion_count,gemini-3.7-flash -> glm-5.3-flash,E_1.2,1.0,150
+confusion_count,gemini-3.7-flash -> kimi-k3,E_1.2,0.0,150
+recall,gemini-3.8-flash,E_1.2,0.48,150
+confusion_count,gemini-3.8-flash -> gpt-5.5,E_1.2,1.0,150
+confusion_count,gemini-3.8-flash -> gpt-5.6-luna,E_1.2,2.0,150
+confusion_count,gemini-3.8-flash -> gpt-5.6-sol,E_1.2,0.0,150
+confusion_count,gemini-3.8-flash -> gpt-5.6-terra,E_1.2,0.0,150
+confusion_count,gemini-3.8-flash -> gpt-6-astra,E_1.2,0.0,150
+confusion_count,gemini-3.8-flash -> gemini-3.1-pro-preview,E_1.2,10.0,150
+confusion_count,gemini-3.8-flash -> gemini-3.6-flash,E_1.2,17.0,150
+confusion_count,gemini-3.8-flash -> gemini-3.7-flash,E_1.2,44.0,150
+confusion_count,gemini-3.8-flash -> gemini-3.8-flash,E_1.2,72.0,150
+confusion_count,gemini-3.8-flash -> claude-fable-5,E_1.2,1.0,150
+confusion_count,gemini-3.8-flash -> claude-opus-4-6,E_1.2,0.0,150
+confusion_count,gemini-3.8-flash -> claude-opus-4-8,E_1.2,1.0,150
+confusion_count,gemini-3.8-flash -> claude-opus-5,E_1.2,0.0,150
+confusion_count,gemini-3.8-flash -> claude-sonnet-5,E_1.2,0.0,150
+confusion_count,gemini-3.8-flash -> qwen3.8-max,E_1.2,0.0,150
+confusion_count,gemini-3.8-flash -> glm-5.3,E_1.2,0.0,150
+confusion_count,gemini-3.8-flash -> glm-5.3-flash,E_1.2,1.0,150
+confusion_count,gemini-3.8-flash -> kimi-k3,E_1.2,1.0,150
+recall,claude-fable-5,E_1.2,0.19463087248322147,149
+confusion_count,claude-fable-5 -> gpt-5.5,E_1.2,1.0,149
+confusion_count,claude-fable-5 -> gpt-5.6-luna,E_1.2,3.0,149
+confusion_count,claude-fable-5 -> gpt-5.6-sol,E_1.2,1.0,149
+confusion_count,claude-fable-5 -> gpt-5.6-terra,E_1.2,0.0,149
+confusion_count,claude-fable-5 -> gpt-6-astra,E_1.2,0.0,149
+confusion_count,claude-fable-5 -> gemini-3.1-pro-preview,E_1.2,2.0,149
+confusion_count,claude-fable-5 -> gemini-3.6-flash,E_1.2,2.0,149
+confusion_count,claude-fable-5 -> gemini-3.7-flash,E_1.2,1.0,149
+confusion_count,claude-fable-5 -> gemini-3.8-flash,E_1.2,1.0,149
+confusion_count,claude-fable-5 -> claude-fable-5,E_1.2,29.0,149
+confusion_count,claude-fable-5 -> claude-opus-4-6,E_1.2,9.0,149
+confusion_count,claude-fable-5 -> claude-opus-4-8,E_1.2,19.0,149
+confusion_count,claude-fable-5 -> claude-opus-5,E_1.2,13.0,149
+confusion_count,claude-fable-5 -> claude-sonnet-5,E_1.2,14.0,149
+confusion_count,claude-fable-5 -> qwen3.8-max,E_1.2,2.0,149
+confusion_count,claude-fable-5 -> glm-5.3,E_1.2,24.0,149
+confusion_count,claude-fable-5 -> glm-5.3-flash,E_1.2,22.0,149
+confusion_count,claude-fable-5 -> kimi-k3,E_1.2,6.0,149
+recall,claude-opus-4-6,E_1.2,0.6666666666666666,150
+confusion_count,claude-opus-4-6 -> gpt-5.5,E_1.2,0.0,150
+confusion_count,claude-opus-4-6 -> gpt-5.6-luna,E_1.2,1.0,150
+confusion_count,claude-opus-4-6 -> gpt-5.6-sol,E_1.2,0.0,150
+confusion_count,claude-opus-4-6 -> gpt-5.6-terra,E_1.2,0.0,150
+confusion_count,claude-opus-4-6 -> gpt-6-astra,E_1.2,2.0,150
+confusion_count,claude-opus-4-6 -> gemini-3.1-pro-preview,E_1.2,3.0,150
+confusion_count,claude-opus-4-6 -> gemini-3.6-flash,E_1.2,3.0,150
+confusion_count,claude-opus-4-6 -> gemini-3.7-flash,E_1.2,0.0,150
+confusion_count,claude-opus-4-6 -> gemini-3.8-flash,E_1.2,2.0,150
+confusion_count,claude-opus-4-6 -> claude-fable-5,E_1.2,6.0,150
+confusion_count,claude-opus-4-6 -> claude-opus-4-6,E_1.2,100.0,150
+confusion_count,claude-opus-4-6 -> claude-opus-4-8,E_1.2,3.0,150
+confusion_count,claude-opus-4-6 -> claude-opus-5,E_1.2,3.0,150
+confusion_count,claude-opus-4-6 -> claude-sonnet-5,E_1.2,19.0,150
+confusion_count,claude-opus-4-6 -> qwen3.8-max,E_1.2,1.0,150
+confusion_count,claude-opus-4-6 -> glm-5.3,E_1.2,3.0,150
+confusion_count,claude-opus-4-6 -> glm-5.3-flash,E_1.2,4.0,150
+confusion_count,claude-opus-4-6 -> kimi-k3,E_1.2,0.0,150
+recall,claude-opus-4-8,E_1.2,0.36666666666666664,150
+confusion_count,claude-opus-4-8 -> gpt-5.5,E_1.2,3.0,150
+confusion_count,claude-opus-4-8 -> gpt-5.6-luna,E_1.2,1.0,150
+confusion_count,claude-opus-4-8 -> gpt-5.6-sol,E_1.2,1.0,150
+confusion_count,claude-opus-4-8 -> gpt-5.6-terra,E_1.2,3.0,150
+confusion_count,claude-opus-4-8 -> gpt-6-astra,E_1.2,2.0,150
+confusion_count,claude-opus-4-8 -> gemini-3.1-pro-preview,E_1.2,1.0,150
+confusion_count,claude-opus-4-8 -> gemini-3.6-flash,E_1.2,2.0,150
+confusion_count,claude-opus-4-8 -> gemini-3.7-flash,E_1.2,2.0,150
+confusion_count,claude-opus-4-8 -> gemini-3.8-flash,E_1.2,8.0,150
+confusion_count,claude-opus-4-8 -> claude-fable-5,E_1.2,19.0,150
+confusion_count,claude-opus-4-8 -> claude-opus-4-6,E_1.2,8.0,150
+confusion_count,claude-opus-4-8 -> claude-opus-4-8,E_1.2,55.0,150
+confusion_count,claude-opus-4-8 -> claude-opus-5,E_1.2,8.0,150
+confusion_count,claude-opus-4-8 -> claude-sonnet-5,E_1.2,16.0,150
+confusion_count,claude-opus-4-8 -> qwen3.8-max,E_1.2,5.0,150
+confusion_count,claude-opus-4-8 -> glm-5.3,E_1.2,7.0,150
+confusion_count,claude-opus-4-8 -> glm-5.3-flash,E_1.2,7.0,150
+confusion_count,claude-opus-4-8 -> kimi-k3,E_1.2,2.0,150
+recall,claude-opus-5,E_1.2,0.7066666666666667,150
+confusion_count,claude-opus-5 -> gpt-5.5,E_1.2,1.0,150
+confusion_count,claude-opus-5 -> gpt-5.6-luna,E_1.2,1.0,150
+confusion_count,claude-opus-5 -> gpt-5.6-sol,E_1.2,0.0,150
+confusion_count,claude-opus-5 -> gpt-5.6-terra,E_1.2,0.0,150
+confusion_count,claude-opus-5 -> gpt-6-astra,E_1.2,1.0,150
+confusion_count,claude-opus-5 -> gemini-3.1-pro-preview,E_1.2,2.0,150
+confusion_count,claude-opus-5 -> gemini-3.6-flash,E_1.2,0.0,150
+confusion_count,claude-opus-5 -> gemini-3.7-flash,E_1.2,0.0,150
+confusion_count,claude-opus-5 -> gemini-3.8-flash,E_1.2,0.0,150
+confusion_count,claude-opus-5 -> claude-fable-5,E_1.2,6.0,150
+confusion_count,claude-opus-5 -> claude-opus-4-6,E_1.2,3.0,150
+confusion_count,claude-opus-5 -> claude-opus-4-8,E_1.2,2.0,150
+confusion_count,claude-opus-5 -> claude-opus-5,E_1.2,106.0,150
+confusion_count,claude-opus-5 -> claude-sonnet-5,E_1.2,1.0,150
+confusion_count,claude-opus-5 -> qwen3.8-max,E_1.2,1.0,150
+confusion_count,claude-opus-5 -> glm-5.3,E_1.2,9.0,150
+confusion_count,claude-opus-5 -> glm-5.3-flash,E_1.2,11.0,150
+confusion_count,claude-opus-5 -> kimi-k3,E_1.2,6.0,150
+recall,claude-sonnet-5,E_1.2,0.5,150
+confusion_count,claude-sonnet-5 -> gpt-5.5,E_1.2,2.0,150
+confusion_count,claude-sonnet-5 -> gpt-5.6-luna,E_1.2,2.0,150
+confusion_count,claude-sonnet-5 -> gpt-5.6-sol,E_1.2,0.0,150
+confusion_count,claude-sonnet-5 -> gpt-5.6-terra,E_1.2,2.0,150
+confusion_count,claude-sonnet-5 -> gpt-6-astra,E_1.2,0.0,150
+confusion_count,claude-sonnet-5 -> gemini-3.1-pro-preview,E_1.2,0.0,150
+confusion_count,claude-sonnet-5 -> gemini-3.6-flash,E_1.2,2.0,150
+confusion_count,claude-sonnet-5 -> gemini-3.7-flash,E_1.2,0.0,150
+confusion_count,claude-sonnet-5 -> gemini-3.8-flash,E_1.2,1.0,150
+confusion_count,claude-sonnet-5 -> claude-fable-5,E_1.2,10.0,150
+confusion_count,claude-sonnet-5 -> claude-opus-4-6,E_1.2,13.0,150
+confusion_count,claude-sonnet-5 -> claude-opus-4-8,E_1.2,16.0,150
+confusion_count,claude-sonnet-5 -> claude-opus-5,E_1.2,3.0,150
+confusion_count,claude-sonnet-5 -> claude-sonnet-5,E_1.2,75.0,150
+confusion_count,claude-sonnet-5 -> qwen3.8-max,E_1.2,4.0,150
+confusion_count,claude-sonnet-5 -> glm-5.3,E_1.2,8.0,150
+confusion_count,claude-sonnet-5 -> glm-5.3-flash,E_1.2,10.0,150
+confusion_count,claude-sonnet-5 -> kimi-k3,E_1.2,2.0,150
+recall,qwen3.8-max,E_1.2,0.5266666666666666,150
+confusion_count,qwen3.8-max -> gpt-5.5,E_1.2,16.0,150
+confusion_count,qwen3.8-max -> gpt-5.6-luna,E_1.2,5.0,150
+confusion_count,qwen3.8-max -> gpt-5.6-sol,E_1.2,6.0,150
+confusion_count,qwen3.8-max -> gpt-5.6-terra,E_1.2,14.0,150
+confusion_count,qwen3.8-max -> gpt-6-astra,E_1.2,9.0,150
+confusion_count,qwen3.8-max -> gemini-3.1-pro-preview,E_1.2,1.0,150
+confusion_count,qwen3.8-max -> gemini-3.6-flash,E_1.2,3.0,150
+confusion_count,qwen3.8-max -> gemini-3.7-flash,E_1.2,1.0,150
+confusion_count,qwen3.8-max -> gemini-3.8-flash,E_1.2,2.0,150
+confusion_count,qwen3.8-max -> claude-fable-5,E_1.2,0.0,150
+confusion_count,qwen3.8-max -> claude-opus-4-6,E_1.2,0.0,150
+confusion_count,qwen3.8-max -> claude-opus-4-8,E_1.2,6.0,150
+confusion_count,qwen3.8-max -> claude-opus-5,E_1.2,0.0,150
+confusion_count,qwen3.8-max -> claude-sonnet-5,E_1.2,2.0,150
+confusion_count,qwen3.8-max -> qwen3.8-max,E_1.2,79.0,150
+confusion_count,qwen3.8-max -> glm-5.3,E_1.2,1.0,150
+confusion_count,qwen3.8-max -> glm-5.3-flash,E_1.2,1.0,150
+confusion_count,qwen3.8-max -> kimi-k3,E_1.2,4.0,150
+recall,glm-5.3,E_1.2,0.2,150
+confusion_count,glm-5.3 -> gpt-5.5,E_1.2,2.0,150
+confusion_count,glm-5.3 -> gpt-5.6-luna,E_1.2,1.0,150
+confusion_count,glm-5.3 -> gpt-5.6-sol,E_1.2,1.0,150
+confusion_count,glm-5.3 -> gpt-5.6-terra,E_1.2,3.0,150
+confusion_count,glm-5.3 -> gpt-6-astra,E_1.2,2.0,150
+confusion_count,glm-5.3 -> gemini-3.1-pro-preview,E_1.2,3.0,150
+confusion_count,glm-5.3 -> gemini-3.6-flash,E_1.2,0.0,150
+confusion_count,glm-5.3 -> gemini-3.7-flash,E_1.2,0.0,150
+confusion_count,glm-5.3 -> gemini-3.8-flash,E_1.2,0.0,150
+confusion_count,glm-5.3 -> claude-fable-5,E_1.2,25.0,150
+confusion_count,glm-5.3 -> claude-opus-4-6,E_1.2,8.0,150
+confusion_count,glm-5.3 -> claude-opus-4-8,E_1.2,6.0,150
+confusion_count,glm-5.3 -> claude-opus-5,E_1.2,24.0,150
+confusion_count,glm-5.3 -> claude-sonnet-5,E_1.2,10.0,150
+confusion_count,glm-5.3 -> qwen3.8-max,E_1.2,1.0,150
+confusion_count,glm-5.3 -> glm-5.3,E_1.2,30.0,150
+confusion_count,glm-5.3 -> glm-5.3-flash,E_1.2,25.0,150
+confusion_count,glm-5.3 -> kimi-k3,E_1.2,9.0,150
+recall,glm-5.3-flash,E_1.2,0.18666666666666668,150
+confusion_count,glm-5.3-flash -> gpt-5.5,E_1.2,2.0,150
+confusion_count,glm-5.3-flash -> gpt-5.6-luna,E_1.2,1.0,150
+confusion_count,glm-5.3-flash -> gpt-5.6-sol,E_1.2,1.0,150
+confusion_count,glm-5.3-flash -> gpt-5.6-terra,E_1.2,1.0,150
+confusion_count,glm-5.3-flash -> gpt-6-astra,E_1.2,2.0,150
+confusion_count,glm-5.3-flash -> gemini-3.1-pro-preview,E_1.2,0.0,150
+confusion_count,glm-5.3-flash -> gemini-3.6-flash,E_1.2,0.0,150
+confusion_count,glm-5.3-flash -> gemini-3.7-flash,E_1.2,0.0,150
+confusion_count,glm-5.3-flash -> gemini-3.8-flash,E_1.2,3.0,150
+confusion_count,glm-5.3-flash -> claude-fable-5,E_1.2,22.0,150
+confusion_count,glm-5.3-flash -> claude-opus-4-6,E_1.2,7.0,150
+confusion_count,glm-5.3-flash -> claude-opus-4-8,E_1.2,8.0,150
+confusion_count,glm-5.3-flash -> claude-opus-5,E_1.2,12.0,150
+confusion_count,glm-5.3-flash -> claude-sonnet-5,E_1.2,17.0,150
+confusion_count,glm-5.3-flash -> qwen3.8-max,E_1.2,2.0,150
+confusion_count,glm-5.3-flash -> glm-5.3,E_1.2,34.0,150
+confusion_count,glm-5.3-flash -> glm-5.3-flash,E_1.2,28.0,150
+confusion_count,glm-5.3-flash -> kimi-k3,E_1.2,10.0,150
+recall,kimi-k3,E_1.2,0.4066666666666667,150
+confusion_count,kimi-k3 -> gpt-5.5,E_1.2,21.0,150
+confusion_count,kimi-k3 -> gpt-5.6-luna,E_1.2,2.0,150
+confusion_count,kimi-k3 -> gpt-5.6-sol,E_1.2,14.0,150
+confusion_count,kimi-k3 -> gpt-5.6-terra,E_1.2,3.0,150
+confusion_count,kimi-k3 -> gpt-6-astra,E_1.2,2.0,150
+confusion_count,kimi-k3 -> gemini-3.1-pro-preview,E_1.2,1.0,150
+confusion_count,kimi-k3 -> gemini-3.6-flash,E_1.2,0.0,150
+confusion_count,kimi-k3 -> gemini-3.7-flash,E_1.2,0.0,150
+confusion_count,kimi-k3 -> gemini-3.8-flash,E_1.2,1.0,150
+confusion_count,kimi-k3 -> claude-fable-5,E_1.2,6.0,150
+confusion_count,kimi-k3 -> claude-opus-4-6,E_1.2,4.0,150
+confusion_count,kimi-k3 -> claude-opus-4-8,E_1.2,5.0,150
+confusion_count,kimi-k3 -> claude-opus-5,E_1.2,1.0,150
+confusion_count,kimi-k3 -> claude-sonnet-5,E_1.2,3.0,150
+confusion_count,kimi-k3 -> qwen3.8-max,E_1.2,9.0,150
+confusion_count,kimi-k3 -> glm-5.3,E_1.2,8.0,150
+confusion_count,kimi-k3 -> glm-5.3-flash,E_1.2,9.0,150
+confusion_count,kimi-k3 -> kimi-k3,E_1.2,61.0,150
+provider_recall,OpenAI,E_1.2,0.936,750
+provider_recall,Google,E_1.2,0.9666666666666667,600
+provider_recall,Anthropic,E_1.2,0.87716955941255,749
+provider_recall,Qwen,E_1.2,0.11333333333333333,150
+provider_recall,ZAI,E_1.2,0.19333333333333333,300
+provider_recall,Moonshot AI,E_1.2,0.05333333333333334,150
+fold_balanced_accuracy,0,E_1.2,0.46111111111111114,540
+fold_macro_f1,0,E_1.2,0.4530635887386904,540
+fold_accuracy,0,E_1.2,0.46111111111111114,540
+fold_mean_confidence,0,E_1.2,0.26458930264076064,540
+fold_log_loss,0,E_1.2,1.7835112850206998,540
+fold_brier,0,E_1.2,0.7450669628258161,540
+fold_ece_10,0,E_1.2,0.19652180847035053,540
+fold_provider_accuracy,0,E_1.2,0.7351851851851852,540
+fold_balanced_accuracy,1,E_1.2,0.4722222222222223,540
+fold_macro_f1,1,E_1.2,0.46235065590866564,540
+fold_accuracy,1,E_1.2,0.4722222222222222,540
+fold_mean_confidence,1,E_1.2,0.2839105540177441,540
+fold_log_loss,1,E_1.2,1.7493891835849085,540
+fold_brier,1,E_1.2,0.7235192389239931,540
+fold_ece_10,1,E_1.2,0.19681959456530176,540
+fold_provider_accuracy,1,E_1.2,0.774074074074074,540
+fold_balanced_accuracy,2,E_1.2,0.46111111111111114,540
+fold_macro_f1,2,E_1.2,0.45675243819085587,540
+fold_accuracy,2,E_1.2,0.46111111111111114,540
+fold_mean_confidence,2,E_1.2,0.27153566083636,540
+fold_log_loss,2,E_1.2,1.7731066355982812,540
+fold_brier,2,E_1.2,0.739585775704387,540
+fold_ece_10,2,E_1.2,0.1895754502747511,540
+fold_provider_accuracy,2,E_1.2,0.7388888888888889,540
+fold_balanced_accuracy,3,E_1.2,0.46890166028097063,539
+fold_macro_f1,3,E_1.2,0.4619697452628586,539
+fold_accuracy,3,E_1.2,0.46938775510204084,539
+fold_mean_confidence,3,E_1.2,0.25631708088655725,539
+fold_log_loss,3,E_1.2,1.768235272229839,539
+fold_brier,3,E_1.2,0.737698173155308,539
+fold_ece_10,3,E_1.2,0.21307067421548345,539
+fold_provider_accuracy,3,E_1.2,0.7439703153988868,539
+fold_balanced_accuracy,4,E_1.2,0.4296296296296296,540
+fold_macro_f1,4,E_1.2,0.42193173314147586,540
+fold_accuracy,4,E_1.2,0.42962962962962964,540
+fold_mean_confidence,4,E_1.2,0.2602677323802627,540
+fold_log_loss,4,E_1.2,1.8380410783540746,540
+fold_brier,4,E_1.2,0.7522003214143343,540
+fold_ece_10,4,E_1.2,0.16936189724936693,540
+fold_provider_accuracy,4,E_1.2,0.7537037037037037,540
+character_length_quartile_balanced_accuracy,0,E_1.2,0.36509413836428356,678
+character_length_quartile_macro_f1,0,E_1.2,0.36033810358305657,678
+character_length_quartile_accuracy,0,E_1.2,0.3746312684365782,678
+character_length_quartile_mean_confidence,0,E_1.2,0.26567111114082426,678
+character_length_quartile_log_loss,0,E_1.2,1.9883448706514402,678
+character_length_quartile_brier,0,E_1.2,0.7907818357252616,678
+character_length_quartile_ece_10,0,E_1.2,0.10896015729575394,678
+character_length_quartile_provider_accuracy,0,E_1.2,0.6740412979351033,678
+character_length_quartile_balanced_accuracy,1,E_1.2,0.42775430078896154,673
+character_length_quartile_macro_f1,1,E_1.2,0.4147355689191076,673
+character_length_quartile_accuracy,1,E_1.2,0.4234769687964339,673
+character_length_quartile_mean_confidence,1,E_1.2,0.2599105457310563,673
+character_length_quartile_log_loss,1,E_1.2,1.8442412419902514,673
+character_length_quartile_brier,1,E_1.2,0.7604605227883581,673
+character_length_quartile_ece_10,1,E_1.2,0.16356642306537758,673
+character_length_quartile_provider_accuracy,1,E_1.2,0.7280832095096582,673
+character_length_quartile_balanced_accuracy,2,E_1.2,0.4920562815403242,673
+character_length_quartile_macro_f1,2,E_1.2,0.484316571501529,673
+character_length_quartile_accuracy,2,E_1.2,0.49777117384843983,673
+character_length_quartile_mean_confidence,2,E_1.2,0.2671629072960238,673
+character_length_quartile_log_loss,2,E_1.2,1.6830691512762035,673
+character_length_quartile_brier,2,E_1.2,0.7158220990545153,673
+character_length_quartile_ece_10,2,E_1.2,0.23060826655241606,673
+character_length_quartile_provider_accuracy,2,E_1.2,0.7800891530460624,673
+character_length_quartile_balanced_accuracy,3,E_1.2,0.5276757908940466,675
+character_length_quartile_macro_f1,3,E_1.2,0.5209157694041926,675
+character_length_quartile_accuracy,3,E_1.2,0.5392592592592592,675
+character_length_quartile_mean_confidence,3,E_1.2,0.27655291005884364,675
+character_length_quartile_log_loss,3,E_1.2,1.6131660938417527,675
+character_length_quartile_brier,3,E_1.2,0.6911586186633127,675
+character_length_quartile_ece_10,3,E_1.2,0.2627063492004157,675
+character_length_quartile_provider_accuracy,3,E_1.2,0.8148148148148148,675
+calibration_accuracy,1,E_1.2,0.2667910447761194,536
+calibration_confidence,1,E_1.2,0.1733976663195588,536
+calibration_accuracy,2,E_1.2,0.4056140350877193,1425
+calibration_confidence,2,E_1.2,0.24527634601764522,1425
+calibration_accuracy,3,E_1.2,0.6252390057361377,523
+calibration_confidence,3,E_1.2,0.3391582210492988,523
+calibration_accuracy,4,E_1.2,0.8543046357615894,151
+calibration_confidence,4,E_1.2,0.4378935377453403,151
+calibration_accuracy,5,E_1.2,0.9615384615384616,52
+calibration_confidence,5,E_1.2,0.5327930601440047,52
+calibration_accuracy,6,E_1.2,0.9,10
+calibration_confidence,6,E_1.2,0.6250163838044015,10
+calibration_accuracy,7,E_1.2,1.0,1
+calibration_confidence,7,E_1.2,0.7491207219213514,1
+calibration_accuracy,8,E_1.2,1.0,1
+calibration_confidence,8,E_1.2,0.8525218122119467,1
+recall,gpt-5.5,E_2,0.47333333333333333,150
+confusion_count,gpt-5.5 -> gpt-5.5,E_2,71.0,150
+confusion_count,gpt-5.5 -> gpt-5.6-luna,E_2,5.0,150
+confusion_count,gpt-5.5 -> gpt-5.6-sol,E_2,9.0,150
+confusion_count,gpt-5.5 -> gpt-5.6-terra,E_2,13.0,150
+confusion_count,gpt-5.5 -> gpt-6-astra,E_2,7.0,150
+confusion_count,gpt-5.5 -> gemini-3.1-pro-preview,E_2,1.0,150
+confusion_count,gpt-5.5 -> gemini-3.6-flash,E_2,2.0,150
+confusion_count,gpt-5.5 -> gemini-3.7-flash,E_2,0.0,150
+confusion_count,gpt-5.5 -> gemini-3.8-flash,E_2,0.0,150
+confusion_count,gpt-5.5 -> claude-fable-5,E_2,1.0,150
+confusion_count,gpt-5.5 -> claude-opus-4-6,E_2,0.0,150
+confusion_count,gpt-5.5 -> claude-opus-4-8,E_2,0.0,150
+confusion_count,gpt-5.5 -> claude-opus-5,E_2,2.0,150
+confusion_count,gpt-5.5 -> claude-sonnet-5,E_2,1.0,150
+confusion_count,gpt-5.5 -> qwen3.8-max,E_2,23.0,150
+confusion_count,gpt-5.5 -> glm-5.3,E_2,0.0,150
+confusion_count,gpt-5.5 -> glm-5.3-flash,E_2,2.0,150
+confusion_count,gpt-5.5 -> kimi-k3,E_2,13.0,150
+recall,gpt-5.6-luna,E_2,0.4066666666666667,150
+confusion_count,gpt-5.6-luna -> gpt-5.5,E_2,12.0,150
+confusion_count,gpt-5.6-luna -> gpt-5.6-luna,E_2,61.0,150
+confusion_count,gpt-5.6-luna -> gpt-5.6-sol,E_2,21.0,150
+confusion_count,gpt-5.6-luna -> gpt-5.6-terra,E_2,20.0,150
+confusion_count,gpt-5.6-luna -> gpt-6-astra,E_2,13.0,150
+confusion_count,gpt-5.6-luna -> gemini-3.1-pro-preview,E_2,0.0,150
+confusion_count,gpt-5.6-luna -> gemini-3.6-flash,E_2,2.0,150
+confusion_count,gpt-5.6-luna -> gemini-3.7-flash,E_2,0.0,150
+confusion_count,gpt-5.6-luna -> gemini-3.8-flash,E_2,0.0,150
+confusion_count,gpt-5.6-luna -> claude-fable-5,E_2,0.0,150
+confusion_count,gpt-5.6-luna -> claude-opus-4-6,E_2,1.0,150
+confusion_count,gpt-5.6-luna -> claude-opus-4-8,E_2,0.0,150
+confusion_count,gpt-5.6-luna -> claude-opus-5,E_2,1.0,150
+confusion_count,gpt-5.6-luna -> claude-sonnet-5,E_2,1.0,150
+confusion_count,gpt-5.6-luna -> qwen3.8-max,E_2,10.0,150
+confusion_count,gpt-5.6-luna -> glm-5.3,E_2,2.0,150
+confusion_count,gpt-5.6-luna -> glm-5.3-flash,E_2,1.0,150
+confusion_count,gpt-5.6-luna -> kimi-k3,E_2,5.0,150
+recall,gpt-5.6-sol,E_2,0.25333333333333335,150
+confusion_count,gpt-5.6-sol -> gpt-5.5,E_2,20.0,150
+confusion_count,gpt-5.6-sol -> gpt-5.6-luna,E_2,31.0,150
+confusion_count,gpt-5.6-sol -> gpt-5.6-sol,E_2,38.0,150
+confusion_count,gpt-5.6-sol -> gpt-5.6-terra,E_2,13.0,150
+confusion_count,gpt-5.6-sol -> gpt-6-astra,E_2,13.0,150
+confusion_count,gpt-5.6-sol -> gemini-3.1-pro-preview,E_2,0.0,150
+confusion_count,gpt-5.6-sol -> gemini-3.6-flash,E_2,1.0,150
+confusion_count,gpt-5.6-sol -> gemini-3.7-flash,E_2,2.0,150
+confusion_count,gpt-5.6-sol -> gemini-3.8-flash,E_2,3.0,150
+confusion_count,gpt-5.6-sol -> claude-fable-5,E_2,2.0,150
+confusion_count,gpt-5.6-sol -> claude-opus-4-6,E_2,0.0,150
+confusion_count,gpt-5.6-sol -> claude-opus-4-8,E_2,3.0,150
+confusion_count,gpt-5.6-sol -> claude-opus-5,E_2,2.0,150
+confusion_count,gpt-5.6-sol -> claude-sonnet-5,E_2,0.0,150
+confusion_count,gpt-5.6-sol -> qwen3.8-max,E_2,7.0,150
+confusion_count,gpt-5.6-sol -> glm-5.3,E_2,1.0,150
+confusion_count,gpt-5.6-sol -> glm-5.3-flash,E_2,0.0,150
+confusion_count,gpt-5.6-sol -> kimi-k3,E_2,14.0,150
+recall,gpt-5.6-terra,E_2,0.34,150
+confusion_count,gpt-5.6-terra -> gpt-5.5,E_2,16.0,150
+confusion_count,gpt-5.6-terra -> gpt-5.6-luna,E_2,25.0,150
+confusion_count,gpt-5.6-terra -> gpt-5.6-sol,E_2,21.0,150
+confusion_count,gpt-5.6-terra -> gpt-5.6-terra,E_2,51.0,150
+confusion_count,gpt-5.6-terra -> gpt-6-astra,E_2,14.0,150
+confusion_count,gpt-5.6-terra -> gemini-3.1-pro-preview,E_2,0.0,150
+confusion_count,gpt-5.6-terra -> gemini-3.6-flash,E_2,1.0,150
+confusion_count,gpt-5.6-terra -> gemini-3.7-flash,E_2,0.0,150
+confusion_count,gpt-5.6-terra -> gemini-3.8-flash,E_2,1.0,150
+confusion_count,gpt-5.6-terra -> claude-fable-5,E_2,1.0,150
+confusion_count,gpt-5.6-terra -> claude-opus-4-6,E_2,2.0,150
+confusion_count,gpt-5.6-terra -> claude-opus-4-8,E_2,2.0,150
+confusion_count,gpt-5.6-terra -> claude-opus-5,E_2,1.0,150
+confusion_count,gpt-5.6-terra -> claude-sonnet-5,E_2,1.0,150
+confusion_count,gpt-5.6-terra -> qwen3.8-max,E_2,12.0,150
+confusion_count,gpt-5.6-terra -> glm-5.3,E_2,0.0,150
+confusion_count,gpt-5.6-terra -> glm-5.3-flash,E_2,0.0,150
+confusion_count,gpt-5.6-terra -> kimi-k3,E_2,2.0,150
+recall,gpt-6-astra,E_2,0.7466666666666667,150
+confusion_count,gpt-6-astra -> gpt-5.5,E_2,6.0,150
+confusion_count,gpt-6-astra -> gpt-5.6-luna,E_2,7.0,150
+confusion_count,gpt-6-astra -> gpt-5.6-sol,E_2,5.0,150
+confusion_count,gpt-6-astra -> gpt-5.6-terra,E_2,2.0,150
+confusion_count,gpt-6-astra -> gpt-6-astra,E_2,112.0,150
+confusion_count,gpt-6-astra -> gemini-3.1-pro-preview,E_2,0.0,150
+confusion_count,gpt-6-astra -> gemini-3.6-flash,E_2,0.0,150
+confusion_count,gpt-6-astra -> gemini-3.7-flash,E_2,0.0,150
+confusion_count,gpt-6-astra -> gemini-3.8-flash,E_2,1.0,150
+confusion_count,gpt-6-astra -> claude-fable-5,E_2,2.0,150
+confusion_count,gpt-6-astra -> claude-opus-4-6,E_2,0.0,150
+confusion_count,gpt-6-astra -> claude-opus-4-8,E_2,3.0,150
+confusion_count,gpt-6-astra -> claude-opus-5,E_2,1.0,150
+confusion_count,gpt-6-astra -> claude-sonnet-5,E_2,2.0,150
+confusion_count,gpt-6-astra -> qwen3.8-max,E_2,4.0,150
+confusion_count,gpt-6-astra -> glm-5.3,E_2,0.0,150
+confusion_count,gpt-6-astra -> glm-5.3-flash,E_2,2.0,150
+confusion_count,gpt-6-astra -> kimi-k3,E_2,3.0,150
+recall,gemini-3.1-pro-preview,E_2,0.8466666666666667,150
+confusion_count,gemini-3.1-pro-preview -> gpt-5.5,E_2,0.0,150
+confusion_count,gemini-3.1-pro-preview -> gpt-5.6-luna,E_2,0.0,150
+confusion_count,gemini-3.1-pro-preview -> gpt-5.6-sol,E_2,0.0,150
+confusion_count,gemini-3.1-pro-preview -> gpt-5.6-terra,E_2,0.0,150
+confusion_count,gemini-3.1-pro-preview -> gpt-6-astra,E_2,1.0,150
+confusion_count,gemini-3.1-pro-preview -> gemini-3.1-pro-preview,E_2,127.0,150
+confusion_count,gemini-3.1-pro-preview -> gemini-3.6-flash,E_2,13.0,150
+confusion_count,gemini-3.1-pro-preview -> gemini-3.7-flash,E_2,7.0,150
+confusion_count,gemini-3.1-pro-preview -> gemini-3.8-flash,E_2,1.0,150
+confusion_count,gemini-3.1-pro-preview -> claude-fable-5,E_2,0.0,150
+confusion_count,gemini-3.1-pro-preview -> claude-opus-4-6,E_2,0.0,150
+confusion_count,gemini-3.1-pro-preview -> claude-opus-4-8,E_2,1.0,150
+confusion_count,gemini-3.1-pro-preview -> claude-opus-5,E_2,0.0,150
+confusion_count,gemini-3.1-pro-preview -> claude-sonnet-5,E_2,0.0,150
+confusion_count,gemini-3.1-pro-preview -> qwen3.8-max,E_2,0.0,150
+confusion_count,gemini-3.1-pro-preview -> glm-5.3,E_2,0.0,150
+confusion_count,gemini-3.1-pro-preview -> glm-5.3-flash,E_2,0.0,150
+confusion_count,gemini-3.1-pro-preview -> kimi-k3,E_2,0.0,150
+recall,gemini-3.6-flash,E_2,0.5,150
+confusion_count,gemini-3.6-flash -> gpt-5.5,E_2,2.0,150
+confusion_count,gemini-3.6-flash -> gpt-5.6-luna,E_2,1.0,150
+confusion_count,gemini-3.6-flash -> gpt-5.6-sol,E_2,0.0,150
+confusion_count,gemini-3.6-flash -> gpt-5.6-terra,E_2,1.0,150
+confusion_count,gemini-3.6-flash -> gpt-6-astra,E_2,0.0,150
+confusion_count,gemini-3.6-flash -> gemini-3.1-pro-preview,E_2,17.0,150
+confusion_count,gemini-3.6-flash -> gemini-3.6-flash,E_2,75.0,150
+confusion_count,gemini-3.6-flash -> gemini-3.7-flash,E_2,25.0,150
+confusion_count,gemini-3.6-flash -> gemini-3.8-flash,E_2,20.0,150
+confusion_count,gemini-3.6-flash -> claude-fable-5,E_2,0.0,150
+confusion_count,gemini-3.6-flash -> claude-opus-4-6,E_2,3.0,150
+confusion_count,gemini-3.6-flash -> claude-opus-4-8,E_2,1.0,150
+confusion_count,gemini-3.6-flash -> claude-opus-5,E_2,0.0,150
+confusion_count,gemini-3.6-flash -> claude-sonnet-5,E_2,3.0,150
+confusion_count,gemini-3.6-flash -> qwen3.8-max,E_2,1.0,150
+confusion_count,gemini-3.6-flash -> glm-5.3,E_2,0.0,150
+confusion_count,gemini-3.6-flash -> glm-5.3-flash,E_2,0.0,150
+confusion_count,gemini-3.6-flash -> kimi-k3,E_2,1.0,150
+recall,gemini-3.7-flash,E_2,0.41333333333333333,150
+confusion_count,gemini-3.7-flash -> gpt-5.5,E_2,1.0,150
+confusion_count,gemini-3.7-flash -> gpt-5.6-luna,E_2,2.0,150
+confusion_count,gemini-3.7-flash -> gpt-5.6-sol,E_2,0.0,150
+confusion_count,gemini-3.7-flash -> gpt-5.6-terra,E_2,0.0,150
+confusion_count,gemini-3.7-flash -> gpt-6-astra,E_2,1.0,150
+confusion_count,gemini-3.7-flash -> gemini-3.1-pro-preview,E_2,7.0,150
+confusion_count,gemini-3.7-flash -> gemini-3.6-flash,E_2,18.0,150
+confusion_count,gemini-3.7-flash -> gemini-3.7-flash,E_2,62.0,150
+confusion_count,gemini-3.7-flash -> gemini-3.8-flash,E_2,54.0,150
+confusion_count,gemini-3.7-flash -> claude-fable-5,E_2,0.0,150
+confusion_count,gemini-3.7-flash -> claude-opus-4-6,E_2,0.0,150
+confusion_count,gemini-3.7-flash -> claude-opus-4-8,E_2,2.0,150
+confusion_count,gemini-3.7-flash -> claude-opus-5,E_2,1.0,150
+confusion_count,gemini-3.7-flash -> claude-sonnet-5,E_2,0.0,150
+confusion_count,gemini-3.7-flash -> qwen3.8-max,E_2,1.0,150
+confusion_count,gemini-3.7-flash -> glm-5.3,E_2,0.0,150
+confusion_count,gemini-3.7-flash -> glm-5.3-flash,E_2,1.0,150
+confusion_count,gemini-3.7-flash -> kimi-k3,E_2,0.0,150
+recall,gemini-3.8-flash,E_2,0.4533333333333333,150
+confusion_count,gemini-3.8-flash -> gpt-5.5,E_2,1.0,150
+confusion_count,gemini-3.8-flash -> gpt-5.6-luna,E_2,2.0,150
+confusion_count,gemini-3.8-flash -> gpt-5.6-sol,E_2,2.0,150
+confusion_count,gemini-3.8-flash -> gpt-5.6-terra,E_2,0.0,150
+confusion_count,gemini-3.8-flash -> gpt-6-astra,E_2,0.0,150
+confusion_count,gemini-3.8-flash -> gemini-3.1-pro-preview,E_2,10.0,150
+confusion_count,gemini-3.8-flash -> gemini-3.6-flash,E_2,20.0,150
+confusion_count,gemini-3.8-flash -> gemini-3.7-flash,E_2,39.0,150
+confusion_count,gemini-3.8-flash -> gemini-3.8-flash,E_2,68.0,150
+confusion_count,gemini-3.8-flash -> claude-fable-5,E_2,1.0,150
+confusion_count,gemini-3.8-flash -> claude-opus-4-6,E_2,2.0,150
+confusion_count,gemini-3.8-flash -> claude-opus-4-8,E_2,2.0,150
+confusion_count,gemini-3.8-flash -> claude-opus-5,E_2,0.0,150
+confusion_count,gemini-3.8-flash -> claude-sonnet-5,E_2,0.0,150
+confusion_count,gemini-3.8-flash -> qwen3.8-max,E_2,1.0,150
+confusion_count,gemini-3.8-flash -> glm-5.3,E_2,1.0,150
+confusion_count,gemini-3.8-flash -> glm-5.3-flash,E_2,0.0,150
+confusion_count,gemini-3.8-flash -> kimi-k3,E_2,1.0,150
+recall,claude-fable-5,E_2,0.20134228187919462,149
+confusion_count,claude-fable-5 -> gpt-5.5,E_2,1.0,149
+confusion_count,claude-fable-5 -> gpt-5.6-luna,E_2,3.0,149
+confusion_count,claude-fable-5 -> gpt-5.6-sol,E_2,1.0,149
+confusion_count,claude-fable-5 -> gpt-5.6-terra,E_2,1.0,149
+confusion_count,claude-fable-5 -> gpt-6-astra,E_2,0.0,149
+confusion_count,claude-fable-5 -> gemini-3.1-pro-preview,E_2,2.0,149
+confusion_count,claude-fable-5 -> gemini-3.6-flash,E_2,2.0,149
+confusion_count,claude-fable-5 -> gemini-3.7-flash,E_2,1.0,149
+confusion_count,claude-fable-5 -> gemini-3.8-flash,E_2,1.0,149
+confusion_count,claude-fable-5 -> claude-fable-5,E_2,30.0,149
+confusion_count,claude-fable-5 -> claude-opus-4-6,E_2,11.0,149
+confusion_count,claude-fable-5 -> claude-opus-4-8,E_2,21.0,149
+confusion_count,claude-fable-5 -> claude-opus-5,E_2,12.0,149
+confusion_count,claude-fable-5 -> claude-sonnet-5,E_2,14.0,149
+confusion_count,claude-fable-5 -> qwen3.8-max,E_2,1.0,149
+confusion_count,claude-fable-5 -> glm-5.3,E_2,22.0,149
+confusion_count,claude-fable-5 -> glm-5.3-flash,E_2,20.0,149
+confusion_count,claude-fable-5 -> kimi-k3,E_2,6.0,149
+recall,claude-opus-4-6,E_2,0.6733333333333333,150
+confusion_count,claude-opus-4-6 -> gpt-5.5,E_2,0.0,150
+confusion_count,claude-opus-4-6 -> gpt-5.6-luna,E_2,1.0,150
+confusion_count,claude-opus-4-6 -> gpt-5.6-sol,E_2,0.0,150
+confusion_count,claude-opus-4-6 -> gpt-5.6-terra,E_2,0.0,150
+confusion_count,claude-opus-4-6 -> gpt-6-astra,E_2,1.0,150
+confusion_count,claude-opus-4-6 -> gemini-3.1-pro-preview,E_2,3.0,150
+confusion_count,claude-opus-4-6 -> gemini-3.6-flash,E_2,3.0,150
+confusion_count,claude-opus-4-6 -> gemini-3.7-flash,E_2,0.0,150
+confusion_count,claude-opus-4-6 -> gemini-3.8-flash,E_2,4.0,150
+confusion_count,claude-opus-4-6 -> claude-fable-5,E_2,7.0,150
+confusion_count,claude-opus-4-6 -> claude-opus-4-6,E_2,101.0,150
+confusion_count,claude-opus-4-6 -> claude-opus-4-8,E_2,4.0,150
+confusion_count,claude-opus-4-6 -> claude-opus-5,E_2,4.0,150
+confusion_count,claude-opus-4-6 -> claude-sonnet-5,E_2,16.0,150
+confusion_count,claude-opus-4-6 -> qwen3.8-max,E_2,0.0,150
+confusion_count,claude-opus-4-6 -> glm-5.3,E_2,2.0,150
+confusion_count,claude-opus-4-6 -> glm-5.3-flash,E_2,4.0,150
+confusion_count,claude-opus-4-6 -> kimi-k3,E_2,0.0,150
+recall,claude-opus-4-8,E_2,0.37333333333333335,150
+confusion_count,claude-opus-4-8 -> gpt-5.5,E_2,3.0,150
+confusion_count,claude-opus-4-8 -> gpt-5.6-luna,E_2,0.0,150
+confusion_count,claude-opus-4-8 -> gpt-5.6-sol,E_2,1.0,150
+confusion_count,claude-opus-4-8 -> gpt-5.6-terra,E_2,3.0,150
+confusion_count,claude-opus-4-8 -> gpt-6-astra,E_2,1.0,150
+confusion_count,claude-opus-4-8 -> gemini-3.1-pro-preview,E_2,1.0,150
+confusion_count,claude-opus-4-8 -> gemini-3.6-flash,E_2,2.0,150
+confusion_count,claude-opus-4-8 -> gemini-3.7-flash,E_2,2.0,150
+confusion_count,claude-opus-4-8 -> gemini-3.8-flash,E_2,7.0,150
+confusion_count,claude-opus-4-8 -> claude-fable-5,E_2,18.0,150
+confusion_count,claude-opus-4-8 -> claude-opus-4-6,E_2,9.0,150
+confusion_count,claude-opus-4-8 -> claude-opus-4-8,E_2,56.0,150
+confusion_count,claude-opus-4-8 -> claude-opus-5,E_2,6.0,150
+confusion_count,claude-opus-4-8 -> claude-sonnet-5,E_2,16.0,150
+confusion_count,claude-opus-4-8 -> qwen3.8-max,E_2,8.0,150
+confusion_count,claude-opus-4-8 -> glm-5.3,E_2,7.0,150
+confusion_count,claude-opus-4-8 -> glm-5.3-flash,E_2,8.0,150
+confusion_count,claude-opus-4-8 -> kimi-k3,E_2,2.0,150
+recall,claude-opus-5,E_2,0.7133333333333334,150
+confusion_count,claude-opus-5 -> gpt-5.5,E_2,2.0,150
+confusion_count,claude-opus-5 -> gpt-5.6-luna,E_2,1.0,150
+confusion_count,claude-opus-5 -> gpt-5.6-sol,E_2,0.0,150
+confusion_count,claude-opus-5 -> gpt-5.6-terra,E_2,0.0,150
+confusion_count,claude-opus-5 -> gpt-6-astra,E_2,2.0,150
+confusion_count,claude-opus-5 -> gemini-3.1-pro-preview,E_2,1.0,150
+confusion_count,claude-opus-5 -> gemini-3.6-flash,E_2,0.0,150
+confusion_count,claude-opus-5 -> gemini-3.7-flash,E_2,0.0,150
+confusion_count,claude-opus-5 -> gemini-3.8-flash,E_2,0.0,150
+confusion_count,claude-opus-5 -> claude-fable-5,E_2,6.0,150
+confusion_count,claude-opus-5 -> claude-opus-4-6,E_2,3.0,150
+confusion_count,claude-opus-5 -> claude-opus-4-8,E_2,3.0,150
+confusion_count,claude-opus-5 -> claude-opus-5,E_2,107.0,150
+confusion_count,claude-opus-5 -> claude-sonnet-5,E_2,1.0,150
+confusion_count,claude-opus-5 -> qwen3.8-max,E_2,1.0,150
+confusion_count,claude-opus-5 -> glm-5.3,E_2,10.0,150
+confusion_count,claude-opus-5 -> glm-5.3-flash,E_2,8.0,150
+confusion_count,claude-opus-5 -> kimi-k3,E_2,5.0,150
+recall,claude-sonnet-5,E_2,0.49333333333333335,150
+confusion_count,claude-sonnet-5 -> gpt-5.5,E_2,2.0,150
+confusion_count,claude-sonnet-5 -> gpt-5.6-luna,E_2,2.0,150
+confusion_count,claude-sonnet-5 -> gpt-5.6-sol,E_2,0.0,150
+confusion_count,claude-sonnet-5 -> gpt-5.6-terra,E_2,2.0,150
+confusion_count,claude-sonnet-5 -> gpt-6-astra,E_2,0.0,150
+confusion_count,claude-sonnet-5 -> gemini-3.1-pro-preview,E_2,0.0,150
+confusion_count,claude-sonnet-5 -> gemini-3.6-flash,E_2,2.0,150
+confusion_count,claude-sonnet-5 -> gemini-3.7-flash,E_2,0.0,150
+confusion_count,claude-sonnet-5 -> gemini-3.8-flash,E_2,1.0,150
+confusion_count,claude-sonnet-5 -> claude-fable-5,E_2,10.0,150
+confusion_count,claude-sonnet-5 -> claude-opus-4-6,E_2,14.0,150
+confusion_count,claude-sonnet-5 -> claude-opus-4-8,E_2,16.0,150
+confusion_count,claude-sonnet-5 -> claude-opus-5,E_2,2.0,150
+confusion_count,claude-sonnet-5 -> claude-sonnet-5,E_2,74.0,150
+confusion_count,claude-sonnet-5 -> qwen3.8-max,E_2,6.0,150
+confusion_count,claude-sonnet-5 -> glm-5.3,E_2,7.0,150
+confusion_count,claude-sonnet-5 -> glm-5.3-flash,E_2,10.0,150
+confusion_count,claude-sonnet-5 -> kimi-k3,E_2,2.0,150
+recall,qwen3.8-max,E_2,0.56,150
+confusion_count,qwen3.8-max -> gpt-5.5,E_2,14.0,150
+confusion_count,qwen3.8-max -> gpt-5.6-luna,E_2,4.0,150
+confusion_count,qwen3.8-max -> gpt-5.6-sol,E_2,5.0,150
+confusion_count,qwen3.8-max -> gpt-5.6-terra,E_2,12.0,150
+confusion_count,qwen3.8-max -> gpt-6-astra,E_2,7.0,150
+confusion_count,qwen3.8-max -> gemini-3.1-pro-preview,E_2,1.0,150
+confusion_count,qwen3.8-max -> gemini-3.6-flash,E_2,3.0,150
+confusion_count,qwen3.8-max -> gemini-3.7-flash,E_2,2.0,150
+confusion_count,qwen3.8-max -> gemini-3.8-flash,E_2,3.0,150
+confusion_count,qwen3.8-max -> claude-fable-5,E_2,0.0,150
+confusion_count,qwen3.8-max -> claude-opus-4-6,E_2,0.0,150
+confusion_count,qwen3.8-max -> claude-opus-4-8,E_2,6.0,150
+confusion_count,qwen3.8-max -> claude-opus-5,E_2,0.0,150
+confusion_count,qwen3.8-max -> claude-sonnet-5,E_2,3.0,150
+confusion_count,qwen3.8-max -> qwen3.8-max,E_2,84.0,150
+confusion_count,qwen3.8-max -> glm-5.3,E_2,1.0,150
+confusion_count,qwen3.8-max -> glm-5.3-flash,E_2,1.0,150
+confusion_count,qwen3.8-max -> kimi-k3,E_2,4.0,150
+recall,glm-5.3,E_2,0.18,150
+confusion_count,glm-5.3 -> gpt-5.5,E_2,1.0,150
+confusion_count,glm-5.3 -> gpt-5.6-luna,E_2,0.0,150
+confusion_count,glm-5.3 -> gpt-5.6-sol,E_2,1.0,150
+confusion_count,glm-5.3 -> gpt-5.6-terra,E_2,3.0,150
+confusion_count,glm-5.3 -> gpt-6-astra,E_2,2.0,150
+confusion_count,glm-5.3 -> gemini-3.1-pro-preview,E_2,2.0,150
+confusion_count,glm-5.3 -> gemini-3.6-flash,E_2,0.0,150
+confusion_count,glm-5.3 -> gemini-3.7-flash,E_2,1.0,150
+confusion_count,glm-5.3 -> gemini-3.8-flash,E_2,0.0,150
+confusion_count,glm-5.3 -> claude-fable-5,E_2,27.0,150
+confusion_count,glm-5.3 -> claude-opus-4-6,E_2,9.0,150
+confusion_count,glm-5.3 -> claude-opus-4-8,E_2,6.0,150
+confusion_count,glm-5.3 -> claude-opus-5,E_2,22.0,150
+confusion_count,glm-5.3 -> claude-sonnet-5,E_2,12.0,150
+confusion_count,glm-5.3 -> qwen3.8-max,E_2,2.0,150
+confusion_count,glm-5.3 -> glm-5.3,E_2,27.0,150
+confusion_count,glm-5.3 -> glm-5.3-flash,E_2,24.0,150
+confusion_count,glm-5.3 -> kimi-k3,E_2,11.0,150
+recall,glm-5.3-flash,E_2,0.2,150
+confusion_count,glm-5.3-flash -> gpt-5.5,E_2,2.0,150
+confusion_count,glm-5.3-flash -> gpt-5.6-luna,E_2,1.0,150
+confusion_count,glm-5.3-flash -> gpt-5.6-sol,E_2,1.0,150
+confusion_count,glm-5.3-flash -> gpt-5.6-terra,E_2,1.0,150
+confusion_count,glm-5.3-flash -> gpt-6-astra,E_2,2.0,150
+confusion_count,glm-5.3-flash -> gemini-3.1-pro-preview,E_2,0.0,150
+confusion_count,glm-5.3-flash -> gemini-3.6-flash,E_2,0.0,150
+confusion_count,glm-5.3-flash -> gemini-3.7-flash,E_2,0.0,150
+confusion_count,glm-5.3-flash -> gemini-3.8-flash,E_2,3.0,150
+confusion_count,glm-5.3-flash -> claude-fable-5,E_2,26.0,150
+confusion_count,glm-5.3-flash -> claude-opus-4-6,E_2,8.0,150
+confusion_count,glm-5.3-flash -> claude-opus-4-8,E_2,8.0,150
+confusion_count,glm-5.3-flash -> claude-opus-5,E_2,10.0,150
+confusion_count,glm-5.3-flash -> claude-sonnet-5,E_2,13.0,150
+confusion_count,glm-5.3-flash -> qwen3.8-max,E_2,3.0,150
+confusion_count,glm-5.3-flash -> glm-5.3,E_2,31.0,150
+confusion_count,glm-5.3-flash -> glm-5.3-flash,E_2,30.0,150
+confusion_count,glm-5.3-flash -> kimi-k3,E_2,11.0,150
+recall,kimi-k3,E_2,0.41333333333333333,150
+confusion_count,kimi-k3 -> gpt-5.5,E_2,22.0,150
+confusion_count,kimi-k3 -> gpt-5.6-luna,E_2,2.0,150
+confusion_count,kimi-k3 -> gpt-5.6-sol,E_2,13.0,150
+confusion_count,kimi-k3 -> gpt-5.6-terra,E_2,4.0,150
+confusion_count,kimi-k3 -> gpt-6-astra,E_2,2.0,150
+confusion_count,kimi-k3 -> gemini-3.1-pro-preview,E_2,1.0,150
+confusion_count,kimi-k3 -> gemini-3.6-flash,E_2,0.0,150
+confusion_count,kimi-k3 -> gemini-3.7-flash,E_2,0.0,150
+confusion_count,kimi-k3 -> gemini-3.8-flash,E_2,1.0,150
+confusion_count,kimi-k3 -> claude-fable-5,E_2,6.0,150
+confusion_count,kimi-k3 -> claude-opus-4-6,E_2,4.0,150
+confusion_count,kimi-k3 -> claude-opus-4-8,E_2,5.0,150
+confusion_count,kimi-k3 -> claude-opus-5,E_2,4.0,150
+confusion_count,kimi-k3 -> claude-sonnet-5,E_2,3.0,150
+confusion_count,kimi-k3 -> qwen3.8-max,E_2,6.0,150
+confusion_count,kimi-k3 -> glm-5.3,E_2,7.0,150
+confusion_count,kimi-k3 -> glm-5.3-flash,E_2,8.0,150
+confusion_count,kimi-k3 -> kimi-k3,E_2,62.0,150
+provider_recall,OpenAI,E_2,0.9226666666666666,750
+provider_recall,Google,E_2,0.955,600
+provider_recall,Anthropic,E_2,0.8638184245660881,749
+provider_recall,Qwen,E_2,0.15333333333333332,150
+provider_recall,ZAI,E_2,0.20333333333333334,300
+provider_recall,Moonshot AI,E_2,0.08,150
+fold_balanced_accuracy,0,E_2,0.45370370370370366,540
+fold_macro_f1,0,E_2,0.4443184946860628,540
+fold_accuracy,0,E_2,0.4537037037037037,540
+fold_mean_confidence,0,E_2,0.2751709615152831,540
+fold_log_loss,0,E_2,1.7827322982636824,540
+fold_brier,0,E_2,0.7392118246715174,540
+fold_ece_10,0,E_2,0.17853274218842063,540
+fold_provider_accuracy,0,E_2,0.7351851851851852,540
+fold_balanced_accuracy,1,E_2,0.4703703703703705,540
+fold_macro_f1,1,E_2,0.4614805927323417,540
+fold_accuracy,1,E_2,0.4703703703703704,540
+fold_mean_confidence,1,E_2,0.29889581645518715,540
+fold_log_loss,1,E_2,1.744880817356931,540
+fold_brier,1,E_2,0.7156386338435666,540
+fold_ece_10,1,E_2,0.1722886423260198,540
+fold_provider_accuracy,1,E_2,0.7685185185185185,540
+fold_balanced_accuracy,2,E_2,0.46481481481481485,540
+fold_macro_f1,2,E_2,0.4579134118549439,540
+fold_accuracy,2,E_2,0.4648148148148148,540
+fold_mean_confidence,2,E_2,0.2858753720707224,540
+fold_log_loss,2,E_2,1.7584917698168077,540
+fold_brier,2,E_2,0.7295436328736078,540
+fold_ece_10,2,E_2,0.17893944274409254,540
+fold_provider_accuracy,2,E_2,0.7314814814814815,540
+fold_balanced_accuracy,3,E_2,0.4670498084291188,539
+fold_macro_f1,3,E_2,0.45737315841775356,539
+fold_accuracy,3,E_2,0.4675324675324675,539
+fold_mean_confidence,3,E_2,0.2686351323659456,539
+fold_log_loss,3,E_2,1.7524602179994886,539
+fold_brier,3,E_2,0.7278824882901644,539
+fold_ece_10,3,E_2,0.19924931108957153,539
+fold_provider_accuracy,3,E_2,0.7309833024118738,539
+fold_balanced_accuracy,4,E_2,0.43333333333333335,540
+fold_macro_f1,4,E_2,0.4229248025601091,540
+fold_accuracy,4,E_2,0.43333333333333335,540
+fold_mean_confidence,4,E_2,0.27052302355945645,540
+fold_log_loss,4,E_2,1.8313444836500634,540
+fold_brier,4,E_2,0.7440053113414579,540
+fold_ece_10,4,E_2,0.16281030977387687,540
+fold_provider_accuracy,4,E_2,0.7537037037037037,540
+character_length_quartile_balanced_accuracy,0,E_2,0.36190288794949993,678
+character_length_quartile_macro_f1,0,E_2,0.35623458921700923,678
+character_length_quartile_accuracy,0,E_2,0.37168141592920356,678
+character_length_quartile_mean_confidence,0,E_2,0.278226663943544,678
+character_length_quartile_log_loss,0,E_2,1.98916951296345,678
+character_length_quartile_brier,0,E_2,0.7872530620323037,678
+character_length_quartile_ece_10,0,E_2,0.09345475198565957,678
+character_length_quartile_provider_accuracy,0,E_2,0.6592920353982301,678
+character_length_quartile_balanced_accuracy,1,E_2,0.4348515085030584,673
+character_length_quartile_macro_f1,1,E_2,0.4204175926805826,673
+character_length_quartile_accuracy,1,E_2,0.4309063893016345,673
+character_length_quartile_mean_confidence,1,E_2,0.2699142532946302,673
+character_length_quartile_log_loss,1,E_2,1.8418858014681259,673
+character_length_quartile_brier,1,E_2,0.7539461260379289,673
+character_length_quartile_ece_10,1,E_2,0.16099213600700432,673
+character_length_quartile_provider_accuracy,1,E_2,0.7221396731054978,673
+character_length_quartile_balanced_accuracy,2,E_2,0.48571261396879095,673
+character_length_quartile_macro_f1,2,E_2,0.4750785452331392,673
+character_length_quartile_accuracy,2,E_2,0.4918276374442793,673
+character_length_quartile_mean_confidence,2,E_2,0.2802228451653818,673
+character_length_quartile_log_loss,2,E_2,1.6729469085585373,673
+character_length_quartile_brier,2,E_2,0.7059499282055539,673
+character_length_quartile_ece_10,2,E_2,0.21160479227889759,673
+character_length_quartile_provider_accuracy,2,E_2,0.7800891530460624,673
+character_length_quartile_balanced_accuracy,3,E_2,0.5259143616196053,675
+character_length_quartile_macro_f1,3,E_2,0.5157096967851689,675
+character_length_quartile_accuracy,3,E_2,0.5377777777777778,675
+character_length_quartile_mean_confidence,3,E_2,0.290911977292273,675
+character_length_quartile_log_loss,3,E_2,1.5909027750693372,675
+character_length_quartile_brier,3,E_2,0.677624767553946,675
+character_length_quartile_ece_10,3,E_2,0.24714685977813258,675
+character_length_quartile_provider_accuracy,3,E_2,0.8148148148148148,675
+calibration_accuracy,0,E_2,0.0,1
+calibration_confidence,0,E_2,0.09485751126189365,1
+calibration_accuracy,1,E_2,0.23954372623574144,526
+calibration_confidence,1,E_2,0.17318228531096425,526
+calibration_accuracy,2,E_2,0.4,1305
+calibration_confidence,2,E_2,0.24667552355619327,1305
+calibration_accuracy,3,E_2,0.5824175824175825,546
+calibration_confidence,3,E_2,0.3396019772405971,546
+calibration_accuracy,4,E_2,0.7906976744186046,215
+calibration_confidence,4,E_2,0.4440968841256422,215
+calibration_accuracy,5,E_2,0.9305555555555556,72
+calibration_confidence,5,E_2,0.5436588879997775,72
+calibration_accuracy,6,E_2,0.9655172413793104,29
+calibration_confidence,6,E_2,0.6305998075463615,29
+calibration_accuracy,7,E_2,1.0,4
+calibration_confidence,7,E_2,0.7345186310491665,4
+calibration_accuracy,8,E_2,1.0,1
+calibration_confidence,8,E_2,0.8728137245296586,1
+recall,gpt-5.5,E_3,0.4533333333333333,150
+confusion_count,gpt-5.5 -> gpt-5.5,E_3,68.0,150
+confusion_count,gpt-5.5 -> gpt-5.6-luna,E_3,5.0,150
+confusion_count,gpt-5.5 -> gpt-5.6-sol,E_3,9.0,150
+confusion_count,gpt-5.5 -> gpt-5.6-terra,E_3,15.0,150
+confusion_count,gpt-5.5 -> gpt-6-astra,E_3,8.0,150
+confusion_count,gpt-5.5 -> gemini-3.1-pro-preview,E_3,1.0,150
+confusion_count,gpt-5.5 -> gemini-3.6-flash,E_3,2.0,150
+confusion_count,gpt-5.5 -> gemini-3.7-flash,E_3,0.0,150
+confusion_count,gpt-5.5 -> gemini-3.8-flash,E_3,0.0,150
+confusion_count,gpt-5.5 -> claude-fable-5,E_3,1.0,150
+confusion_count,gpt-5.5 -> claude-opus-4-6,E_3,0.0,150
+confusion_count,gpt-5.5 -> claude-opus-4-8,E_3,1.0,150
+confusion_count,gpt-5.5 -> claude-opus-5,E_3,3.0,150
+confusion_count,gpt-5.5 -> claude-sonnet-5,E_3,0.0,150
+confusion_count,gpt-5.5 -> qwen3.8-max,E_3,23.0,150
+confusion_count,gpt-5.5 -> glm-5.3,E_3,0.0,150
+confusion_count,gpt-5.5 -> glm-5.3-flash,E_3,2.0,150
+confusion_count,gpt-5.5 -> kimi-k3,E_3,12.0,150
+recall,gpt-5.6-luna,E_3,0.38,150
+confusion_count,gpt-5.6-luna -> gpt-5.5,E_3,9.0,150
+confusion_count,gpt-5.6-luna -> gpt-5.6-luna,E_3,57.0,150
+confusion_count,gpt-5.6-luna -> gpt-5.6-sol,E_3,21.0,150
+confusion_count,gpt-5.6-luna -> gpt-5.6-terra,E_3,25.0,150
+confusion_count,gpt-5.6-luna -> gpt-6-astra,E_3,12.0,150
+confusion_count,gpt-5.6-luna -> gemini-3.1-pro-preview,E_3,0.0,150
+confusion_count,gpt-5.6-luna -> gemini-3.6-flash,E_3,2.0,150
+confusion_count,gpt-5.6-luna -> gemini-3.7-flash,E_3,0.0,150
+confusion_count,gpt-5.6-luna -> gemini-3.8-flash,E_3,1.0,150
+confusion_count,gpt-5.6-luna -> claude-fable-5,E_3,1.0,150
+confusion_count,gpt-5.6-luna -> claude-opus-4-6,E_3,1.0,150
+confusion_count,gpt-5.6-luna -> claude-opus-4-8,E_3,0.0,150
+confusion_count,gpt-5.6-luna -> claude-opus-5,E_3,1.0,150
+confusion_count,gpt-5.6-luna -> claude-sonnet-5,E_3,1.0,150
+confusion_count,gpt-5.6-luna -> qwen3.8-max,E_3,10.0,150
+confusion_count,gpt-5.6-luna -> glm-5.3,E_3,1.0,150
+confusion_count,gpt-5.6-luna -> glm-5.3-flash,E_3,1.0,150
+confusion_count,gpt-5.6-luna -> kimi-k3,E_3,7.0,150
+recall,gpt-5.6-sol,E_3,0.26,150
+confusion_count,gpt-5.6-sol -> gpt-5.5,E_3,18.0,150
+confusion_count,gpt-5.6-sol -> gpt-5.6-luna,E_3,30.0,150
+confusion_count,gpt-5.6-sol -> gpt-5.6-sol,E_3,39.0,150
+confusion_count,gpt-5.6-sol -> gpt-5.6-terra,E_3,17.0,150
+confusion_count,gpt-5.6-sol -> gpt-6-astra,E_3,9.0,150
+confusion_count,gpt-5.6-sol -> gemini-3.1-pro-preview,E_3,0.0,150
+confusion_count,gpt-5.6-sol -> gemini-3.6-flash,E_3,1.0,150
+confusion_count,gpt-5.6-sol -> gemini-3.7-flash,E_3,4.0,150
+confusion_count,gpt-5.6-sol -> gemini-3.8-flash,E_3,3.0,150
+confusion_count,gpt-5.6-sol -> claude-fable-5,E_3,2.0,150
+confusion_count,gpt-5.6-sol -> claude-opus-4-6,E_3,0.0,150
+confusion_count,gpt-5.6-sol -> claude-opus-4-8,E_3,4.0,150
+confusion_count,gpt-5.6-sol -> claude-opus-5,E_3,2.0,150
+confusion_count,gpt-5.6-sol -> claude-sonnet-5,E_3,0.0,150
+confusion_count,gpt-5.6-sol -> qwen3.8-max,E_3,6.0,150
+confusion_count,gpt-5.6-sol -> glm-5.3,E_3,1.0,150
+confusion_count,gpt-5.6-sol -> glm-5.3-flash,E_3,0.0,150
+confusion_count,gpt-5.6-sol -> kimi-k3,E_3,14.0,150
+recall,gpt-5.6-terra,E_3,0.31333333333333335,150
+confusion_count,gpt-5.6-terra -> gpt-5.5,E_3,16.0,150
+confusion_count,gpt-5.6-terra -> gpt-5.6-luna,E_3,25.0,150
+confusion_count,gpt-5.6-terra -> gpt-5.6-sol,E_3,19.0,150
+confusion_count,gpt-5.6-terra -> gpt-5.6-terra,E_3,47.0,150
+confusion_count,gpt-5.6-terra -> gpt-6-astra,E_3,13.0,150
+confusion_count,gpt-5.6-terra -> gemini-3.1-pro-preview,E_3,0.0,150
+confusion_count,gpt-5.6-terra -> gemini-3.6-flash,E_3,1.0,150
+confusion_count,gpt-5.6-terra -> gemini-3.7-flash,E_3,0.0,150
+confusion_count,gpt-5.6-terra -> gemini-3.8-flash,E_3,1.0,150
+confusion_count,gpt-5.6-terra -> claude-fable-5,E_3,1.0,150
+confusion_count,gpt-5.6-terra -> claude-opus-4-6,E_3,2.0,150
+confusion_count,gpt-5.6-terra -> claude-opus-4-8,E_3,2.0,150
+confusion_count,gpt-5.6-terra -> claude-opus-5,E_3,2.0,150
+confusion_count,gpt-5.6-terra -> claude-sonnet-5,E_3,1.0,150
+confusion_count,gpt-5.6-terra -> qwen3.8-max,E_3,15.0,150
+confusion_count,gpt-5.6-terra -> glm-5.3,E_3,1.0,150
+confusion_count,gpt-5.6-terra -> glm-5.3-flash,E_3,1.0,150
+confusion_count,gpt-5.6-terra -> kimi-k3,E_3,3.0,150
+recall,gpt-6-astra,E_3,0.74,150
+confusion_count,gpt-6-astra -> gpt-5.5,E_3,5.0,150
+confusion_count,gpt-6-astra -> gpt-5.6-luna,E_3,7.0,150
+confusion_count,gpt-6-astra -> gpt-5.6-sol,E_3,6.0,150
+confusion_count,gpt-6-astra -> gpt-5.6-terra,E_3,2.0,150
+confusion_count,gpt-6-astra -> gpt-6-astra,E_3,111.0,150
+confusion_count,gpt-6-astra -> gemini-3.1-pro-preview,E_3,0.0,150
+confusion_count,gpt-6-astra -> gemini-3.6-flash,E_3,0.0,150
+confusion_count,gpt-6-astra -> gemini-3.7-flash,E_3,0.0,150
+confusion_count,gpt-6-astra -> gemini-3.8-flash,E_3,1.0,150
+confusion_count,gpt-6-astra -> claude-fable-5,E_3,2.0,150
+confusion_count,gpt-6-astra -> claude-opus-4-6,E_3,0.0,150
+confusion_count,gpt-6-astra -> claude-opus-4-8,E_3,3.0,150
+confusion_count,gpt-6-astra -> claude-opus-5,E_3,1.0,150
+confusion_count,gpt-6-astra -> claude-sonnet-5,E_3,2.0,150
+confusion_count,gpt-6-astra -> qwen3.8-max,E_3,4.0,150
+confusion_count,gpt-6-astra -> glm-5.3,E_3,0.0,150
+confusion_count,gpt-6-astra -> glm-5.3-flash,E_3,3.0,150
+confusion_count,gpt-6-astra -> kimi-k3,E_3,3.0,150
+recall,gemini-3.1-pro-preview,E_3,0.8333333333333334,150
+confusion_count,gemini-3.1-pro-preview -> gpt-5.5,E_3,0.0,150
+confusion_count,gemini-3.1-pro-preview -> gpt-5.6-luna,E_3,0.0,150
+confusion_count,gemini-3.1-pro-preview -> gpt-5.6-sol,E_3,0.0,150
+confusion_count,gemini-3.1-pro-preview -> gpt-5.6-terra,E_3,0.0,150
+confusion_count,gemini-3.1-pro-preview -> gpt-6-astra,E_3,1.0,150
+confusion_count,gemini-3.1-pro-preview -> gemini-3.1-pro-preview,E_3,125.0,150
+confusion_count,gemini-3.1-pro-preview -> gemini-3.6-flash,E_3,12.0,150
+confusion_count,gemini-3.1-pro-preview -> gemini-3.7-flash,E_3,8.0,150
+confusion_count,gemini-3.1-pro-preview -> gemini-3.8-flash,E_3,3.0,150
+confusion_count,gemini-3.1-pro-preview -> claude-fable-5,E_3,0.0,150
+confusion_count,gemini-3.1-pro-preview -> claude-opus-4-6,E_3,0.0,150
+confusion_count,gemini-3.1-pro-preview -> claude-opus-4-8,E_3,1.0,150
+confusion_count,gemini-3.1-pro-preview -> claude-opus-5,E_3,0.0,150
+confusion_count,gemini-3.1-pro-preview -> claude-sonnet-5,E_3,0.0,150
+confusion_count,gemini-3.1-pro-preview -> qwen3.8-max,E_3,0.0,150
+confusion_count,gemini-3.1-pro-preview -> glm-5.3,E_3,0.0,150
+confusion_count,gemini-3.1-pro-preview -> glm-5.3-flash,E_3,0.0,150
+confusion_count,gemini-3.1-pro-preview -> kimi-k3,E_3,0.0,150
+recall,gemini-3.6-flash,E_3,0.4866666666666667,150
+confusion_count,gemini-3.6-flash -> gpt-5.5,E_3,2.0,150
+confusion_count,gemini-3.6-flash -> gpt-5.6-luna,E_3,1.0,150
+confusion_count,gemini-3.6-flash -> gpt-5.6-sol,E_3,0.0,150
+confusion_count,gemini-3.6-flash -> gpt-5.6-terra,E_3,1.0,150
+confusion_count,gemini-3.6-flash -> gpt-6-astra,E_3,0.0,150
+confusion_count,gemini-3.6-flash -> gemini-3.1-pro-preview,E_3,16.0,150
+confusion_count,gemini-3.6-flash -> gemini-3.6-flash,E_3,73.0,150
+confusion_count,gemini-3.6-flash -> gemini-3.7-flash,E_3,24.0,150
+confusion_count,gemini-3.6-flash -> gemini-3.8-flash,E_3,23.0,150
+confusion_count,gemini-3.6-flash -> claude-fable-5,E_3,0.0,150
+confusion_count,gemini-3.6-flash -> claude-opus-4-6,E_3,4.0,150
+confusion_count,gemini-3.6-flash -> claude-opus-4-8,E_3,1.0,150
+confusion_count,gemini-3.6-flash -> claude-opus-5,E_3,0.0,150
+confusion_count,gemini-3.6-flash -> claude-sonnet-5,E_3,2.0,150
+confusion_count,gemini-3.6-flash -> qwen3.8-max,E_3,2.0,150
+confusion_count,gemini-3.6-flash -> glm-5.3,E_3,0.0,150
+confusion_count,gemini-3.6-flash -> glm-5.3-flash,E_3,0.0,150
+confusion_count,gemini-3.6-flash -> kimi-k3,E_3,1.0,150
+recall,gemini-3.7-flash,E_3,0.3933333333333333,150
+confusion_count,gemini-3.7-flash -> gpt-5.5,E_3,1.0,150
+confusion_count,gemini-3.7-flash -> gpt-5.6-luna,E_3,3.0,150
+confusion_count,gemini-3.7-flash -> gpt-5.6-sol,E_3,0.0,150
+confusion_count,gemini-3.7-flash -> gpt-5.6-terra,E_3,0.0,150
+confusion_count,gemini-3.7-flash -> gpt-6-astra,E_3,1.0,150
+confusion_count,gemini-3.7-flash -> gemini-3.1-pro-preview,E_3,7.0,150
+confusion_count,gemini-3.7-flash -> gemini-3.6-flash,E_3,19.0,150
+confusion_count,gemini-3.7-flash -> gemini-3.7-flash,E_3,59.0,150
+confusion_count,gemini-3.7-flash -> gemini-3.8-flash,E_3,53.0,150
+confusion_count,gemini-3.7-flash -> claude-fable-5,E_3,0.0,150
+confusion_count,gemini-3.7-flash -> claude-opus-4-6,E_3,1.0,150
+confusion_count,gemini-3.7-flash -> claude-opus-4-8,E_3,1.0,150
+confusion_count,gemini-3.7-flash -> claude-opus-5,E_3,1.0,150
+confusion_count,gemini-3.7-flash -> claude-sonnet-5,E_3,0.0,150
+confusion_count,gemini-3.7-flash -> qwen3.8-max,E_3,3.0,150
+confusion_count,gemini-3.7-flash -> glm-5.3,E_3,0.0,150
+confusion_count,gemini-3.7-flash -> glm-5.3-flash,E_3,1.0,150
+confusion_count,gemini-3.7-flash -> kimi-k3,E_3,0.0,150
+recall,gemini-3.8-flash,E_3,0.42,150
+confusion_count,gemini-3.8-flash -> gpt-5.5,E_3,1.0,150
+confusion_count,gemini-3.8-flash -> gpt-5.6-luna,E_3,2.0,150
+confusion_count,gemini-3.8-flash -> gpt-5.6-sol,E_3,3.0,150
+confusion_count,gemini-3.8-flash -> gpt-5.6-terra,E_3,0.0,150
+confusion_count,gemini-3.8-flash -> gpt-6-astra,E_3,1.0,150
+confusion_count,gemini-3.8-flash -> gemini-3.1-pro-preview,E_3,10.0,150
+confusion_count,gemini-3.8-flash -> gemini-3.6-flash,E_3,22.0,150
+confusion_count,gemini-3.8-flash -> gemini-3.7-flash,E_3,38.0,150
+confusion_count,gemini-3.8-flash -> gemini-3.8-flash,E_3,63.0,150
+confusion_count,gemini-3.8-flash -> claude-fable-5,E_3,1.0,150
+confusion_count,gemini-3.8-flash -> claude-opus-4-6,E_3,3.0,150
+confusion_count,gemini-3.8-flash -> claude-opus-4-8,E_3,2.0,150
+confusion_count,gemini-3.8-flash -> claude-opus-5,E_3,0.0,150
+confusion_count,gemini-3.8-flash -> claude-sonnet-5,E_3,0.0,150
+confusion_count,gemini-3.8-flash -> qwen3.8-max,E_3,2.0,150
+confusion_count,gemini-3.8-flash -> glm-5.3,E_3,1.0,150
+confusion_count,gemini-3.8-flash -> glm-5.3-flash,E_3,0.0,150
+confusion_count,gemini-3.8-flash -> kimi-k3,E_3,1.0,150
+recall,claude-fable-5,E_3,0.22818791946308725,149
+confusion_count,claude-fable-5 -> gpt-5.5,E_3,1.0,149
+confusion_count,claude-fable-5 -> gpt-5.6-luna,E_3,2.0,149
+confusion_count,claude-fable-5 -> gpt-5.6-sol,E_3,1.0,149
+confusion_count,claude-fable-5 -> gpt-5.6-terra,E_3,2.0,149
+confusion_count,claude-fable-5 -> gpt-6-astra,E_3,1.0,149
+confusion_count,claude-fable-5 -> gemini-3.1-pro-preview,E_3,1.0,149
+confusion_count,claude-fable-5 -> gemini-3.6-flash,E_3,2.0,149
+confusion_count,claude-fable-5 -> gemini-3.7-flash,E_3,1.0,149
+confusion_count,claude-fable-5 -> gemini-3.8-flash,E_3,2.0,149
+confusion_count,claude-fable-5 -> claude-fable-5,E_3,34.0,149
+confusion_count,claude-fable-5 -> claude-opus-4-6,E_3,12.0,149
+confusion_count,claude-fable-5 -> claude-opus-4-8,E_3,21.0,149
+confusion_count,claude-fable-5 -> claude-opus-5,E_3,12.0,149
+confusion_count,claude-fable-5 -> claude-sonnet-5,E_3,13.0,149
+confusion_count,claude-fable-5 -> qwen3.8-max,E_3,1.0,149
+confusion_count,claude-fable-5 -> glm-5.3,E_3,21.0,149
+confusion_count,claude-fable-5 -> glm-5.3-flash,E_3,16.0,149
+confusion_count,claude-fable-5 -> kimi-k3,E_3,6.0,149
+recall,claude-opus-4-6,E_3,0.7,150
+confusion_count,claude-opus-4-6 -> gpt-5.5,E_3,0.0,150
+confusion_count,claude-opus-4-6 -> gpt-5.6-luna,E_3,1.0,150
+confusion_count,claude-opus-4-6 -> gpt-5.6-sol,E_3,0.0,150
+confusion_count,claude-opus-4-6 -> gpt-5.6-terra,E_3,0.0,150
+confusion_count,claude-opus-4-6 -> gpt-6-astra,E_3,1.0,150
+confusion_count,claude-opus-4-6 -> gemini-3.1-pro-preview,E_3,3.0,150
+confusion_count,claude-opus-4-6 -> gemini-3.6-flash,E_3,2.0,150
+confusion_count,claude-opus-4-6 -> gemini-3.7-flash,E_3,1.0,150
+confusion_count,claude-opus-4-6 -> gemini-3.8-flash,E_3,3.0,150
+confusion_count,claude-opus-4-6 -> claude-fable-5,E_3,6.0,150
+confusion_count,claude-opus-4-6 -> claude-opus-4-6,E_3,105.0,150
+confusion_count,claude-opus-4-6 -> claude-opus-4-8,E_3,3.0,150
+confusion_count,claude-opus-4-6 -> claude-opus-5,E_3,4.0,150
+confusion_count,claude-opus-4-6 -> claude-sonnet-5,E_3,13.0,150
+confusion_count,claude-opus-4-6 -> qwen3.8-max,E_3,0.0,150
+confusion_count,claude-opus-4-6 -> glm-5.3,E_3,2.0,150
+confusion_count,claude-opus-4-6 -> glm-5.3-flash,E_3,6.0,150
+confusion_count,claude-opus-4-6 -> kimi-k3,E_3,0.0,150
+recall,claude-opus-4-8,E_3,0.36666666666666664,150
+confusion_count,claude-opus-4-8 -> gpt-5.5,E_3,2.0,150
+confusion_count,claude-opus-4-8 -> gpt-5.6-luna,E_3,1.0,150
+confusion_count,claude-opus-4-8 -> gpt-5.6-sol,E_3,2.0,150
+confusion_count,claude-opus-4-8 -> gpt-5.6-terra,E_3,3.0,150
+confusion_count,claude-opus-4-8 -> gpt-6-astra,E_3,1.0,150
+confusion_count,claude-opus-4-8 -> gemini-3.1-pro-preview,E_3,1.0,150
+confusion_count,claude-opus-4-8 -> gemini-3.6-flash,E_3,1.0,150
+confusion_count,claude-opus-4-8 -> gemini-3.7-flash,E_3,2.0,150
+confusion_count,claude-opus-4-8 -> gemini-3.8-flash,E_3,7.0,150
+confusion_count,claude-opus-4-8 -> claude-fable-5,E_3,18.0,150
+confusion_count,claude-opus-4-8 -> claude-opus-4-6,E_3,9.0,150
+confusion_count,claude-opus-4-8 -> claude-opus-4-8,E_3,55.0,150
+confusion_count,claude-opus-4-8 -> claude-opus-5,E_3,6.0,150
+confusion_count,claude-opus-4-8 -> claude-sonnet-5,E_3,17.0,150
+confusion_count,claude-opus-4-8 -> qwen3.8-max,E_3,7.0,150
+confusion_count,claude-opus-4-8 -> glm-5.3,E_3,8.0,150
+confusion_count,claude-opus-4-8 -> glm-5.3-flash,E_3,7.0,150
+confusion_count,claude-opus-4-8 -> kimi-k3,E_3,3.0,150
+recall,claude-opus-5,E_3,0.7,150
+confusion_count,claude-opus-5 -> gpt-5.5,E_3,1.0,150
+confusion_count,claude-opus-5 -> gpt-5.6-luna,E_3,1.0,150
+confusion_count,claude-opus-5 -> gpt-5.6-sol,E_3,0.0,150
+confusion_count,claude-opus-5 -> gpt-5.6-terra,E_3,0.0,150
+confusion_count,claude-opus-5 -> gpt-6-astra,E_3,4.0,150
+confusion_count,claude-opus-5 -> gemini-3.1-pro-preview,E_3,1.0,150
+confusion_count,claude-opus-5 -> gemini-3.6-flash,E_3,0.0,150
+confusion_count,claude-opus-5 -> gemini-3.7-flash,E_3,0.0,150
+confusion_count,claude-opus-5 -> gemini-3.8-flash,E_3,0.0,150
+confusion_count,claude-opus-5 -> claude-fable-5,E_3,7.0,150
+confusion_count,claude-opus-5 -> claude-opus-4-6,E_3,4.0,150
+confusion_count,claude-opus-5 -> claude-opus-4-8,E_3,3.0,150
+confusion_count,claude-opus-5 -> claude-opus-5,E_3,105.0,150
+confusion_count,claude-opus-5 -> claude-sonnet-5,E_3,2.0,150
+confusion_count,claude-opus-5 -> qwen3.8-max,E_3,1.0,150
+confusion_count,claude-opus-5 -> glm-5.3,E_3,10.0,150
+confusion_count,claude-opus-5 -> glm-5.3-flash,E_3,5.0,150
+confusion_count,claude-opus-5 -> kimi-k3,E_3,6.0,150
+recall,claude-sonnet-5,E_3,0.4666666666666667,150
+confusion_count,claude-sonnet-5 -> gpt-5.5,E_3,2.0,150
+confusion_count,claude-sonnet-5 -> gpt-5.6-luna,E_3,2.0,150
+confusion_count,claude-sonnet-5 -> gpt-5.6-sol,E_3,0.0,150
+confusion_count,claude-sonnet-5 -> gpt-5.6-terra,E_3,2.0,150
+confusion_count,claude-sonnet-5 -> gpt-6-astra,E_3,0.0,150
+confusion_count,claude-sonnet-5 -> gemini-3.1-pro-preview,E_3,0.0,150
+confusion_count,claude-sonnet-5 -> gemini-3.6-flash,E_3,2.0,150
+confusion_count,claude-sonnet-5 -> gemini-3.7-flash,E_3,0.0,150
+confusion_count,claude-sonnet-5 -> gemini-3.8-flash,E_3,0.0,150
+confusion_count,claude-sonnet-5 -> claude-fable-5,E_3,10.0,150
+confusion_count,claude-sonnet-5 -> claude-opus-4-6,E_3,12.0,150
+confusion_count,claude-sonnet-5 -> claude-opus-4-8,E_3,19.0,150
+confusion_count,claude-sonnet-5 -> claude-opus-5,E_3,2.0,150
+confusion_count,claude-sonnet-5 -> claude-sonnet-5,E_3,70.0,150
+confusion_count,claude-sonnet-5 -> qwen3.8-max,E_3,7.0,150
+confusion_count,claude-sonnet-5 -> glm-5.3,E_3,10.0,150
+confusion_count,claude-sonnet-5 -> glm-5.3-flash,E_3,10.0,150
+confusion_count,claude-sonnet-5 -> kimi-k3,E_3,2.0,150
+recall,qwen3.8-max,E_3,0.5066666666666667,150
+confusion_count,qwen3.8-max -> gpt-5.5,E_3,15.0,150
+confusion_count,qwen3.8-max -> gpt-5.6-luna,E_3,4.0,150
+confusion_count,qwen3.8-max -> gpt-5.6-sol,E_3,6.0,150
+confusion_count,qwen3.8-max -> gpt-5.6-terra,E_3,13.0,150
+confusion_count,qwen3.8-max -> gpt-6-astra,E_3,8.0,150
+confusion_count,qwen3.8-max -> gemini-3.1-pro-preview,E_3,1.0,150
+confusion_count,qwen3.8-max -> gemini-3.6-flash,E_3,4.0,150
+confusion_count,qwen3.8-max -> gemini-3.7-flash,E_3,2.0,150
+confusion_count,qwen3.8-max -> gemini-3.8-flash,E_3,4.0,150
+confusion_count,qwen3.8-max -> claude-fable-5,E_3,0.0,150
+confusion_count,qwen3.8-max -> claude-opus-4-6,E_3,0.0,150
+confusion_count,qwen3.8-max -> claude-opus-4-8,E_3,6.0,150
+confusion_count,qwen3.8-max -> claude-opus-5,E_3,0.0,150
+confusion_count,qwen3.8-max -> claude-sonnet-5,E_3,5.0,150
+confusion_count,qwen3.8-max -> qwen3.8-max,E_3,76.0,150
+confusion_count,qwen3.8-max -> glm-5.3,E_3,1.0,150
+confusion_count,qwen3.8-max -> glm-5.3-flash,E_3,1.0,150
+confusion_count,qwen3.8-max -> kimi-k3,E_3,4.0,150
+recall,glm-5.3,E_3,0.18,150
+confusion_count,glm-5.3 -> gpt-5.5,E_3,1.0,150
+confusion_count,glm-5.3 -> gpt-5.6-luna,E_3,0.0,150
+confusion_count,glm-5.3 -> gpt-5.6-sol,E_3,2.0,150
+confusion_count,glm-5.3 -> gpt-5.6-terra,E_3,1.0,150
+confusion_count,glm-5.3 -> gpt-6-astra,E_3,2.0,150
+confusion_count,glm-5.3 -> gemini-3.1-pro-preview,E_3,2.0,150
+confusion_count,glm-5.3 -> gemini-3.6-flash,E_3,0.0,150
+confusion_count,glm-5.3 -> gemini-3.7-flash,E_3,2.0,150
+confusion_count,glm-5.3 -> gemini-3.8-flash,E_3,0.0,150
+confusion_count,glm-5.3 -> claude-fable-5,E_3,27.0,150
+confusion_count,glm-5.3 -> claude-opus-4-6,E_3,8.0,150
+confusion_count,glm-5.3 -> claude-opus-4-8,E_3,8.0,150
+confusion_count,glm-5.3 -> claude-opus-5,E_3,22.0,150
+confusion_count,glm-5.3 -> claude-sonnet-5,E_3,11.0,150
+confusion_count,glm-5.3 -> qwen3.8-max,E_3,2.0,150
+confusion_count,glm-5.3 -> glm-5.3,E_3,27.0,150
+confusion_count,glm-5.3 -> glm-5.3-flash,E_3,23.0,150
+confusion_count,glm-5.3 -> kimi-k3,E_3,12.0,150
+recall,glm-5.3-flash,E_3,0.19333333333333333,150
+confusion_count,glm-5.3-flash -> gpt-5.5,E_3,3.0,150
+confusion_count,glm-5.3-flash -> gpt-5.6-luna,E_3,1.0,150
+confusion_count,glm-5.3-flash -> gpt-5.6-sol,E_3,1.0,150
+confusion_count,glm-5.3-flash -> gpt-5.6-terra,E_3,1.0,150
+confusion_count,glm-5.3-flash -> gpt-6-astra,E_3,2.0,150
+confusion_count,glm-5.3-flash -> gemini-3.1-pro-preview,E_3,0.0,150
+confusion_count,glm-5.3-flash -> gemini-3.6-flash,E_3,0.0,150
+confusion_count,glm-5.3-flash -> gemini-3.7-flash,E_3,0.0,150
+confusion_count,glm-5.3-flash -> gemini-3.8-flash,E_3,3.0,150
+confusion_count,glm-5.3-flash -> claude-fable-5,E_3,22.0,150
+confusion_count,glm-5.3-flash -> claude-opus-4-6,E_3,7.0,150
+confusion_count,glm-5.3-flash -> claude-opus-4-8,E_3,9.0,150
+confusion_count,glm-5.3-flash -> claude-opus-5,E_3,13.0,150
+confusion_count,glm-5.3-flash -> claude-sonnet-5,E_3,14.0,150
+confusion_count,glm-5.3-flash -> qwen3.8-max,E_3,3.0,150
+confusion_count,glm-5.3-flash -> glm-5.3,E_3,30.0,150
+confusion_count,glm-5.3-flash -> glm-5.3-flash,E_3,29.0,150
+confusion_count,glm-5.3-flash -> kimi-k3,E_3,12.0,150
+recall,kimi-k3,E_3,0.4066666666666667,150
+confusion_count,kimi-k3 -> gpt-5.5,E_3,21.0,150
+confusion_count,kimi-k3 -> gpt-5.6-luna,E_3,1.0,150
+confusion_count,kimi-k3 -> gpt-5.6-sol,E_3,11.0,150
+confusion_count,kimi-k3 -> gpt-5.6-terra,E_3,6.0,150
+confusion_count,kimi-k3 -> gpt-6-astra,E_3,2.0,150
+confusion_count,kimi-k3 -> gemini-3.1-pro-preview,E_3,1.0,150
+confusion_count,kimi-k3 -> gemini-3.6-flash,E_3,0.0,150
+confusion_count,kimi-k3 -> gemini-3.7-flash,E_3,0.0,150
+confusion_count,kimi-k3 -> gemini-3.8-flash,E_3,1.0,150
+confusion_count,kimi-k3 -> claude-fable-5,E_3,6.0,150
+confusion_count,kimi-k3 -> claude-opus-4-6,E_3,4.0,150
+confusion_count,kimi-k3 -> claude-opus-4-8,E_3,5.0,150
+confusion_count,kimi-k3 -> claude-opus-5,E_3,4.0,150
+confusion_count,kimi-k3 -> claude-sonnet-5,E_3,4.0,150
+confusion_count,kimi-k3 -> qwen3.8-max,E_3,7.0,150
+confusion_count,kimi-k3 -> glm-5.3,E_3,7.0,150
+confusion_count,kimi-k3 -> glm-5.3-flash,E_3,9.0,150
+confusion_count,kimi-k3 -> kimi-k3,E_3,61.0,150
+provider_recall,OpenAI,E_3,0.8946666666666667,750
+provider_recall,Google,E_3,0.9283333333333333,600
+provider_recall,Anthropic,E_3,0.8437917222963952,749
+provider_recall,Qwen,E_3,0.2,150
+provider_recall,ZAI,E_3,0.23333333333333334,300
+provider_recall,Moonshot AI,E_3,0.12666666666666668,150
+fold_balanced_accuracy,0,E_3,0.4351851851851852,540
+fold_macro_f1,0,E_3,0.4262692768124638,540
+fold_accuracy,0,E_3,0.4351851851851852,540
+fold_mean_confidence,0,E_3,0.2987629189546043,540
+fold_log_loss,0,E_3,1.79894413177376,540
+fold_brier,0,E_3,0.7358340156166313,540
+fold_ece_10,0,E_3,0.13642226623058085,540
+fold_provider_accuracy,0,E_3,0.7240740740740741,540
+fold_balanced_accuracy,1,E_3,0.4425925925925926,540
+fold_macro_f1,1,E_3,0.4353734322529193,540
+fold_accuracy,1,E_3,0.4425925925925926,540
+fold_mean_confidence,1,E_3,0.326962757161683,540
+fold_log_loss,1,E_3,1.7565293424109234,540
+fold_brier,1,E_3,0.7106524168812581,540
+fold_ece_10,1,E_3,0.12409202549727612,540
+fold_provider_accuracy,1,E_3,0.7518518518518519,540
+fold_balanced_accuracy,2,E_3,0.4574074074074075,540
+fold_macro_f1,2,E_3,0.4486581370046492,540
+fold_accuracy,2,E_3,0.45740740740740743,540
+fold_mean_confidence,2,E_3,0.31339320962689554,540
+fold_log_loss,2,E_3,1.757174699024035,540
+fold_brier,2,E_3,0.7215805443441985,540
+fold_ece_10,2,E_3,0.14401419778051186,540
+fold_provider_accuracy,2,E_3,0.7222222222222222,540
+fold_balanced_accuracy,3,E_3,0.46526181353767565,539
+fold_macro_f1,3,E_3,0.4552980041886643,539
+fold_accuracy,3,E_3,0.46567717996289426,539
+fold_mean_confidence,3,E_3,0.293372378882801,539
+fold_log_loss,3,E_3,1.7448489289747426,539
+fold_brier,3,E_3,0.7188367998823049,539
+fold_ece_10,3,E_3,0.17230480108009327,539
+fold_provider_accuracy,3,E_3,0.7198515769944341,539
+fold_balanced_accuracy,4,E_3,0.42962962962962964,540
+fold_macro_f1,4,E_3,0.4193867966526021,540
+fold_accuracy,4,E_3,0.42962962962962964,540
+fold_mean_confidence,4,E_3,0.292634987424509,540
+fold_log_loss,4,E_3,1.8355889967887822,540
+fold_brier,4,E_3,0.7362203614446754,540
+fold_ece_10,4,E_3,0.13699464220512073,540
+fold_provider_accuracy,4,E_3,0.7481481481481481,540
+character_length_quartile_balanced_accuracy,0,E_3,0.3511821202700115,678
+character_length_quartile_macro_f1,0,E_3,0.34713219987661376,678
+character_length_quartile_accuracy,0,E_3,0.3613569321533923,678
+character_length_quartile_mean_confidence,0,E_3,0.3033019477878561,678
+character_length_quartile_log_loss,0,E_3,2.0161969152877854,678
+character_length_quartile_brier,0,E_3,0.7887629085512956,678
+character_length_quartile_ece_10,0,E_3,0.05805498436553627,678
+character_length_quartile_provider_accuracy,0,E_3,0.6238938053097345,678
+character_length_quartile_balanced_accuracy,1,E_3,0.430753362738246,673
+character_length_quartile_macro_f1,1,E_3,0.41826141303571746,673
+character_length_quartile_accuracy,1,E_3,0.4264487369985141,673
+character_length_quartile_mean_confidence,1,E_3,0.29219802782698057,673
+character_length_quartile_log_loss,1,E_3,1.8553473077370717,673
+character_length_quartile_brier,1,E_3,0.7496618662873558,673
+character_length_quartile_ece_10,1,E_3,0.13490183180788118,673
+character_length_quartile_provider_accuracy,1,E_3,0.7191679049034175,673
+character_length_quartile_balanced_accuracy,2,E_3,0.47039652140023425,673
+character_length_quartile_macro_f1,2,E_3,0.4577771376433985,673
+character_length_quartile_accuracy,2,E_3,0.475482912332838,673
+character_length_quartile_mean_confidence,2,E_3,0.3069331222602363,673
+character_length_quartile_log_loss,2,E_3,1.6719632522497734,673
+character_length_quartile_brier,2,E_3,0.697158709059518,673
+character_length_quartile_ece_10,2,E_3,0.1685497900726018,673
+character_length_quartile_provider_accuracy,2,E_3,0.7771173848439822,673
+character_length_quartile_balanced_accuracy,3,E_3,0.5114125902555852,675
+character_length_quartile_macro_f1,3,E_3,0.5013092558103028,675
+character_length_quartile_accuracy,3,E_3,0.5214814814814814,675
+character_length_quartile_mean_confidence,3,E_3,0.3176604727696592,675
+character_length_quartile_log_loss,3,E_3,1.569866857895957,675
+character_length_quartile_brier,3,E_3,0.662632146081763,675
+character_length_quartile_ece_10,3,E_3,0.20382100871182224,675
+character_length_quartile_provider_accuracy,3,E_3,0.8133333333333334,675
+calibration_accuracy,1,E_3,0.2357142857142857,420
+calibration_confidence,1,E_3,0.17095981998687837,420
+calibration_accuracy,2,E_3,0.3466101694915254,1180
+calibration_confidence,2,E_3,0.24830436265298797,1180
+calibration_accuracy,3,E_3,0.5301587301587302,630
+calibration_confidence,3,E_3,0.343879477010065,630
+calibration_accuracy,4,E_3,0.6707818930041153,243
+calibration_confidence,4,E_3,0.44432122724769085,243
+calibration_accuracy,5,E_3,0.8413793103448276,145
+calibration_confidence,5,E_3,0.5426862775369863,145
+calibration_accuracy,6,E_3,0.9482758620689655,58
+calibration_confidence,6,E_3,0.6529723745300252,58
+calibration_accuracy,7,E_3,0.9444444444444444,18
+calibration_confidence,7,E_3,0.7282509111276521,18
+calibration_accuracy,8,E_3,1.0,4
+calibration_confidence,8,E_3,0.8215796688027235,4
+calibration_accuracy,9,E_3,1.0,1
+calibration_confidence,9,E_3,0.9016596247256786,1

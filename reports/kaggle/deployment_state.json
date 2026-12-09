@@ -52,7 +52,12 @@
       ],
       "retries": 1,
       "version": 2,
-      "checked_at": "2026-12-09T14:02:24.303559+00:00"
+      "checked_at": "2026-12-09T14:29:03.188550+00:00",
+      "dataset_versions": {
+        "lexical": 1,
+        "neural": 1,
+        "full": 1
+      }
     },
     "A": {
       "ref": "fad1928/llmprint-v22-a",
@@ -60,7 +65,10 @@
       "version": 1,
       "code_sha256": "189716b154673aa44f1a1044ec9a2037f170967efc492abb377d7972491202b1",
       "outputs": "artifacts/v2_2/kaggle_deploy/outputs/A-1",
-      "checked_at": "2026-12-09T14:02:34.516420+00:00"
+      "checked_at": "2026-12-09T14:29:13.145906+00:00",
+      "dataset_versions": {
+        "lexical": 1
+      }
     },
     "B": {
       "ref": "fad1928/llmprint-v22-b-cpu",
@@ -82,7 +90,7 @@
         "neural": 1
       },
       "outputs": "artifacts/v2_2/kaggle_deploy/outputs/B-1",
-      "checked_at": "2026-12-09T14:02:48.407559+00:00"
+      "checked_at": "2026-12-09T14:29:25.701252+00:00"
     },
     "C": {
       "ref": "fad1928/llmprint-v22-c-cpu",
@@ -97,13 +105,24 @@
         "neural": 1
       },
       "outputs": "artifacts/v2_2/kaggle_deploy/outputs/C-1",
-      "checked_at": "2026-12-09T14:04:55.477715+00:00"
+      "checked_at": "2026-12-09T14:29:37.252033+00:00"
     },
     "D": {
       "ref": "fad1928/llmprint-v22-d-cpu",
-      "status": "CPU_FALLBACK_READY",
+      "status": "fad1928/llmprint-v22-d-cpu/1 has status \"KernelWorkerStatus.COMPLETE\"",
       "accelerator": "CPU",
-      "prior_runs": []
+      "prior_runs": [],
+      "started_at": "2026-12-09T14:29:42.470382+00:00",
+      "version": 1,
+      "code_sha256": "0def7fa0c2c9604d5b6757d4e10652e84566e7b52c4b2917a1a0d0742d875eba",
+      "dataset_versions": {
+        "lexical": 1,
+        "neural": 1,
+        "full": 1
+      },
+      "outputs": "artifacts/v2_2/kaggle_deploy/outputs/D-1",
+      "checked_at": "2026-12-09T14:31:41.708282+00:00",
+      "output_sha256": "68dfe1848f2ec4204ac7c98881bbf8526914300ee10e06eab69ad12d1813c1b8"
     }
   },
   "submissions": {
@@ -133,6 +152,71 @@
       "status": "SubmissionStatus.COMPLETE",
       "publicScore": "0.387",
       "privateScore": ""
+    }
+  },
+  "quota": {
+    "remaining": 0,
+    "checked_at": "2026-12-09T17:00:15.028413+00:00"
+  },
+  "historical_scores": {
+    "V1": {
+      "ref": "59567909",
+      "publicScore": "0.348"
+    }
+  },
+  "champion": {
+    "variant": "B",
+    "publicScore": "0.398",
+    "submission_id": "59604234",
+    "notebook": "fad1928/llmprint-v22-b-cpu",
+    "version": 1
+  },
+  "diagnostics": {
+    "D_cpu": {
+      "ref": "fad1928/llmprint-v22-d-cpu-rehearsal",
+      "version": 1,
+      "status": "fad1928/llmprint-v22-d-cpu-rehearsal/1 has status \"KernelWorkerStatus.RUNNING\"",
+      "sizes": [
+        4000,
+        6000
+      ],
+      "checked_at": "2026-12-09T17:06:17.464636+00:00",
+      "results": "reports/kaggle/cpu_scalability.csv",
+      "full_size_verified": false
+    },
+    "D_device_parity": {
+      "rows": 120,
+      "label_agreement": 1.0,
+      "max_absolute_probability_error": 0.0021182379747813895,
+      "mean_absolute_probability_error": 8.860936430581992e-05,
+      "p99_absolute_probability_error": 0.0009716841553630821
+    }
+  },
+  "experiments": {
+    "E": {
+      "notebook": "kaggle/submission_v2e_reranked_lusr.ipynb",
+      "sha256": "f68f2588a062ac43fe7199c6edf3a2de1795db37af94d882b2eeb1ef7cecbab9",
+      "strength": 3.0,
+      "shards": {
+        "lexical": {
+          "version": 1,
+          "manifest_sha256": "459353fb28d51d80f2142687468e52f744ba692a87480fe3a3e7b7f06d7ff570"
+        },
+        "full": {
+          "version": 1,
+          "manifest_sha256": "ee66cbb685bd987aa48be2d9215a628b303a1dddb40bf70f7d263db742976384"
+        },
+        "neural": {
+          "version": 1,
+          "manifest_sha256": "bcf50f06f27090838544b3d7c555321136b2361d188ad33ba49c099f7b0b5702"
+        }
+      },
+      "remote_status": "fad1928/llmprint-v22-e-cpu/1 has status \"KernelWorkerStatus.COMPLETE\"",
+      "remote_notebook": "fad1928/llmprint-v22-e-cpu/1",
+      "local_output_sha256": "157b8b9868cad65a8bb61efd76f45a6cd92fe61034c969691a3231b84812c644",
+      "remote_validated_rows": 3,
+      "remote_output_sha256": "68dfe1848f2ec4204ac7c98881bbf8526914300ee10e06eab69ad12d1813c1b8",
+      "local_remote_example_agreement": true
     }
   }
 }

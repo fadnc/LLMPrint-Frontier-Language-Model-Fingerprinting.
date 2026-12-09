@@ -3,4 +3,4 @@ debug,fad1928/llmprint-v2-2-debug,2,"fad1928/llmprint-v2-2-debug/2 has status ""
 A,fad1928/llmprint-v22-a,1,"fad1928/llmprint-v22-a/1 has status ""KernelWorkerStatus.COMPLETE""",artifacts/v2_2/kaggle_deploy/outputs/A-1,189716b154673aa44f1a1044ec9a2037f170967efc492abb377d7972491202b1,
 B,fad1928/llmprint-v22-b-cpu,1,"fad1928/llmprint-v22-b-cpu/1 has status ""KernelWorkerStatus.COMPLETE""",artifacts/v2_2/kaggle_deploy/outputs/B-1,de16ae33ec20d6079dfbc2c85c8709ba71c61436945831ab1b9212abc9abfcd3,
 C,fad1928/llmprint-v22-c-cpu,1,"fad1928/llmprint-v22-c-cpu/1 has status ""KernelWorkerStatus.COMPLETE""",artifacts/v2_2/kaggle_deploy/outputs/C-1,c90e37f305089d11d4780acc63da495dd05f1967e50187cc730dbff9efe7d36a,
-D,fad1928/llmprint-v22-d-cpu,,CPU_FALLBACK_READY,,,
+D,fad1928/llmprint-v22-d-cpu,1,"fad1928/llmprint-v22-d-cpu/1 has status ""KernelWorkerStatus.COMPLETE""",artifacts/v2_2/kaggle_deploy/outputs/D-1,0def7fa0c2c9604d5b6757d4e10652e84566e7b52c4b2917a1a0d0742d875eba,
