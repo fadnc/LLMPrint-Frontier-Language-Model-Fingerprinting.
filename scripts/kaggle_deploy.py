@@ -167,7 +167,7 @@ def datasets(state):
         print(f"Verified {ref}", flush=True)
 
 
-def notebook(kind, state):
+def notebook(kind, state, force_cpu=False):
     import nbformat
 
     settings = CONFIG["notebooks"][kind]
@@ -228,7 +228,7 @@ if ON_KAGGLE:
                 "language": "python",
                 "kernel_type": "notebook",
                 "is_private": True,
-                "enable_gpu": kind != "A",
+                "enable_gpu": kind != "A" and not force_cpu,
                 "enable_internet": False,
                 "dataset_sources": [v["ref"] for v in bindings.values()],
                 "competition_sources": [COMP],
@@ -261,13 +261,13 @@ def poll(*args, terminal):
         time.sleep(CONFIG["poll_seconds"])
 
 
-def remote_notebook(kind, state, retry=False):
+def remote_notebook(kind, state, retry=False, force_cpu=False):
     record = state["notebooks"].setdefault(kind, {})
     old_source = RUN / "notebooks" / kind / CONFIG["notebooks"][kind]["source"]
     old_digest = record.get("code_sha256")
     if old_digest is None and old_source.is_file():
         old_digest = digest(old_source.read_bytes())
-    target, ref = notebook(kind, state)
+    target, ref = notebook(kind, state, force_cpu)
     code_digest = digest((target / CONFIG["notebooks"][kind]["source"]).read_bytes())
     if retry:
         if "ERROR" not in record.get("status", "") or code_digest == old_digest:
@@ -285,12 +285,12 @@ def remote_notebook(kind, state, retry=False):
         )
         record["retries"] = record.get("retries", 0) + 1
         record.pop("version", None)
-    if not record or retry:
+    if not record or retry or record.get("status") == "CPU_FALLBACK_READY":
         record.update(ref=ref, status="PUSH_PENDING")
         record["started_at"] = now()
         save(state)
         args = ["kernels", "push", "-p", str(target.resolve())]
-        if kind != "A":
+        if kind != "A" and not force_cpu:
             args.extend(["--accelerator", "NvidiaTeslaT4"])
         response = kaggle(*args)
         print(response, flush=True)
@@ -307,6 +307,7 @@ def remote_notebook(kind, state, retry=False):
             version=int(version[1]),
             status="NOTEBOOK_RUNNING",
             code_sha256=code_digest,
+            accelerator="CPU" if force_cpu or kind == "A" else "T4",
             dataset_versions={
                 shard: state["datasets"][shard]["version"]
                 for shard in CONFIG["notebooks"][kind]["shards"]
@@ -425,6 +426,9 @@ def main():
     parser.add_argument("--dry-run", action="store_true")
     parser.add_argument("--status", action="store_true")
     parser.add_argument("--retry-notebook", choices=["debug", *"ABCD"])
+    parser.add_argument(
+        "--cpu-b", action="store_true", help="Use the CPU fallback for B"
+    )
     args = parser.parse_args()
     state = (
         json.loads(STATE.read_text())
@@ -443,6 +447,22 @@ def main():
         raise RuntimeError("Unexpected authenticated Kaggle account")
     try:
         state.pop("last_error", None)
+        if args.cpu_b:
+            existing = state["notebooks"].get("B", {})
+            if existing.get("accelerator") != "CPU":
+                if "B" in state["submissions"]:
+                    raise RuntimeError("B already entered the submission workflow")
+                if existing and "QUEUED" not in kaggle(
+                    "kernels", "status", f"{existing['ref']}/{existing['version']}"
+                ):
+                    raise RuntimeError("The GPU B version no longer reports QUEUED")
+                state["notebooks"]["B"] = {
+                    "ref": f"{OWNER}/llmprint-v22-b-cpu",
+                    "status": "CPU_FALLBACK_READY",
+                    "accelerator": "CPU",
+                    "prior_runs": [existing] if existing else [],
+                }
+                save(state)
         datasets(state)
         remote_notebook("debug", state, retry=args.retry_notebook == "debug")
         if not args.diagnostic:
@@ -451,7 +471,13 @@ def main():
             ]:
                 submit(
                     kind,
-                    remote_notebook(kind, state, retry=args.retry_notebook == kind),
+                    remote_notebook(
+                        kind,
+                        state,
+                        retry=args.retry_notebook == kind,
+                        force_cpu=state["notebooks"].get(kind, {}).get("accelerator")
+                        == "CPU",
+                    ),
                     state,
                 )
     except Exception as error:

@@ -11,6 +11,8 @@ python scripts/kaggle_deploy.py --status
 
 Rerun the same command to resume. `--diagnostic` stops after remote diagnostic validation. `--variant A` caps progression at A. The code competition call pins the completed kernel version and names its generated `submission.parquet`.
 
+When B is still queued on GPU, `--cpu-b --variant B` can create a separate private CPU notebook using the same pinned artifacts. Stop the previous local runner first. The command preserves the GPU notebook in state and refuses the switch after B enters submission.
+
 The runner uses private, offline notebooks and validates remote artifact bytes before launching them. Kernel IDs, versions and submission states go to `reports/kaggle/deployment_state.json`. A pending push without an identified version requires reconciliation. A pending submission is reconciled by its unique description before any possible resubmission. A failed run stops progression. Keep the state file when restarting and use a distinct, verified notebook version for an evidence-backed repair.
 
 Run `python scripts/report_kaggle_deployment.py` to refresh the Markdown report and CSV registries from saved state. Raw notebook logs and downloaded outputs are kept under `artifacts/v2_2/kaggle_deploy/outputs`. Use one runner per deployment so both processes cannot submit the same variant.

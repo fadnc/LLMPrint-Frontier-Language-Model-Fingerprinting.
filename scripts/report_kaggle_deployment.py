@@ -76,7 +76,9 @@ for item in state["datasets"].values():
 lines += ["", "| Notebook | Version | Accelerator | Status |", "|---|---:|---|---|"]
 for kind, item in state["notebooks"].items():
     ref = item["ref"]
-    accelerator = "CPU" if kind == "A" else "T4 (Kaggle GPU configuration)"
+    accelerator = item.get(
+        "accelerator", "CPU" if kind == "A" else "T4 (Kaggle GPU configuration)"
+    )
     lines.append(
         f"| [{ref}](https://www.kaggle.com/code/{ref}) | {item.get('version', '')} | "
         f"{accelerator} | {item['status']} |"
