@@ -5,6 +5,23 @@ from pathlib import Path
 
 report = Path("reports/kaggle")
 state = json.loads((report / "deployment_state.json").read_text())
+config = json.loads(Path("configs/kaggle/deployment.json").read_text())
+manifest = {
+    "release": "v2_2",
+    "verified_release_commit": "fd094a4",
+    "kaggle_cli": "2.2.5",
+    "kaggle_sdk": "0.1.39",
+    "owner": config["owner"],
+    "competition": config["competition"],
+    "datasets": state["datasets"],
+    "notebook_configuration": config["notebooks"],
+    "internet_enabled": False,
+    "gpu_accelerator": "NvidiaTeslaT4",
+    "submission_order": list("ABCD"),
+}
+(report / "deployment_manifest.json").write_text(
+    json.dumps(manifest, indent=2) + "\n", encoding="utf-8"
+)
 
 
 def registry(name, records, fields):
@@ -59,7 +76,7 @@ for item in state["datasets"].values():
 lines += ["", "| Notebook | Version | Accelerator | Status |", "|---|---:|---|---|"]
 for kind, item in state["notebooks"].items():
     ref = item["ref"]
-    accelerator = "CPU" if kind == "A" else "GPU"
+    accelerator = "CPU" if kind == "A" else "T4 (Kaggle GPU configuration)"
     lines.append(
         f"| [{ref}](https://www.kaggle.com/code/{ref}) | {item.get('version', '')} | "
         f"{accelerator} | {item['status']} |"
