@@ -18,6 +18,7 @@ dependencies = [
     "pyarrow",
     "pyyaml",
     "joblib",
+    "psutil",
     "tqdm",
     "regex",
 ]
