@@ -120,3 +120,40 @@ def test_exhausted_quota_prevents_submission(tmp_path, monkeypatch):
         deployment.submit("D", {"version": 1}, state)
     assert state["submissions"] == {}
     assert state["quota"]["remaining"] == 0
+
+
+def test_prepared_rollout_stops_before_e_on_d_failure(monkeypatch):
+    deployment = load()
+    state = {
+        "submissions": {"C": {"publicScore": "0.387"}},
+        "notebooks": {
+            "D": {
+                "ref": "owner/d",
+                "version": 1,
+                "status": "COMPLETE",
+                "output_sha256": "d",
+            }
+        },
+        "experiments": {
+            "E": {
+                "remote_notebook": "owner/e/1",
+                "remote_validated_rows": 3,
+                "remote_output_sha256": "e",
+            }
+        },
+    }
+    checked = []
+
+    def status(*args):
+        checked.append(args[-1])
+        return "COMPLETE"
+
+    def fail(kind, record, saved_state, wait_for_quota=False):
+        assert kind == "D" and wait_for_quota
+        raise RuntimeError("D failed")
+
+    monkeypatch.setattr(deployment, "kaggle", status)
+    monkeypatch.setattr(deployment, "submit", fail)
+    with pytest.raises(RuntimeError, match="D failed"):
+        deployment.submit_prepared_rollout(state)
+    assert checked == ["owner/d/1"]

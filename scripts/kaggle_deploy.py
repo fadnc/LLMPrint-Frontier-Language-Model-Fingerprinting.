@@ -373,7 +373,9 @@ def remote_notebook(kind, state, retry=False, force_cpu=False):
 def submission_quota(state, wait=False):
     """Read Kaggle's live allowance without making a submission."""
     while True:
-        result = kaggle("competitions", "submission-limits", COMP)
+        result = poll(
+            "competitions", "submission-limits", COMP, terminal=lambda _: True
+        )
         match = re.search(r"Remaining today:\s*(\d+)", result)
         if not match:
             raise RuntimeError(
@@ -430,6 +432,16 @@ def submit(kind, record, state, wait_for_quota=False):
         row = next((r for r in items if r["description"] == label), None)
         if row:
             submissions[kind] = row
+            if row["publicScore"] and float(row["publicScore"]) > float(
+                state.get("champion", {}).get("publicScore", 0)
+            ):
+                state["champion"] = {
+                    "variant": kind,
+                    "publicScore": row["publicScore"],
+                    "submission_id": row["ref"],
+                    "notebook": record.get("ref"),
+                    "version": record["version"],
+                }
             save(state)
             if row["publicScore"]:
                 print(
@@ -446,6 +458,24 @@ def submit(kind, record, state, wait_for_quota=False):
     poll("competitions", "submissions", COMP, "-v", terminal=scored)
 
 
+def submit_prepared_rollout(state):
+    """Wait for quota and replay only the pinned, example-validated D/E versions."""
+    if not state["submissions"].get("C", {}).get("publicScore"):
+        raise RuntimeError("C must score before the prepared rollout")
+    d = state["notebooks"]["D"]
+    e = state["experiments"]["E"]
+    if "COMPLETE" not in d["status"] or not d.get("output_sha256"):
+        raise RuntimeError("D is missing a verified Kaggle example")
+    if not e.get("remote_validated_rows") or not e.get("remote_output_sha256"):
+        raise RuntimeError("E is missing a verified Kaggle example")
+    ref, version = e["remote_notebook"].rsplit("/", 1)
+    for kind, notebook in (("D", d), ("E", {"ref": ref, "version": int(version)})):
+        pinned = f"{notebook['ref']}/{notebook['version']}"
+        if "COMPLETE" not in kaggle("kernels", "status", pinned):
+            raise RuntimeError(f"Pinned notebook has not completed: {pinned}")
+        submit(kind, notebook, state, wait_for_quota=True)
+
+
 def main():
     import argparse
 
@@ -456,6 +486,11 @@ def main():
     parser.add_argument("--diagnostic", action="store_true")
     parser.add_argument("--dry-run", action="store_true")
     parser.add_argument("--status", action="store_true")
+    parser.add_argument(
+        "--submit-prepared-de",
+        action="store_true",
+        help="Wait for quota and submit verified D, then E if D scores",
+    )
     parser.add_argument(
         "--quota", action="store_true", help="Check the live Kaggle allowance"
     )
@@ -499,6 +534,9 @@ def main():
             submission_quota(state, wait=args.wait_for_quota)
             return
         state.pop("last_error", None)
+        if args.submit_prepared_de:
+            submit_prepared_rollout(state)
+            return
         cpu_variant = args.cpu_variant or ("B" if args.cpu_b else None)
         if cpu_variant:
             existing = state["notebooks"].get(cpu_variant, {})

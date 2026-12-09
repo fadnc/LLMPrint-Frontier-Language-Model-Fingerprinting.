@@ -1,6 +1,6 @@
 environment,threads,variant,rows,status,valid_rows,inference_seconds,cold_load_seconds,peak_rss_bytes,gpu_label_agreement
-kaggle_cpu,2,D,4000,"fad1928/llmprint-v22-d-cpu-rehearsal/1 has status ""KernelWorkerStatus.RUNNING""",,,,,
-kaggle_cpu,2,D,6000,"fad1928/llmprint-v22-d-cpu-rehearsal/1 has status ""KernelWorkerStatus.RUNNING""",,,,,
+kaggle_cpu,2,D,4000,validated,4000,1537.5001848039997,8.64394762400002,1730793472,0.99975
+kaggle_cpu,2,D,6000,validated,6000,2234.464885827,8.64394762400002,1917153280,1.0
 local_cpu,4,D,4000,validated,4000,960.7167579999876,3.944398500003445,1683038208,0.99975
 local_cpu,4,D,6000,validated,6000,1241.424793899998,3.944398500003445,1683038208,1.0
 kaggle_cpu_production_example,2,D,3,validated,3,47.41522069299998,,1156841472,

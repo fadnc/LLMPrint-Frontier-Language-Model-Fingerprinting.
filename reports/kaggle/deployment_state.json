@@ -156,7 +156,7 @@
   },
   "quota": {
     "remaining": 0,
-    "checked_at": "2026-12-09T17:44:47.290881+00:00"
+    "checked_at": "2026-12-09T18:53:05.979749+00:00"
   },
   "historical_scores": {
     "V1": {
@@ -175,16 +175,16 @@
     "D_cpu": {
       "ref": "fad1928/llmprint-v22-d-cpu-rehearsal",
       "version": 1,
-      "status": "fad1928/llmprint-v22-d-cpu-rehearsal/1 has status \"KernelWorkerStatus.RUNNING\"",
+      "status": "fad1928/llmprint-v22-d-cpu-rehearsal/1 has status \"KernelWorkerStatus.COMPLETE\"",
       "sizes": [
         4000,
         6000
       ],
-      "checked_at": "2026-12-09T17:44:37.055191+00:00",
+      "checked_at": "2026-12-09T18:51:24.910452+00:00",
       "results": "reports/kaggle/cpu_scalability.csv",
       "full_size_verified": true,
       "uploaded_notebook_sha256": "7225b10c3f5a1d77c9195594146b859baf0d84b1446e544c76297ec3e754bd1f",
-      "verification_environment": "local_cpu"
+      "verification_environment": "kaggle_cpu"
     },
     "D_device_parity": {
       "rows": 120,
