@@ -90,6 +90,9 @@ def main():
     args = parser.parse_args()
     state = json.loads(STATE.read_text())
     diagnostic = state["diagnostics"]["D_cpu"]
+    staged_rehearsal = RUN / "notebooks/D-cpu-rehearsal/submission_v2d_full.ipynb"
+    if staged_rehearsal.is_file():
+        diagnostic["uploaded_notebook_sha256"] = digest(staged_rehearsal.read_bytes())
     if args.remote:
         diagnostic.update(status=kaggle("kernels", "status", CPU_REF), checked_at=now())
         if "COMPLETE" in diagnostic["status"]:
@@ -132,6 +135,9 @@ def main():
             )
     e = state["experiments"]["E"]
     e["sha256"] = digest(Path(e["notebook"]).read_bytes())
+    staged_e = RUN / "notebooks/E/submission_v2e_reranked_lusr.ipynb"
+    if staged_e.is_file():
+        e["uploaded_notebook_sha256"] = digest(staged_e.read_bytes())
     local_e = Path("artifacts/v2_2/notebook_runs/E/submission.parquet")
     if local_e.is_file():
         e["local_output_sha256"] = digest(local_e.read_bytes())

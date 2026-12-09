@@ -180,9 +180,10 @@
         4000,
         6000
       ],
-      "checked_at": "2026-12-09T17:06:17.464636+00:00",
+      "checked_at": "2026-12-09T17:35:03.995672+00:00",
       "results": "reports/kaggle/cpu_scalability.csv",
-      "full_size_verified": false
+      "full_size_verified": false,
+      "uploaded_notebook_sha256": "7225b10c3f5a1d77c9195594146b859baf0d84b1446e544c76297ec3e754bd1f"
     },
     "D_device_parity": {
       "rows": 120,
@@ -216,7 +217,8 @@
       "local_output_sha256": "157b8b9868cad65a8bb61efd76f45a6cd92fe61034c969691a3231b84812c644",
       "remote_validated_rows": 3,
       "remote_output_sha256": "68dfe1848f2ec4204ac7c98881bbf8526914300ee10e06eab69ad12d1813c1b8",
-      "local_remote_example_agreement": true
+      "local_remote_example_agreement": true,
+      "uploaded_notebook_sha256": "e7d82bf3107199465c706b0651bbb3e408f455d2c0dc74d8db3d70f5885534e1"
     }
   }
 }
