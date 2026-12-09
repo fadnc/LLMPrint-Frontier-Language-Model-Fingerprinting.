@@ -1,7 +1,7 @@
-environment,threads,variant,rows,status,last_completed_stage,valid_rows,inference_seconds,peak_rss_bytes,cold_load_seconds
-kaggle_cpu,2,D,4000,"fad1928/llmprint-v22-d-cpu-rehearsal/1 has status ""KernelWorkerStatus.RUNNING""",,,,,
-kaggle_cpu,2,D,6000,"fad1928/llmprint-v22-d-cpu-rehearsal/1 has status ""KernelWorkerStatus.RUNNING""",,,,,
-local_cpu,4,D,4000,in_progress,device_transfer,,,,
-local_cpu,4,D,6000,in_progress,,,,,
-kaggle_cpu_production_example,2,D,3,validated,,3,47.41522069299998,1156841472,
-local_cpu,2,B,4000,validated,,4000,3218.429410100005,1458384896,2.976311700003862
+environment,threads,variant,rows,status,last_completed_stage,valid_rows,inference_seconds,cold_load_seconds,peak_rss_bytes,gpu_label_agreement
+kaggle_cpu,2,D,4000,"fad1928/llmprint-v22-d-cpu-rehearsal/1 has status ""KernelWorkerStatus.RUNNING""",,,,,,
+kaggle_cpu,2,D,6000,"fad1928/llmprint-v22-d-cpu-rehearsal/1 has status ""KernelWorkerStatus.RUNNING""",,,,,,
+local_cpu,4,D,4000,validated,write_and_readback,4000,960.8516978999977,3.935598600000958,1683038208,0.99975
+local_cpu,4,D,6000,in_progress,,,,,,
+kaggle_cpu_production_example,2,D,3,validated,,3,47.41522069299998,,1156841472,
+local_cpu,2,B,4000,validated,,4000,3218.429410100005,2.976311700003862,1458384896,
