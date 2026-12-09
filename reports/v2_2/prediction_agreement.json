@@ -1,0 +1,8 @@
+{
+  "rows": 100,
+  "same_encoder_vectors_for_architecture_comparison": true,
+  "max_absolute_probability_difference": 3.3306690738754696e-16,
+  "prediction_agreement": 1.0,
+  "matches_archived_v2_example_predictions": true,
+  "matches_v1_id_and_schema": true
+}

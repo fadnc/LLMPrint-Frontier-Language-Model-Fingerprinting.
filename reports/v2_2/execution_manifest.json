@@ -1,0 +1,31 @@
+{
+  "release_source": "40891236ba42cdf0025fae7be4fee6a2af5ba25b",
+  "current_commit": "40891236ba42cdf0025fae7be4fee6a2af5ba25b",
+  "verified_notebook_variants_sklearn_1_6_1": [
+    "A",
+    "B",
+    "C",
+    "D"
+  ],
+  "verified_diagnostic_batch_sizes": [
+    3,
+    100,
+    1000,
+    2699,
+    4000,
+    6000
+  ],
+  "executed_debug_notebook_locally": true,
+  "variant_d_prediction_agreement": {
+    "rows": 100,
+    "same_encoder_vectors_for_architecture_comparison": true,
+    "max_absolute_probability_difference": 3.3306690738754696e-16,
+    "prediction_agreement": 1.0,
+    "matches_archived_v2_example_predictions": true,
+    "matches_v1_id_and_schema": true
+  },
+  "kaggle_runtime_diagnostic": "blocked: no configured Kaggle CLI credentials; uploading not authorized",
+  "kaggle_hidden_submission": "not submitted",
+  "v2_1_source_identity": "unverified: no artifact bytes or imported-path evidence",
+  "test_suite_cases_passed": 12
+}

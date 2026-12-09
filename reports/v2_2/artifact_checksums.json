@@ -1,0 +1,87 @@
+{
+  "original_notebook": {
+    "path": "kaggle/submission_v2.ipynb",
+    "sha256": "0a863958b81d6bce411815349fc1e8de4b2c230596b54723b2cfb4dbc877fd8e"
+  },
+  "original_zip": {
+    "path": "artifacts/v2/submissions/llmprint_v2_kaggle.zip",
+    "sha256": "fe663fdb5a354dbda14b820a73ae1fbb7f4eacc87363bf9761296ad0d40bd134",
+    "members": {
+      "release_v2.json": {
+        "sha256": "5b84be5a3383856e6fdeaa74a9ede16d6a40f5299a770246c66798d13a600509",
+        "matches_checkout": null
+      },
+      "v2_final.joblib": {
+        "sha256": "09c7a8291979731219df63cf2f9c853697bd3ad01ff5b3e570a1991eb165b53b",
+        "matches_checkout": null
+      },
+      "src/llmprint/features/lusr.py": {
+        "sha256": "6d6ee30b6ee99292b4c9222334f6b15fde13f02c91ee6e67efad9eeae2b2f16c",
+        "matches_checkout": true
+      },
+      "src/llmprint/inference/v2.py": {
+        "sha256": "716046e7bf939acd629048c5c7ffcca6066d56b7f64ac4d15a5b722341f0fdbd",
+        "matches_checkout": true
+      },
+      "src/llmprint/inference/context.py": {
+        "sha256": "0e2744969982b4f05768bd4c46138040b504e72af9d9703014266fd436c0a30e",
+        "matches_checkout": true
+      }
+    }
+  },
+  "original_recipe_matches_unpacked_release": true,
+  "original_recipe": {
+    "components": [
+      "fused",
+      "lusr",
+      "contrastive",
+      "lexical"
+    ],
+    "method": "geometric",
+    "rerank": true,
+    "strength": 3.0,
+    "rank_power": 1,
+    "name": "rerank_extended_geometric_strength3",
+    "config": {
+      "seed": 42,
+      "threads": 2,
+      "style_iterations": 150,
+      "style_depth": 4,
+      "external_ratios": [
+        0.5,
+        1.0
+      ],
+      "official_weight": 3.0,
+      "models": [
+        "dense",
+        "contextual",
+        "lexical",
+        "external_all",
+        "external_balanced",
+        "external_weighted",
+        "lusr"
+      ]
+    },
+    "contrastive_config": {
+      "seed": 42,
+      "epochs": 25,
+      "batch_prompts": 6,
+      "temperature": 0.15,
+      "contrastive_weight": 0.2
+    },
+    "official_sha256": "40a22ce8d88c5f46feb4637a099db815bef5f713ffe53e89dbe1b7b21de77707",
+    "runtime": {
+      "scikit-learn": "1.7.1",
+      "numpy": "2.3.5",
+      "scipy": "1.18.0",
+      "joblib": "1.5.1"
+    }
+  },
+  "v2_1_notebook": null,
+  "v2_1_zip": null,
+  "release_manifests": {
+    "full_release": "ee66cbb685bd987aa48be2d9215a628b303a1dddb40bf70f7d263db742976384",
+    "lexical_release": "459353fb28d51d80f2142687468e52f744ba692a87480fe3a3e7b7f06d7ff570",
+    "neural_release": "bcf50f06f27090838544b3d7c555321136b2361d188ad33ba49c099f7b0b5702"
+  }
+}
