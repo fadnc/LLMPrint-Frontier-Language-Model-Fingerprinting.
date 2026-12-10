@@ -1,0 +1,9 @@
+{
+  "hypothesis": "A provenance-screened Claude-only classifier improves exact Claude labels while preserving the baseline's provider probabilities.",
+  "seed": 42,
+  "complete_ancestry_cap": 1000,
+  "external_to_official_training_weight": 1.0,
+  "specialist_mix": 0.4,
+  "regularization": 1.0,
+  "threads": 4
+}

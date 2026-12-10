@@ -1,0 +1,28 @@
+{
+  "source": "https://www.kaggle.com/datasets/kaanefekeles/ntl-claude-api-generations",
+  "kaggle_dataset_id": 14095347,
+  "license": "CC0-1.0",
+  "matches_public_archive_sha256": {
+    "README.md": "a3a6793f747a15594cb0197f6edcbd2323f14b48be64fd70f079fa3d1ad635c2",
+    "claude_generations.csv": "7c42d627716a6fec4009a5745f8e71f6422a537da72d617f5cbcb21a7600d72c",
+    "claude_generations.parquet": "2bb0da4035b3ef26d518c130fc2f8e8b8661ba36cd4c77094e93403f7d3f2429"
+  },
+  "rows": 24153,
+  "api_model_matches": 24153,
+  "train_prompt_replays": 3857,
+  "new_prompt_near_replay_ancestors": 0,
+  "exact_official_text_matches": 0,
+  "near_official_text_matches": 0,
+  "quarantined_related_rows": 3857,
+  "duplicate_text_rows": 0,
+  "eligible_rows": 19910,
+  "eligible_ancestries": 4690,
+  "eligible_model_counts": {
+    "claude-fable-5": 4626,
+    "claude-opus-4-6": 4576,
+    "claude-opus-4-8": 4628,
+    "claude-opus-5": 1523,
+    "claude-sonnet-5": 4557
+  },
+  "screened_file_sha256": "64b4145e2d7216d7b61f885e7ca4a3b8cb6d02fc1de3911b40ed5e1b9f271ec6"
+}

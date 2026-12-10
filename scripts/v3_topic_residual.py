@@ -7,6 +7,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 from kaggle_v3_handoff import STATE, ready
+from scipy.special import softmax
 from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import balanced_accuracy_score, f1_score
 from sklearn.pipeline import make_pipeline
@@ -49,6 +50,32 @@ def paired_interval(data, control, candidate):
     return np.quantile(deltas, [0.025, 0.975]).tolist()
 
 
+def learned_compatibility(graph, labels, smoothing):
+    """Estimate off-diagonal neighbor label associations from training rows."""
+    indices = pd.Index(MODEL_LABELS).get_indexer(labels)
+    one_hot = np.eye(len(MODEL_LABELS))[indices]
+    counts = one_hot.T @ (graph @ one_hot)
+    prior = one_hot.mean(axis=0)
+    conditional = (counts + smoothing * prior) / (
+        counts.sum(axis=1, keepdims=True) + smoothing
+    )
+    log_lift = np.log(conditional / prior).clip(-0.5, 0.5)
+    np.fill_diagonal(log_lift, 0.0)
+    return log_lift
+
+
+def rerank_with_compatibility(probs, graph, log_lift, strength, weight):
+    """Retain D's repeat-label penalty and add a bounded learned correction."""
+    original = np.log(np.clip(probs, 1e-9, 1))
+    p = probs
+    for _ in range(4):
+        prevalence = graph @ p
+        adjusted = original - strength * np.log1p(16 * prevalence)
+        corrected = softmax(adjusted + weight * (prevalence @ log_lift.T), axis=1)
+        p = 0.35 * p + 0.65 * corrected
+    return p
+
+
 def run():
     settings = json.loads(CONFIG.read_text())
     data, folds = load_data()
@@ -78,6 +105,7 @@ def run():
             "combined_head",
             "d_control",
             "d_with_combined",
+            "d_with_compatibility",
         )
     }
     with threadpool_limits(limits=settings["threads"]):
@@ -118,6 +146,16 @@ def run():
             probabilities["d_with_combined"][valid] = rerank(
                 combo, valid_graph, settings["rerank_strength"]
             )
+            compatibility = learned_compatibility(
+                train_graph, data.model[train], settings["compatibility_smoothing"]
+            )
+            probabilities["d_with_compatibility"][valid] = rerank_with_compatibility(
+                base[valid],
+                valid_graph,
+                compatibility,
+                settings["rerank_strength"],
+                settings["compatibility_strength"],
+            )
             print(f"Fold {fold} complete", flush=True)
     np.testing.assert_allclose(probabilities["d_control"], reference, atol=1e-12)
     rows = []
@@ -150,6 +188,9 @@ def run():
     result = pd.DataFrame(rows)
     result.to_csv(REPORT / "topic_residual_metrics.csv", index=False)
     intervals = {
+        "d_with_compatibility_minus_d": paired_interval(
+            data, probabilities["d_control"], probabilities["d_with_compatibility"]
+        ),
         "combined_minus_raw": paired_interval(
             data, probabilities["raw_head"], probabilities["combined_head"]
         ),
@@ -165,6 +206,9 @@ def run():
 
 
 if __name__ == "__main__":
-    while not ready(json.loads(STATE.read_text())):
+    while (
+        not ready(json.loads(STATE.read_text()))
+        or not (REPORT / "kickoff.md").is_file()
+    ):
         time.sleep(60)
     run()
