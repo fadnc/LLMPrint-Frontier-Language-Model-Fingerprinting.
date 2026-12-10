@@ -89,7 +89,7 @@ def run():
         name: read_oof(Path(f"artifacts/v3/oof_predictions/{name}.csv"), frame, folds)[
             0
         ]
-        for name in ("b_control", baseline)
+        for name in ("b_control", "b_with_combined", baseline)
     }
     head = {
         name: np.full((len(frame), len(CLAUDE)), np.nan)

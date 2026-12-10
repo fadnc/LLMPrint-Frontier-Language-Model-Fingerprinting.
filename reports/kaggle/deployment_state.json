@@ -35,6 +35,18 @@
       "manifest_sha256": "bcf50f06f27090838544b3d7c555321136b2361d188ad33ba49c099f7b0b5702",
       "files": 15,
       "verified_download_bytes": 461957213
+    },
+    "v3head": {
+      "ref": "fad1928/llmprint-v3-topic-residual",
+      "url": "https://www.kaggle.com/datasets/fad1928/llmprint-v3-topic-residual",
+      "id": 14219491,
+      "version": 1,
+      "status": "DATASET_READY",
+      "private": true,
+      "packed": false,
+      "manifest_sha256": "5134b911b024e16bf73f29facdba6d12f68f5a095bef20a6dfc1337f8550e15d",
+      "files": 4,
+      "verified_download_bytes": 1115817
     }
   },
   "notebooks": {
@@ -123,6 +135,22 @@
       "outputs": "artifacts/v2_2/kaggle_deploy/outputs/D-1",
       "checked_at": "2026-12-09T14:31:41.708282+00:00",
       "output_sha256": "68dfe1848f2ec4204ac7c98881bbf8526914300ee10e06eab69ad12d1813c1b8"
+    },
+    "V3": {
+      "ref": "fad1928/llmprint-v3-topic-residual-cpu",
+      "status": "fad1928/llmprint-v3-topic-residual-cpu/1 has status \"KernelWorkerStatus.COMPLETE\"",
+      "accelerator": "CPU",
+      "started_at": "2026-12-10T00:47:52.026032+00:00",
+      "version": 1,
+      "code_sha256": "5a30b570ee85fc55da1eb2c06c00a5737734d3a144f88fc52d02dd0e9e8a5744",
+      "dataset_versions": {
+        "lexical": 1,
+        "neural": 1,
+        "v3head": 1
+      },
+      "outputs": "artifacts/v2_2/kaggle_deploy/outputs/V3-1",
+      "checked_at": "2026-12-10T00:49:23.207941+00:00",
+      "release_name": "LLMPrint V3 topic-residual"
     }
   },
   "submissions": {
@@ -170,11 +198,20 @@
       "status": "SubmissionStatus.COMPLETE",
       "publicScore": "0.357",
       "privateScore": ""
+    },
+    "V3": {
+      "ref": "59627476",
+      "fileName": "submission.parquet",
+      "date": "2026-12-10 00:49:31.833000",
+      "description": "LLMPrint V3 topic-residual notebook v1",
+      "status": "SubmissionStatus.PENDING",
+      "publicScore": "",
+      "privateScore": ""
     }
   },
   "quota": {
-    "remaining": 4,
-    "checked_at": "2026-12-10T00:21:18.677541+00:00"
+    "remaining": 3,
+    "checked_at": "2026-12-10T00:49:29.665844+00:00"
   },
   "historical_scores": {
     "V1": {

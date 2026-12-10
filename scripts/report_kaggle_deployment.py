@@ -89,7 +89,14 @@ lines += [
     "|---|---:|---:|---:|---|",
     "| V1 | 34.56% | 0.348 | 59567909 | Historical complete |",
 ]
-for variant, metric in zip("ABCDE", (37.38, 40.23, 40.67, 46.60, 44.60), strict=True):
+for variant, metric in (
+    ("A", 37.38),
+    ("B", 40.23),
+    ("C", 40.67),
+    ("D", 46.60),
+    ("E", 44.60),
+    ("V3", 44.82),
+):
     row = state["submissions"].get(variant, {})
     lines.append(
         f"| {variant} | {metric:.2f}% | {row.get('publicScore', '')} | {row.get('ref', '')} | {row.get('status', 'Pending')} |"

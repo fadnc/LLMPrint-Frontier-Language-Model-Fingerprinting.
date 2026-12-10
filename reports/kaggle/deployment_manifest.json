@@ -41,6 +41,18 @@
       "manifest_sha256": "bcf50f06f27090838544b3d7c555321136b2361d188ad33ba49c099f7b0b5702",
       "files": 15,
       "verified_download_bytes": 461957213
+    },
+    "v3head": {
+      "ref": "fad1928/llmprint-v3-topic-residual",
+      "url": "https://www.kaggle.com/datasets/fad1928/llmprint-v3-topic-residual",
+      "id": 14219491,
+      "version": 1,
+      "status": "DATASET_READY",
+      "private": true,
+      "packed": false,
+      "manifest_sha256": "5134b911b024e16bf73f29facdba6d12f68f5a095bef20a6dfc1337f8550e15d",
+      "files": 4,
+      "verified_download_bytes": 1115817
     }
   },
   "notebook_configuration": {

@@ -391,7 +391,8 @@ def submission_quota(state, wait=False):
 
 
 def submit(kind, record, state, wait_for_quota=False):
-    label = f"LLMPrint V2.2 pinned {kind} notebook v{record['version']}"
+    release_name = record.get("release_name", f"LLMPrint V2.2 pinned {kind}")
+    label = f"{release_name} notebook v{record['version']}"
     submissions = state["submissions"]
     if kind not in submissions:
         if (
