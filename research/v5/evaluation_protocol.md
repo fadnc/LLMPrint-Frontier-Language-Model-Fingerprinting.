@@ -1,0 +1,5 @@
+# V5 evaluation and promotion
+
+Compare all candidates with the frozen V4 recipe on identical held-out rows. Preserve the historical prompt-disjoint folds. Fresh grouped seeds are 103 and 271, with 42 reserved for the historical protocol. Independently cluster unlabeled prompt-average frozen semantic representations with seed 571. Keep all transformations that are used for prediction inside training folds. Choose neural checkpoints only on an inner prompt-disjoint split and preserve all outer held-out predictions.
+
+Before promotion, require a positive paired 95% lower bound for original grouped balanced accuracy, a positive held-topic point estimate and no loss greater than 1 percentage point in any adequately supported primary environment. Require independent passage invariance, finite normalized probabilities, auditable offline artifacts and a feasible deployment runtime. Treat all official-corpus results as exploratory. External labels are eligible for a confirmatory test only with audited exact routes, disjoint prompt ancestries and independent source provenance. Use public scores only after research qualification.

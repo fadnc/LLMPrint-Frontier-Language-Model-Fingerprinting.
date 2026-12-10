@@ -1,0 +1,75 @@
+{
+  "train_sha256": "40a22ce8d88c5f46feb4637a099db815bef5f713ffe53e89dbe1b7b21de77707",
+  "artifact_pins": {
+    "lexical": {
+      "manifest_sha256": "459353fb28d51d80f2142687468e52f744ba692a87480fe3a3e7b7f06d7ff570",
+      "files_checked": 42
+    },
+    "neural": {
+      "manifest_sha256": "bcf50f06f27090838544b3d7c555321136b2361d188ad33ba49c099f7b0b5702",
+      "files_checked": 14
+    },
+    "v4head": {
+      "manifest_sha256": "e294fc0a35a3578f16b2b8630c0a7a76a58feda4c60c6f01ada44e536af25d41",
+      "files_checked": 11
+    },
+    "claudehead": {
+      "manifest_sha256": "a3289a050424982c0a6b7fbcd5335ee0c2fae851b34cf668d58eca196c360833",
+      "files_checked": 2
+    }
+  },
+  "rows": 2699,
+  "prompts": 150,
+  "class_order": [
+    "gpt-5.5",
+    "gpt-5.6-luna",
+    "gpt-5.6-sol",
+    "gpt-5.6-terra",
+    "gpt-6-astra",
+    "gemini-3.1-pro-preview",
+    "gemini-3.6-flash",
+    "gemini-3.7-flash",
+    "gemini-3.8-flash",
+    "claude-fable-5",
+    "claude-opus-4-6",
+    "claude-opus-4-8",
+    "claude-opus-5",
+    "claude-sonnet-5",
+    "qwen3.8-max",
+    "glm-5.3",
+    "glm-5.3-flash",
+    "kimi-k3"
+  ],
+  "champion_oof_sha256": "82f8fb0c7b5e33486faf696051a7ee41c9fd442aa421a71620aa9b3d2d8d30c5",
+  "B": {
+    "balanced_accuracy": 0.4022769077802635,
+    "macro_f1": 0.3972180952099895,
+    "provider_accuracy": 0.7558354946276399,
+    "top3": 0.7376806224527602,
+    "log_loss": 1.8293229871192715,
+    "brier": 0.7605135331236142,
+    "ece_10": 0.13253951369051328
+  },
+  "V4": {
+    "balanced_accuracy": 0.4204225702212279,
+    "macro_f1": 0.4139167311095423,
+    "provider_accuracy": 0.7532419414598,
+    "top3": 0.7495368655057428,
+    "log_loss": 1.7539870828287096,
+    "brier": 0.7410710233111526,
+    "ece_10": 0.13252591988176946
+  },
+  "paired_interval": [
+    0.00700654386564367,
+    0.029992729306487696
+  ],
+  "public_submission": {
+    "ref": "59639863",
+    "fileName": "submission.parquet",
+    "date": "2026-12-10 06:53:40.407000",
+    "description": "LLMPrint V4 independent LUAR-Claude notebook v1",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "0.401",
+    "privateScore": ""
+  }
+}

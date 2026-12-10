@@ -1,0 +1,5 @@
+seeds: [42, 103, 271]
+topic_seed: 571
+bootstrap_draws: 1000
+word_boundaries: [0, 75, 125, 175, 10000]
+top_k: [1, 2, 3, 5]
