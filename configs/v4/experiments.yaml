@@ -1,0 +1,5 @@
+seed: 42
+blend_weight: 0.20
+classical_c: 1.0
+threads: 2
+research_rule: "Promote only with robust paired improvement over B; no public-score tuning."
