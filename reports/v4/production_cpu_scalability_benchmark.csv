@@ -1,0 +1,2 @@
+device,rows,runtime_seconds,peak_rss_bytes,peak_allocated_vram_bytes,valid_rows,labels_agree_with_gpu
+cpu,4000,2076.8403850999894,1585709056,0,4000,4000

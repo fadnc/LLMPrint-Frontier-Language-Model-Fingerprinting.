@@ -122,6 +122,6 @@ for batch in batches:
         np.testing.assert_allclose(probability, single, atol=1e-4)
     records.append(timings)
     print(json.dumps(timings), flush=True)
-pd.DataFrame(records).to_csv(
-    f"reports/v4/production_{report_name}_benchmark.csv", index=False
-)
+    pd.DataFrame(records).to_csv(
+        f"reports/v4/production_{report_name}_benchmark.csv", index=False
+    )
