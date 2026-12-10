@@ -167,8 +167,8 @@
       "fileName": "submission.parquet",
       "date": "2026-12-10 00:21:21.797000",
       "description": "LLMPrint V2.2 pinned E notebook v1",
-      "status": "SubmissionStatus.PENDING",
-      "publicScore": "",
+      "status": "SubmissionStatus.COMPLETE",
+      "publicScore": "0.357",
       "privateScore": ""
     }
   },
