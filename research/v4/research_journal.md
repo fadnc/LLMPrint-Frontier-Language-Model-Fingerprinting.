@@ -9,3 +9,9 @@ The workstation reports Windows 11, an Intel i5-12450H with 8 cores and 12 logic
 The champion's pinned CPU example agreed exactly with Kaggle's archived output. Historical fold replay initially exposed a V3 solver discrepancy under two BLAS threads. Restoring the original four-thread setting matched the stored probability arrays and enabled all six historical replay comparisons. Prompt incompleteness materially reduced the gains of both rerankers. Singleton inference sharply degraded V3 and V3.1a, while B and C were unchanged.
 
 The original feature trial caught a generic probability helper calling len() on a sparse POS matrix. The V4 runner now aligns sparse classifier columns explicitly. The failed attempt was excluded from the final comparison.
+
+## Checkpoints 2-4
+
+Completed the literature survey and built independent lexical/stylometric, discourse, POS and statistical feature probes. Pinned the public MIT NLTK tagger. Re-downloaded the community corpus metadata and canonical CSV, with a byte match. Source holdout and adaptation were run on the screened Claude source, preserving whole prompt ancestries.
+
+DistilGPT2 and LUAR-MUD ran locally on the RTX 3050 using pinned Safetensors. The initial LUAR attempt exposed a missing einops dependency. Installed version 0.8.1 into an ignored artifact directory and reran successfully. DistilGPT2 had completed successfully within the initial combined command. The nested calibration experiment rejected the default lexicographic log-loss class ordering and reran with the explicit taxonomy. Its stack reached the solver iteration cap in some folds.

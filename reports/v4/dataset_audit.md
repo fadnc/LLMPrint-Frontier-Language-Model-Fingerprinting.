@@ -8,3 +8,14 @@ The Claude corpus bytes and CC0 grant were verified in the earlier source audit.
 
 - [Official counts](dataset_counts.json)
 - [Topic assignments](topic_assignments.csv)
+
+## Label and source probes
+
+A text-only hashed word unigram/bigram probe measured 21.22% balanced accuracy for exact model, 39.53% for provider and 67.41% for the five exploratory topic clusters on prompt-disjoint folds. The topic labels are derived from prompt-average lexical content using 24 SVD dimensions and five k-means clusters. The cosine silhouette of 0.146 indicates modest separation. This topic partition is an evaluation design fitted without author labels, without treating the clusters as independently annotated categories.
+
+A separate closed-set diagnostic predicted the 150 **seen** prompt identities with 98.00% balanced accuracy while holding out model classes. This demonstrates how recognizable prompt content is. It is not an estimate for unseen prompt identities. A Claude source probe on 1,499 rows with prompt-ancestry grouping separated official and screened external samples at 62.17% balanced accuracy. Cross-source five-way Claude attribution reached 38.16% from external to official and 40.67% in reverse. Neither direction is directly comparable with full 18-class B.
+
+The current public community train.csv SHA-256 matches the local copy at `83416cf6f88ce641e9f48fc3c606727d2690feb381fe0997ebccd230599f2069`. Prior exact-prompt and near-duplicate screens remain the corpus admission rules. The official training CSV SHA-256 also matches the original audited release.
+
+- [Nuisance and source probes](fresh_split_probes.csv)
+- [Source mixing](source_adaptation.csv)

@@ -71,6 +71,7 @@ def run():
                 participants[name][valid] = model.predict_proba(x[valid])
     rows = []
     for name, p in participants.items():
+        p /= p.sum(1, keepdims=True)
         pred = classes[p.argmax(1)]
         rows.append(
             {
