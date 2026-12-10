@@ -9,6 +9,8 @@ The Claude corpus bytes and CC0 grant were verified in the earlier source audit.
 - [Official counts](dataset_counts.json)
 - [Topic assignments](topic_assignments.csv)
 
+The existing official-data audit found zero near-duplicate pairs using character 4-gram TF-IDF cosine at a 0.90 threshold. It flagged 29 passages with literal model or provider names, which include incidental mentions and require context to interpret. It detected no Unicode replacement characters or disallowed control characters.
+
 ## Label and source probes
 
 A text-only hashed word unigram/bigram probe measured 21.22% balanced accuracy for exact model, 39.53% for provider and 67.41% for the five exploratory topic clusters on prompt-disjoint folds. The topic labels are derived from prompt-average lexical content using 24 SVD dimensions and five k-means clusters. The cosine silhouette of 0.146 indicates modest separation. This topic partition is an evaluation design fitted without author labels, without treating the clusters as independently annotated categories.

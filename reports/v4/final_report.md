@@ -13,7 +13,7 @@ B remains the production champion at a **verified Kaggle public score of 0.398**
 | Singleton replay | 40.23% | 40.67% | 40.67% | 40.23% | 25.45% | 25.53% |
 | Strong class thinning | 39.55% | 40.30% | 44.82% | 43.72% | 43.36% | 43.72% |
 
-Coverage and class thinning are means over five predetermined repetitions. Replay applies the same held-out classifiers to changed validation batches, with fold-local graphs rebuilt for D, E, V3 and V3.1a. Singleton inference changed 33.4% of D labels, 36.4% of E labels and about 64.5% of V3 labels relative to full-fold inference. B and C had no changes in cached replay. The D/E ranking reversal under sparse prompt coverage and the V3 singleton collapse demonstrate plausible ways for local gains to fail. Strong class thinning alone did not reproduce the complete public leaderboard reversal. The hidden distribution and its actual graph remain unobserved.
+Coverage and class thinning are means over five predetermined repetitions. Replay applies the same held-out classifiers to changed validation batches, with fold-local graphs rebuilt for D, E, V3 and V3.1a. Singleton inference changed 33.4% of D labels, 36.4% of E labels and about 64.5% of V3 labels relative to full-fold inference. B and C had no changes in cached replay. The collapse in D's margin, E's reversal under sparse prompt coverage and V3's singleton collapse demonstrate plausible ways for local gains to fail. Strong class thinning alone did not reproduce the complete public leaderboard reversal. The hidden distribution and its actual graph remain unobserved.
 
 B's grouped balanced accuracy ranged from 32.75% among passages below 75 words to over 46% in the two longest strata. Its original provider accuracy was 75.58% and top-three exact-label accuracy was 73.77%. The strongest confusions include Gemini Flash versions, the GPT-5.6 variants, and the two GLM versions.
 
@@ -85,8 +85,9 @@ On the full offline inference path with the local RTX 3050, V4 validated 4,000 p
 
 ## Kaggle execution
 
-The private CPU diagnostic completed on notebook version 1 and validated 100 sampled official passages in 55.67 seconds. The production CPU notebook also completed its example run on version 1. Kaggle accepted code submission `59639863` at 12:23:40 IST on December 10. Hidden-test scoring is pending. The private V4 artifact dataset is pinned to version 1 and its manifest SHA-256 is `e294fc0a35a3578f16b2b8630c0a7a46ac60c6f01ada44e536af25d41`. The production and diagnostic notebook records include the four dataset versions and code hashes.
+The private CPU diagnostic completed on notebook version 1 and validated 100 sampled official passages in 55.67 seconds. LUSR encoding took 35.11 seconds and LUAR encoding took 16.97 seconds. Peak process RSS was 1.36 GiB. The production CPU notebook also completed its example run on version 1. Kaggle accepted code submission `59639863` at 12:23:40 IST on December 10. Hidden-test scoring is pending. The private V4 artifact dataset is pinned to version 1 and its manifest SHA-256 is `e294fc0a35a3578f16b2b8630c0a7a46ac60c6f01ada44e536af25d41`. The production and diagnostic notebook records include the four dataset versions and code hashes.
 
+- [Kaggle CPU stage timings](kaggle_cpu_diagnostic.csv)
 - [Kaggle production notebook](https://www.kaggle.com/code/fad1928/llmprint-v4-independent-cpu)
 - [Kaggle diagnostic notebook](https://www.kaggle.com/code/fad1928/llmprint-v4-independent-diagnostic)
 - [Kaggle submissions](https://www.kaggle.com/competitions/name-that-llm/submissions)

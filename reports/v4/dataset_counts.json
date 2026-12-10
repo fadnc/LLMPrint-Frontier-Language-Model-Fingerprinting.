@@ -42,5 +42,13 @@
   "exact_normalized_duplicate_rows": 0,
   "multiline": 0,
   "markdown_headings": 0,
-  "fenced_code": 0
+  "fenced_code": 0,
+  "official_char_4gram_cosine_audit": {
+    "cosine_threshold": 0.9,
+    "near_duplicate_pairs": 0,
+    "cross_prompt_near_duplicate_pairs": 0,
+    "model_or_provider_mentions": 29,
+    "unicode_replacement_rows": 0,
+    "control_character_rows": 0
+  }
 }

@@ -10,7 +10,16 @@ from time import perf_counter
 
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument("device", choices=["cpu", "gpu"])
+parser.add_argument(
+    "--full-size",
+    action="store_true",
+    help="Also use the 4,000- and 6,000-row rehearsal path on CPU",
+)
 args = parser.parse_args()
+full_size = args.device == "gpu" or args.full_size
+report_name = (
+    f"{args.device}_scalability" if args.device == "cpu" and full_size else args.device
+)
 if args.device == "cpu":
     os.environ["CUDA_VISIBLE_DEVICES"] = "-1"
 for variable in ("OPENBLAS_NUM_THREADS", "MKL_NUM_THREADS", "OMP_NUM_THREADS"):
@@ -50,7 +59,7 @@ spec = importlib.util.spec_from_file_location(
 )
 v4 = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(v4)
-if args.device == "gpu":
+if full_size:
     data = pd.read_csv("data/raw/train.csv", usecols=["text"], dtype=str)
     order = np.random.default_rng(42).permutation(len(data))
     batches = [
@@ -69,7 +78,7 @@ reports = ROOT / "benchmarks"
 reports.mkdir(parents=True, exist_ok=True)
 records = []
 for batch in batches:
-    profile = Profile(reports / f"{args.device}_stages.csv", rows=len(batch))
+    profile = Profile(reports / f"{report_name}_stages.csv", rows=len(batch))
     start = perf_counter()
     deploy = Deployment(ROOTS, "B", revision, profile)
     probability = v4.predict(
@@ -87,7 +96,7 @@ for batch in batches:
         else 0,
         "valid_rows": len(probability),
     }
-    if args.device == "cpu":
+    if not full_size:
         reversed_probs = v4.predict(
             deploy,
             batch.text.tolist()[::-1],
@@ -114,5 +123,5 @@ for batch in batches:
     records.append(timings)
     print(json.dumps(timings), flush=True)
 pd.DataFrame(records).to_csv(
-    f"reports/v4/production_{args.device}_benchmark.csv", index=False
+    f"reports/v4/production_{report_name}_benchmark.csv", index=False
 )

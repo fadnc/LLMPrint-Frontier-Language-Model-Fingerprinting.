@@ -102,15 +102,28 @@ print(out, flush=True)
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--submit", action="store_true")
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--submit", action="store_true")
+    mode.add_argument(
+        "--monitor-only",
+        action="store_true",
+        help="Resume a recorded V4 submission without uploading or submitting",
+    )
     args = parser.parse_args()
-    qualified()
+    if not args.monitor_only:
+        qualified()
     account = kaggle("config", "view")
     if not re.search(
         rf"(?m)^[ \t]*(?:- )?username: {re.escape(OWNER)}[ \t]*$", account
     ):
         raise RuntimeError("Unexpected Kaggle account")
     state = json.loads(STATE.read_text())
+    if args.monitor_only:
+        record = state.get("submissions", {}).get("V4", {})
+        if not record.get("ref"):
+            raise RuntimeError("No recorded V4 Kaggle submission ID to monitor")
+        submit("V4", state["notebooks"]["V4"], state)
+        return
     v4_pin = package(state, ROOT, SHARD, SLUG)
     claude_pin = digest((CLAUDE / "manifest.json").read_bytes())
     if claude_pin != state["datasets"]["claudehead"]["manifest_sha256"]:
