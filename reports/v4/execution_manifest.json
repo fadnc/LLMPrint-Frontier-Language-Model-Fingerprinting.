@@ -129,9 +129,21 @@
       "fileName": "submission.parquet",
       "date": "2026-12-10 06:53:40.407000",
       "description": "LLMPrint V4 independent LUAR-Claude notebook v1",
-      "status": "SubmissionStatus.PENDING",
-      "publicScore": "",
+      "status": "SubmissionStatus.COMPLETE",
+      "publicScore": "0.401",
       "privateScore": ""
+    },
+    "champion_after_scoring": {
+      "variant": "V4",
+      "publicScore": "0.401",
+      "submission_id": "59639863",
+      "notebook": "fad1928/llmprint-v4-independent-cpu",
+      "version": 1
+    },
+    "scoring_terminal_observed_at": "2026-12-10T07:25:44.404474+00:00",
+    "quota_after_submission": {
+      "remaining": 0,
+      "checked_at": "2026-12-10T07:25:44.392578+00:00"
     }
   }
 }

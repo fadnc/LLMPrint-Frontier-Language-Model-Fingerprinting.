@@ -1,6 +1,8 @@
-champion: "V2.2 B"
-champion_submission: 59604234
-champion_public_balanced_accuracy: 0.398
+champion: "V4 independent LUAR-Claude"
+champion_submission: 59639863
+champion_public_balanced_accuracy: 0.401
+comparison_baseline: "V2.2 B"
+comparison_baseline_submission: 59604234
 candidate_submission: 59639863
 device: cpu
 artifact_manifest_required: true

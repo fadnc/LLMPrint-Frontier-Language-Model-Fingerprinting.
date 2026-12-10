@@ -2,7 +2,7 @@
 
 ## Verified baseline and distribution shifts
 
-B remains the production champion at a **verified Kaggle public score of 0.398**. Its exact pinned artifacts reproduced the three archived Kaggle CPU predictions. Its historical grouped OOF balanced accuracy is **40.23%**. The interactive match checks the deployment mechanics only.
+V4 became the production champion after scoring **0.401** on Kaggle. B remains the frozen comparison baseline at **0.398**. Its exact pinned artifacts reproduced the three archived Kaggle CPU predictions. Its historical grouped OOF balanced accuracy is **40.23%**. The interactive match checks the deployment mechanics only.
 
 | Held-out batch condition | B | C | D | E | V3 | V3.1a |
 |---|---:|---:|---:|---:|---:|---:|
@@ -85,7 +85,7 @@ On the full offline inference path with the local RTX 3050, V4 validated 4,000 p
 
 ## Kaggle execution
 
-The private CPU diagnostic completed on notebook version 1 and validated 100 sampled official passages in 55.67 seconds. LUSR encoding took 35.11 seconds and LUAR encoding took 16.97 seconds. Peak process RSS was 1.36 GiB. The production CPU notebook also completed its example run on version 1. Kaggle accepted code submission `59639863` at 12:23:40 IST on December 10. Hidden-test scoring is pending. The private V4 artifact dataset is pinned to version 1 and its manifest SHA-256 is `e294fc0a35a3578f16b2b8630c0a7a46ac60c6f01ada44e536af25d41`. The production and diagnostic notebook records include the four dataset versions and code hashes.
+The private CPU diagnostic completed on notebook version 1 and validated 100 sampled official passages in 55.67 seconds. LUSR encoding took 35.11 seconds and LUAR encoding took 16.97 seconds. Peak process RSS was 1.36 GiB. The production CPU notebook also completed its example run on version 1. Kaggle accepted code submission `59639863` at 12:23:40 IST on December 10. Kaggle completed hidden-test scoring and returned **0.401**, a gain of **0.003** over B and **0.053** over V1. The scoring result was available by 12:55 IST. The 0.600 target remains 0.199 away. The public improvement is smaller than the 1.81-point local estimate. One leaderboard score, with the public test predictions unavailable, cannot establish a paired public confidence interval or isolate the source of the improvement. B's pinned production assets are preserved. The private V4 artifact dataset is pinned to version 1 and its manifest SHA-256 is `e294fc0a35a3578f16b2b8630c0a7a46ac60c6f01ada44e536af25d41`. The production and diagnostic notebook records include the four dataset versions and code hashes.
 
 - [Kaggle CPU stage timings](kaggle_cpu_diagnostic.csv)
 - [Kaggle production notebook](https://www.kaggle.com/code/fad1928/llmprint-v4-independent-cpu)

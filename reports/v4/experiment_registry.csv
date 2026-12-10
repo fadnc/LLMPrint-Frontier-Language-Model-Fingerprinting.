@@ -8,7 +8,7 @@ checkpoint,experiment,status,evidence
 3,focused_Claude_source_adaptation,complete,source_adaptation.csv
 4,LUAR_independent_encoder,complete,luar_evaluation.csv
 4,DistilGPT2_reference_likelihood,complete,distilgpt2_evaluation.csv
-5,production_V4_packaging_and_submission,gated,final_report.md
+5,production_V4_packaging_and_submission,scored_0.401,final_report.md
 3,classical_families_and_soft_hierarchy,complete,ablation_results.csv
 3,catboost_lightgbm_xgboost,complete,tree_ablation_results.csv
 4,nested_independent_encoder_ensembles,complete,nested_ensembles.csv

@@ -22,4 +22,4 @@ Reviewed the pinned LUAR module and reproduced its single-document episode compu
 
 ## Checkpoint 5
 
-The private V4 artifact dataset passed remote byte verification. Kaggle completed the CPU diagnostic on 100 passages in 55.67 seconds and the production example run on version 1. Submitted the pinned CPU notebook once as entry `59639863`. Hidden-test scoring is pending.
+The private V4 artifact dataset passed remote byte verification. Kaggle completed the CPU diagnostic on 100 passages in 55.67 seconds and the production example run on version 1. Submitted the pinned CPU notebook once as entry `59639863`. Kaggle completed hidden-test scoring at 0.401. This was 0.003 above B and exhausted the day's submission allowance. Promoted V4 in the deployment registry and retained B as the pinned baseline and rollback release.
