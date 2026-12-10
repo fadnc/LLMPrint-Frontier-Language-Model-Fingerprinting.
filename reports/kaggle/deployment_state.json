@@ -152,11 +152,20 @@
       "status": "SubmissionStatus.COMPLETE",
       "publicScore": "0.387",
       "privateScore": ""
+    },
+    "D": {
+      "ref": "59624598",
+      "fileName": "submission.parquet",
+      "date": "2026-12-10 00:00:07.187000",
+      "description": "LLMPrint V2.2 pinned D notebook v1",
+      "status": "SubmissionStatus.PENDING",
+      "publicScore": "",
+      "privateScore": ""
     }
   },
   "quota": {
-    "remaining": 0,
-    "checked_at": "2026-12-09T18:53:05.979749+00:00"
+    "remaining": 5,
+    "checked_at": "2026-12-10T00:00:04.932378+00:00"
   },
   "historical_scores": {
     "V1": {
