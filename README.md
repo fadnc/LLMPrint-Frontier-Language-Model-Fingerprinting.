@@ -2,6 +2,8 @@
 
 LLMPrint studies exact language-model attribution for Kaggle’s [Name That LLM](https://www.kaggle.com/competitions/name-that-llm). Given a passage, the classifier predicts one of 18 authoring models across OpenAI, Google, Anthropic, Qwen, ZAI, and Moonshot AI. The research asks whether stylistic signals survive changes in topic and prompt and can support AI provenance and benchmark audits.
 
+See the [project and architecture guide](docs/LLMPrint_Project_Guide.md) ([PDF](docs/LLMPrint_Project_Guide.pdf)) and the [deployment history](docs/KAGGLE_DEPLOYMENT_HISTORY.md) for the implemented V1?V4 releases, infrastructure, and measured Kaggle results.
+
 ## Data and evaluation
 
 The project brief lists 2,699 training passages from 150 prompts, passages of roughly 40–250 words, and about 4,000 test passages from unseen prompts. Official training expects `id`, `prompt_id`, `text`, and `model`. Test expects `id` and `text`. Only passage text is an input to the classifier. See [competition planning details](docs/competition.md) and [dataset placement](docs/dataset.md).
