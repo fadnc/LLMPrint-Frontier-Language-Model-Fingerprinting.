@@ -1,0 +1,20 @@
+run,operation,rows,wall_seconds,peak_allocated_vram_bytes,max_sampled_rss_bytes,config
+head_0,training_pilot,1727,34.879499600006966,392476160.0,1570492416.0,configs/v5/training.yaml
+lora_0,training_pilot,1727,46.48054540000157,489473024.0,1579094016.0,configs/v5/training.yaml
+lora_sanity,training_pilot,18,11.16427529999055,487900160.0,1540042752.0,configs/v5/training.yaml
+lora_sanity_initial_scale,training_pilot,18,10.202415700012352,487900160.0,1580068864.0,configs/v5/training.yaml
+lusr_both_lora_0,training_pilot,1727,98.28335949999746,663837696.0,1591803904.0,configs/v5/training.yaml
+lusr_contrastive_lora_0,training_pilot,1727,82.84117410000181,663780352.0,1591599104.0,configs/v5/training.yaml
+lusr_paired_lora_0,training_pilot,1727,63.06816970001091,663185408.0,1529004032.0,configs/v5/training.yaml
+lusr_plain_lora_0,training_pilot,1727,80.94145759998355,662431744.0,1533554688.0,configs/v5/training.yaml
+lusr_provider_lora_0,training_pilot,1727,66.6185453000071,663242752.0,1532067840.0,configs/v5/training.yaml
+unfreeze_0,training_pilot,1727,44.470756199996686,502893056.0,1644384256.0,configs/v5/training.yaml
+external_runtime,cpu_inference,300,223.5926376999996,,,
+external_runtime_openai,cpu_inference,240,230.98605320000206,,,
+neural_adaptation_runtime,training_and_encoding,5000,85.37517280000611,,,
+V5 cuda batch 100,inference,100,19.98457140001119,483969536.0,2066186240.0,
+V5 cuda batch 1000,inference,1000,41.9065169999958,484103680.0,2169151488.0,
+V5 cuda batch 3,inference,3,17.80737909997697,449459712.0,2057838592.0,
+V5 cuda batch 300,inference,300,21.08178909998969,483736576.0,2102439936.0,
+V5 cuda batch 4000,inference,4000,87.61768980001216,484146688.0,2390167552.0,
+V5 cuda batch 6000,inference,6000,120.43633789999876,484244480.0,2398937088.0,

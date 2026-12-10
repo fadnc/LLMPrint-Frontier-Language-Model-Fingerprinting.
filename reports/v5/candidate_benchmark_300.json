@@ -1,0 +1,25 @@
+{
+  "rows": 300,
+  "wall_seconds": 21.08178909998969,
+  "candidate_sha256": "92775e4b7c96e09e1ba701259dc8736f6984a831f881ca09b737108e13c8f0a5",
+  "candidate_bytes": 211900,
+  "artifact_pins": {
+    "lexical": {
+      "manifest_sha256": "459353fb28d51d80f2142687468e52f744ba692a87480fe3a3e7b7f06d7ff570",
+      "files_checked": 42
+    },
+    "neural": {
+      "manifest_sha256": "bcf50f06f27090838544b3d7c555321136b2361d188ad33ba49c099f7b0b5702",
+      "files_checked": 14
+    },
+    "v4head": {
+      "manifest_sha256": "e294fc0a35a3578f16b2b8630c0a7a76a58feda4c60c6f01ada44e536af25d41",
+      "files_checked": 11
+    },
+    "claudehead": {
+      "manifest_sha256": "a3289a050424982c0a6b7fbcd5335ee0c2fae851b34cf668d58eca196c360833",
+      "files_checked": 2
+    }
+  },
+  "device": "cuda"
+}

@@ -1,0 +1,4 @@
+representation,held_rows,same_model_across_prompt_distance,same_provider_other_model_same_prompt_distance,different_model_across_prompt_distance,held_author_prompt_probe_BA,held_prompt_topic_probe_BA
+frozen,540,0.15526973,0.117076054,0.18638273,0.3266666666666667,0.3936507936507937
+paired,540,0.20669913,0.16973156,0.31265706,0.20000000000000004,0.39761904761904765
+contrastive,540,0.20489612,0.16842847,0.3104024,0.20000000000000004,0.39880952380952384

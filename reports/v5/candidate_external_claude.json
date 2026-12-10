@@ -1,0 +1,9 @@
+{
+  "rows": 300,
+  "class_count": 5,
+  "v4_conditional_ba": 0.44333333333333336,
+  "candidate_conditional_ba": 0.5066666666666667,
+  "candidate_conditional_f1": 0.4951628037259395,
+  "paired_lower": 0.02991666666666667,
+  "paired_upper": 0.10333333333333335
+}

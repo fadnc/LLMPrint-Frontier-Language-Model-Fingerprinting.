@@ -1,0 +1,14 @@
+id,description,status,report
+V5-E00,V4 replay and refits,completed,execution_manifest.json
+V5-E01,Frozen encoder linear and MLP,completed,encoder_comparison.csv
+V5-E02,DistilRoBERTa CE head,screened_fold_0,training_head_0.csv
+V5-E03,DistilRoBERTa final layer,screened_fold_0,training_unfreeze_0.csv
+V5-E04,Rank-8 adapters on both backbones,screened_fold_0,neural_ablation_results.csv
+V5-E05,LUSR provider auxiliary,screened_fold_0,training_lusr_provider_lora_0.csv
+V5-E06,LUSR paired CE and contrastive factorial,screened_fold_0,training_lusr_both_lora_0.csv
+V5-E07,Soft provider specialists,completed,specialist_results.csv
+V5-E08,Inner-selected pair models,completed,pairwise_results.csv
+V5-E09,Top-two corrections and learned ranking,completed,candidate_ranking.csv
+V5-E10,Source mixing and neural adaptation controls,completed,neural_adaptation_results.csv
+V5-E11,Content perturbation stress,stress_only,content_sensitivity.csv
+V5-E12,Fixed 20% geometric neural fusion,screened_fold_0,neural_ablation_results.csv

@@ -1,0 +1,56 @@
+{
+  "checkpoints": {
+    "head_0.pt": {
+      "sha256": "bef47b2ff9f065b427858aceddaa26cfb09aad503059a32ae0cbc25719f3e971",
+      "bytes": 63304
+    },
+    "lora_0.pt": {
+      "sha256": "397d235e0235bca3893be8be7ee06ec650c91203c091319a9bce397a930ed4e9",
+      "bytes": 361106
+    },
+    "lusr_both_lora_0.pt": {
+      "sha256": "ecb4333bebf9fca46db30883673eee469c995a9ef60f702405a31b687497d6bc",
+      "bytes": 362266
+    },
+    "lusr_contrastive_lora_0.pt": {
+      "sha256": "4cdffa14f9488b968043d728f310f5fc3505b007f286bf4d3473e8b85e340526",
+      "bytes": 362470
+    },
+    "lusr_paired_lora_0.pt": {
+      "sha256": "96d0f723d448f704887181f5a49745aabe5f3107f7a1768159b1bcbda33cf891",
+      "bytes": 362306
+    },
+    "lusr_plain_lora_0.pt": {
+      "sha256": "412a6af385305e3a561c638179a19f964e048277e82b727ff69e1b6b90d837c8",
+      "bytes": 362286
+    },
+    "lusr_provider_lora_0.pt": {
+      "sha256": "91306d2caf6db9a1ff45d5c3e4796e460a852915efc4cdfa91c87483be47392f",
+      "bytes": 362346
+    },
+    "unfreeze_0.pt": {
+      "sha256": "4977323d782c1956432ca06f093019bf1c96f88d21bfbb84b9c8abd9e33cb4e0",
+      "bytes": 28419810
+    }
+  },
+  "probabilities": {
+    "distilroberta_head_0.csv": "f8fc8863548185e7f82e80b2a36e391ed01cf811850fa0b4a207af0f8597fabe",
+    "distilroberta_lora_0.csv": "4310e4a1ab554749dd476c7b1b5b0f4fea032b4fd72f58fd4f8c18db0a63bf7b",
+    "distilroberta_unfreeze_0.csv": "2de88c66f2eca782e30ec964beab022a4bb136733b519dbf23e1b0f01a747708",
+    "lusr_both_lora_0.csv": "e07f02c12b8b7359b139f6ffd76a45008d763685a94316be09cd9c75827ed65e",
+    "lusr_contrastive_lora_0.csv": "b8700c8b03f8f8247c695979a2ec7ad21cfd85109feb6c9611ad237c0c5f37ce",
+    "lusr_paired_lora_0.csv": "88dbfd3489d209091de1f3bf6258892456183484791b950780d9520274ae1c13",
+    "lusr_plain_lora_0.csv": "08f466662c1490b85b4d64bf52d9ca9b8e0d95ba87153a6a11bd782f0b41b6af",
+    "lusr_provider_lora_0.csv": "71846c052bd14e1749b356d8db7549de75a86f5df57261b64637600150b2693d"
+  },
+  "distilroberta_snapshot": {
+    "config.json": "c89c71e1352d0d95f0cc3da0b4d1d22b64c2be0bbdaa36cd9be451d6c781b4fa",
+    "merges.txt": "1ce1664773c50f3e0cc8842619a93edc4624525b728b188a9e0be33b7726adc5",
+    "model.safetensors": "2b11ca9cf3d2cbb44cc1a93ad96aedc2894231ae6e33e2d2268c3d7b1ff97663",
+    "README.md": "a4a8b2530f6a4db8c76049c25a2104b90782395085aea17ea86b31348de8ca94",
+    "revision.txt": "78096fda3451372b0a9ba8a3cca0a682b124e2ebc0ea7b991e33b2a8794f59bf",
+    "tokenizer.json": "847bbeab6174d66a88898f729d52fa8d355fafe1bea101cf960dd404581df70e",
+    "tokenizer_config.json": "994f46754c5bf4014f1aa92d34b1374319c3a6b3f702105cd5b742beaecd18ce",
+    "vocab.json": "9e7f63c2d15d666b52e21d250d2e513b87c9b713cfa6987a82ed89e5e6e50655"
+  }
+}

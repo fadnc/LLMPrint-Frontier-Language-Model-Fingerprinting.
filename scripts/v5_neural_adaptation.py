@@ -1,5 +1,6 @@
 """Test source pretraining of a neural Claude specialist on official prompt folds."""
 
+import argparse
 import json
 from pathlib import Path
 from time import perf_counter
@@ -43,25 +44,42 @@ def predict(model, x):
     return model(torch.from_numpy(x).float()).softmax(1).numpy()
 
 
-def run():
+def run(environment: str = "original"):
     start = perf_counter()
     torch.set_num_threads(2)
     frame, folds = load_data()
-    v4, _ = read_oof(ARTIFACT / "champion_v4_oof.csv", frame, folds)
+    suffix = "" if environment == "original" else f"_{environment}"
+    v4_path = ARTIFACT / "champion_v4_oof.csv"
+    if environment == "topic":
+        topics = (
+            pd.read_csv(OUTPUT / "topic_partition_571.csv").set_index("prompt_id").topic
+        )
+        folds = frame.prompt_id.map(topics).to_numpy()
+        v4_path = ARTIFACT / "V4_topic_571.csv"
+    elif environment != "original":
+        v4_path = ARTIFACT / f"V4_grouped_{environment}.csv"
+        folds = frame.id.map(
+            pd.read_csv(v4_path, dtype={"id": str}).set_index("id").fold
+        ).to_numpy()
+    v4, _ = read_oof(v4_path, frame, folds)
     settings = json.loads(SETTINGS.read_text())
     source = select_pool(
         pd.read_parquet("artifacts/v3_1a/claude_screened.parquet"), settings
     )
-    x_external = encode(
-        source.text.tolist(), Path("artifacts/v2_2/neural_release/lusr")
-    )
     cache = ARTIFACT.parent / "embeddings"
     cache.mkdir(exist_ok=True)
-    np.savez_compressed(
-        cache / "old_claude_lusr.npz",
-        ids=source.id.to_numpy(dtype=str),
-        vectors=x_external,
-    )
+    cached_embedding = cache / "old_claude_lusr.npz"
+    if cached_embedding.is_file():
+        with np.load(cached_embedding) as archive:
+            np.testing.assert_array_equal(archive["ids"], source.id)
+            x_external = archive["vectors"]
+    else:
+        x_external = encode(
+            source.text.tolist(), Path("artifacts/v2_2/neural_release/lusr")
+        )
+        np.savez_compressed(
+            cached_embedding, ids=source.id.to_numpy(dtype=str), vectors=x_external
+        )
     external_y = pd.Index(CLAUDE).get_indexer(source.model)
     y = pd.Index(CLAUDE).get_indexer(frame.model)
     full_y = pd.Index(MODEL_LABELS).get_indexer(frame.model)
@@ -103,7 +121,10 @@ def run():
                     fit(model, scale.transform(x[train]), y[train], 3, 0.0003, 571)
             out[valid] = predict(model, scale.transform(x[valid]))
         print(f"Neural adaptation fold {fold} complete", flush=True)
-    rows = []
+    rows, strata = [], []
+    lengths = pd.cut(
+        frame.text.str.split().str.len(), [0, 75, 125, 175, 10000], right=False
+    )
     supported = y >= 0
     for name, probability in {"same_rows_V4": v4[:, CLAUDE_MASK], **candidates}.items():
         p = v4 if name == "same_rows_V4" else blend(v4, probability, 0.30)
@@ -121,10 +142,41 @@ def run():
                 "upper": high,
             }
         )
+        if name in {"same_rows_V4", "pooled"}:
+            for length in lengths.unique():
+                held = lengths.eq(length).to_numpy()
+                low, high = interval(
+                    full_y[held],
+                    p[held].argmax(1),
+                    v4[held].argmax(1),
+                    frame.prompt_id.to_numpy()[held],
+                    1000,
+                )
+                more = metrics(full_y[held], p[held])
+                strata.append(
+                    {
+                        "model": name,
+                        "stratum": length,
+                        "rows": int(held.sum()),
+                        **more,
+                        "lower": low,
+                        "upper": high,
+                    }
+                )
+    pd.DataFrame(strata).to_csv(
+        OUTPUT / f"neural_adaptation_length{suffix}.csv", index=False
+    )
     table = pd.DataFrame(rows)
-    table.to_csv(OUTPUT / "neural_adaptation_results.csv", index=False)
+    table.to_csv(OUTPUT / f"neural_adaptation_results{suffix}.csv", index=False)
     print(table.to_string(index=False), flush=True)
-    (OUTPUT / "neural_adaptation_runtime.json").write_text(
+    (
+        OUTPUT
+        / (
+            f"neural_adaptation_runtime{suffix}.json"
+            if suffix
+            else "neural_adaptation_evaluation_runtime.json"
+        )
+    ).write_text(
         json.dumps(
             {"seconds": perf_counter() - start, "external_rows": len(source)}, indent=2
         )
@@ -133,4 +185,8 @@ def run():
 
 
 if __name__ == "__main__":
-    run()
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument(
+        "--environment", choices=("original", "topic", "103", "271"), default="original"
+    )
+    run(parser.parse_args().environment)
