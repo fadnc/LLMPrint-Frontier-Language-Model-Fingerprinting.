@@ -30,6 +30,10 @@ def run():
         frame,
         folds,
     )[0]
+    if "B_plus_luar" in matrices:
+        matrices["B_plus_LUAR_and_Claude"] = (
+            matrices["B_plus_luar"] + matrices["B_plus_Claude"]
+        ) / 2
 
     cases = defaultdict(list)
     for fold in range(5):

@@ -34,6 +34,7 @@ def package(state, root=ROOT, shard=SHARD, slug=SLUG):
     pin = digest(raw)
     expected = {
         "manifest.json": pin,
+        **manifest.get("files", {}),
         **{item["file"]: item["sha256"] for item in manifest["models"].values()},
     }
     if manifest.get("source_sha256"):
