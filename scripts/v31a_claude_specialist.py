@@ -85,10 +85,16 @@ def run():
         else "d_control"
     )
     frame, folds = load_data()
-    scores = read_oof(
-        Path(f"artifacts/v3/oof_predictions/{baseline}.csv"), frame, folds
-    )[0]
-    official_result, augmented_result = scores.copy(), scores.copy()
+    anchors = {
+        name: read_oof(Path(f"artifacts/v3/oof_predictions/{name}.csv"), frame, folds)[
+            0
+        ]
+        for name in ("b_control", baseline)
+    }
+    head = {
+        name: np.full((len(frame), len(CLAUDE)), np.nan)
+        for name in ("official_specialist", "external_specialist")
+    }
     with threadpool_limits(limits=settings["threads"]):
         for fold in range(5):
             valid = folds == fold
@@ -96,47 +102,57 @@ def run():
             if set(train.prompt_id) & set(frame.prompt_id[valid]):
                 raise ValueError("Official training and validation prompts overlap")
             evaluation = frame.loc[valid]
-            official_result[valid] = blend(
-                scores[valid],
-                specialist(train, pool.iloc[:0], evaluation, settings),
-                settings["specialist_mix"],
+            head["official_specialist"][valid] = specialist(
+                train, pool.iloc[:0], evaluation, settings
             )
-            augmented_result[valid] = blend(
-                scores[valid],
-                specialist(train, pool, evaluation, settings),
-                settings["specialist_mix"],
+            head["external_specialist"][valid] = specialist(
+                train, pool, evaluation, settings
             )
             print(f"Claude specialist fold {fold} complete", flush=True)
     claude_rows = frame.model.isin(CLAUDE)
-    rows = []
-    for name, result in (
-        ("base", scores),
-        ("official_specialist", official_result),
-        ("external_specialist", augmented_result),
-    ):
-        np.testing.assert_allclose(result.sum(axis=1), 1.0)
-        predicted = MODEL_NAMES[result.argmax(1)]
-        cond = CLAUDE[result[:, CLAUDE_MASK].argmax(1)]
-        rows.append(
-            {
-                "variant": name,
-                "base": baseline,
-                "external_rows": len(pool) if name == "external_specialist" else 0,
-                "balanced_accuracy": balanced_accuracy_score(frame.model, predicted),
-                "macro_f1": f1_score(frame.model, predicted, average="macro"),
-                "claude_conditional_accuracy": float(
-                    np.mean(cond[claude_rows] == frame.model.to_numpy()[claude_rows])
-                ),
-            }
-        )
+    rows, effects = [], {}
+    oof = path.parent / "oof_predictions"
+    oof.mkdir(exist_ok=True)
+    for anchor, scores in anchors.items():
+        results = {"base": scores} | {
+            name: blend(scores, prediction, settings["specialist_mix"])
+            for name, prediction in head.items()
+        }
+        for name, result in results.items():
+            np.testing.assert_allclose(result.sum(axis=1), 1.0)
+            predicted = MODEL_NAMES[result.argmax(1)]
+            cond = CLAUDE[result[:, CLAUDE_MASK].argmax(1)]
+            rows.append(
+                {
+                    "variant": name,
+                    "base": anchor,
+                    "external_rows": len(pool) if name == "external_specialist" else 0,
+                    "balanced_accuracy": balanced_accuracy_score(
+                        frame.model, predicted
+                    ),
+                    "macro_f1": f1_score(frame.model, predicted, average="macro"),
+                    "claude_conditional_accuracy": float(
+                        np.mean(
+                            cond[claude_rows] == frame.model.to_numpy()[claude_rows]
+                        )
+                    ),
+                }
+            )
+            out = pd.DataFrame(result, columns=MODEL_LABELS)
+            out.insert(0, "prediction", predicted)
+            out.insert(0, "fold", folds)
+            out.insert(0, "id", frame.id)
+            out.to_csv(oof / f"{anchor}_{name}.csv", index=False)
+        effects[anchor] = {
+            "external_minus_official": paired_interval(
+                frame, results["official_specialist"], results["external_specialist"]
+            ),
+            "external_minus_base": paired_interval(
+                frame, scores, results["external_specialist"]
+            ),
+        }
     summary = pd.DataFrame(rows)
     summary.to_csv(REPORT / "specialist_metrics.csv", index=False)
-    effects = {
-        "external_minus_official": paired_interval(
-            frame, official_result, augmented_result
-        ),
-        "external_minus_base": paired_interval(frame, scores, augmented_result),
-    }
     (REPORT / "specialist_intervals.json").write_text(
         json.dumps(effects, indent=2) + "\n", encoding="utf-8"
     )

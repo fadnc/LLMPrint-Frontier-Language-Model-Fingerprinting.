@@ -33,6 +33,15 @@ def residual(features, graph, strength):
     return features - strength * (graph @ features)
 
 
+def weighted_geometric(base, candidate, weight):
+    """Blend clipped class probabilities at a fixed, predeclared weight."""
+    result = np.exp(
+        (1 - weight) * np.log(np.clip(base, 1e-12, 1))
+        + weight * np.log(np.clip(candidate, 1e-12, 1))
+    )
+    return result / result.sum(axis=1, keepdims=True)
+
+
 def paired_interval(data, control, candidate):
     """Bootstrap the balanced accuracy difference with paired prompt draws."""
     _, prompt = np.unique(data.prompt_id, return_inverse=True)
@@ -94,6 +103,7 @@ def run():
         )
     ]
     base = geometric(arrays)
+    b_control = geometric(arrays[:3])
     reference = read_oof(
         SOURCE / "rerank_extended_geometric_strength3.csv", data, folds
     )[0]
@@ -103,11 +113,14 @@ def run():
             "raw_head",
             "residual_head",
             "combined_head",
+            "b_control",
+            "b_with_combined",
             "d_control",
             "d_with_combined",
             "d_with_compatibility",
         )
     }
+    probabilities["b_control"] = b_control
     with threadpool_limits(limits=settings["threads"]):
         for fold in range(5):
             train, valid = folds != fold, folds == fold
@@ -135,11 +148,11 @@ def run():
                 model.fit(x_train, data.model[train])
                 probabilities[name][valid] = aligned_probabilities(model, x_valid)
             mix = settings["new_head_weight"]
-            combo = np.exp(
-                (1 - mix) * np.log(np.clip(base[valid], 1e-12, 1))
-                + mix * np.log(np.clip(probabilities["combined_head"][valid], 1e-12, 1))
+            head = probabilities["combined_head"][valid]
+            combo = weighted_geometric(base[valid], head, mix)
+            probabilities["b_with_combined"][valid] = weighted_geometric(
+                b_control[valid], head, mix
             )
-            combo /= combo.sum(axis=1, keepdims=True)
             probabilities["d_control"][valid] = rerank(
                 base[valid], valid_graph, settings["rerank_strength"]
             )
@@ -188,6 +201,9 @@ def run():
     result = pd.DataFrame(rows)
     result.to_csv(REPORT / "topic_residual_metrics.csv", index=False)
     intervals = {
+        "b_with_combined_minus_b": paired_interval(
+            data, probabilities["b_control"], probabilities["b_with_combined"]
+        ),
         "d_with_compatibility_minus_d": paired_interval(
             data, probabilities["d_control"], probabilities["d_with_compatibility"]
         ),

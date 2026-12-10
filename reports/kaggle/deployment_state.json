@@ -158,14 +158,23 @@
       "fileName": "submission.parquet",
       "date": "2026-12-10 00:00:07.187000",
       "description": "LLMPrint V2.2 pinned D notebook v1",
+      "status": "SubmissionStatus.COMPLETE",
+      "publicScore": "0.374",
+      "privateScore": ""
+    },
+    "E": {
+      "ref": "59626558",
+      "fileName": "submission.parquet",
+      "date": "2026-12-10 00:21:21.797000",
+      "description": "LLMPrint V2.2 pinned E notebook v1",
       "status": "SubmissionStatus.PENDING",
       "publicScore": "",
       "privateScore": ""
     }
   },
   "quota": {
-    "remaining": 5,
-    "checked_at": "2026-12-10T00:00:04.932378+00:00"
+    "remaining": 4,
+    "checked_at": "2026-12-10T00:21:18.677541+00:00"
   },
   "historical_scores": {
     "V1": {
