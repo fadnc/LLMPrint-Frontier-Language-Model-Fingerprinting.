@@ -97,6 +97,7 @@ for variant, metric in (
     ("E", 44.60),
     ("V3", 44.82),
     ("V31A", 45.34),
+    ("V4", 42.04),
 ):
     row = state["submissions"].get(variant, {})
     lines.append(
@@ -114,7 +115,7 @@ if scored:
     lines += [
         "",
         (
-            f"Variant {variant} has the highest recorded V2.2 public score, "
+            f"Variant {variant} has the highest recorded public score, "
             f"**{score:.3f}** ({score - 0.348:+.3f} versus V1)."
         ),
     ]

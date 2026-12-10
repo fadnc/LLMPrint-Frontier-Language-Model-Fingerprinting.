@@ -65,3 +65,12 @@ The separate calibrated LUSR/LUAR nested ensemble trained weights and temperatur
 - [Classical ablations](ablation_results.csv)
 - [Tree ablations](tree_ablation_results.csv)
 - [Nested ensemble results](nested_ensembles.csv)
+
+Hard provider routing reduced B from 40.23% to 38.79% BA and increased log loss to 9.32. It forces zero probability for 12 to 17 models whenever it chooses a provider, which strongly penalizes mistakes. The final candidate preserves B's probabilistic routing and uses the screened Claude specialist only to redistribute within Claude. [Routing comparison](hierarchical_routing.csv)
+
+## Production verification
+
+On the full offline inference path with the local RTX 3050, V4 validated 4,000 passages in **94.78 seconds** and 6,000 in **104.36 seconds**. Peak RAM was **2.22 GiB** and peak allocated GPU memory was about **313 MiB**. The CPU example run validated all three ordered IDs with the 1.6.1 artifact slot. Reversal and singleton inference preserved all labels, with a maximum probability difference of **2.09e-7**. The public release checkpoint is pinned at revision `f1db50251805ed69b43cf4f72ea2f0e231f36a1c`.
+
+- [4,000- and 6,000-row measurements](production_gpu_benchmark.csv)
+- [CPU and invariance measurement](production_cpu_benchmark.csv)

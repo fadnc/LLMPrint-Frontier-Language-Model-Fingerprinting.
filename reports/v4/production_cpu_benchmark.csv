@@ -1,0 +1,2 @@
+device,rows,runtime_seconds,peak_rss_bytes,peak_allocated_vram_bytes,valid_rows,invariance_max_absolute_probability_delta
+cpu,3,21.298514200010686,1466585088,0,3,2.0920522614265025e-07
