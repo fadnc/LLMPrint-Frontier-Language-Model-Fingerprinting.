@@ -20,3 +20,7 @@ On the V3 anchor, the external head gained **0.41 points** against an official-o
 - [Metrics](specialist_metrics.csv)
 - [Paired intervals](specialist_intervals.json)
 - [CPU notebook source](../../kaggle/submission_v31a_claude_specialist.ipynb)
+
+## Kaggle outcome
+
+The offline CPU notebook completed the hidden rerun. Submission 59628151 scored **0.373**, up **0.002** from V3 (0.371) and **0.025** below B (0.398). This confirms the observed small public-score change for the tested specialist. The public score provides no per-class feedback, so it cannot confirm a Claude-specific hidden-set gain. B remains the production champion. One submission slot remained after this run. [Kaggle notebook](https://www.kaggle.com/code/fad1928/llmprint-v31a-claude-specialist-cpu)

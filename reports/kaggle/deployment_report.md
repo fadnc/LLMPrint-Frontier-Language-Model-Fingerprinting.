@@ -1,6 +1,6 @@
 # Kaggle deployment record
 
-Updated 2026-12-10T01:11:37.066489+00:00. Kaggle CLI 2.2.5 with SDK 0.1.39 authenticated as `fad1928` and listed the account as an entrant in Name That LLM.
+Updated 2026-12-10T01:35:25.146078+00:00. Kaggle CLI 2.2.5 with SDK 0.1.39 authenticated as `fad1928` and listed the account as an entrant in Name That LLM.
 
 | Dataset | ID | Version | Files | Verified downloaded bytes | Manifest SHA-256 | Status |
 |---|---:|---:|---:|---:|---|---|
@@ -8,6 +8,7 @@ Updated 2026-12-10T01:11:37.066489+00:00. Kaggle CLI 2.2.5 with SDK 0.1.39 authe
 | [fad1928/llmprint-v22-full](https://www.kaggle.com/datasets/fad1928/llmprint-v22-full) | 14200880 | 1 | 5 | 659687 | `ee66cbb685bd987aa48be2d9215a628b303a1dddb40bf70f7d263db742976384` | DATASET_READY |
 | [fad1928/llmprint-v22-neural](https://www.kaggle.com/datasets/fad1928/llmprint-v22-neural) | 14200952 | 1 | 15 | 461957213 | `bcf50f06f27090838544b3d7c555321136b2361d188ad33ba49c099f7b0b5702` | DATASET_READY |
 | [fad1928/llmprint-v3-topic-residual](https://www.kaggle.com/datasets/fad1928/llmprint-v3-topic-residual) | 14219491 | 1 | 4 | 1115817 | `5134b911b024e16bf73f29facdba6d12f68f5a095bef20a6dfc1337f8550e15d` | DATASET_READY |
+| [fad1928/llmprint-v31a-claude-specialist](https://www.kaggle.com/datasets/fad1928/llmprint-v31a-claude-specialist) | 14219948 | 1 | 3 | 11074621 | `a3289a050424982c0a6b7fbcd5335ee0c2fae851b34cf668d58eca196c360833` | DATASET_READY |
 
 | Notebook | Version | Accelerator | Status |
 |---|---:|---|---|
@@ -17,6 +18,7 @@ Updated 2026-12-10T01:11:37.066489+00:00. Kaggle CLI 2.2.5 with SDK 0.1.39 authe
 | [fad1928/llmprint-v22-c-cpu](https://www.kaggle.com/code/fad1928/llmprint-v22-c-cpu) | 1 | CPU | fad1928/llmprint-v22-c-cpu/1 has status "KernelWorkerStatus.COMPLETE" |
 | [fad1928/llmprint-v22-d-cpu](https://www.kaggle.com/code/fad1928/llmprint-v22-d-cpu) | 1 | CPU | fad1928/llmprint-v22-d-cpu/1 has status "KernelWorkerStatus.COMPLETE" |
 | [fad1928/llmprint-v3-topic-residual-cpu](https://www.kaggle.com/code/fad1928/llmprint-v3-topic-residual-cpu) | 1 | CPU | fad1928/llmprint-v3-topic-residual-cpu/1 has status "KernelWorkerStatus.COMPLETE" |
+| [fad1928/llmprint-v31a-claude-specialist-cpu](https://www.kaggle.com/code/fad1928/llmprint-v31a-claude-specialist-cpu) | 1 | CPU | fad1928/llmprint-v31a-claude-specialist-cpu/1 has status "KernelWorkerStatus.COMPLETE" |
 
 | Variant | Local BA | Public score | Submission | Status |
 |---|---:|---:|---:|---|
@@ -27,7 +29,7 @@ Updated 2026-12-10T01:11:37.066489+00:00. Kaggle CLI 2.2.5 with SDK 0.1.39 authe
 | D | 46.60% | 0.374 | 59624598 | SubmissionStatus.COMPLETE |
 | E | 44.60% | 0.357 | 59626558 | SubmissionStatus.COMPLETE |
 | V3 | 44.82% | 0.371 | 59627476 | SubmissionStatus.COMPLETE |
-| V31A | 45.34% |  |  | Pending |
+| V31A | 45.34% | 0.373 | 59628151 | SubmissionStatus.COMPLETE |
 
 Variant B has the highest recorded V2.2 public score, **0.398** (+0.050 versus V1).
 

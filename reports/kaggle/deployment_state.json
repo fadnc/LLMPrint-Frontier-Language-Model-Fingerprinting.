@@ -47,6 +47,18 @@
       "manifest_sha256": "5134b911b024e16bf73f29facdba6d12f68f5a095bef20a6dfc1337f8550e15d",
       "files": 4,
       "verified_download_bytes": 1115817
+    },
+    "claudehead": {
+      "ref": "fad1928/llmprint-v31a-claude-specialist",
+      "url": "https://www.kaggle.com/datasets/fad1928/llmprint-v31a-claude-specialist",
+      "id": 14219948,
+      "version": 1,
+      "status": "DATASET_READY",
+      "private": true,
+      "packed": false,
+      "manifest_sha256": "a3289a050424982c0a6b7fbcd5335ee0c2fae851b34cf668d58eca196c360833",
+      "files": 3,
+      "verified_download_bytes": 11074621
     }
   },
   "notebooks": {
@@ -151,6 +163,23 @@
       "outputs": "artifacts/v2_2/kaggle_deploy/outputs/V3-1",
       "checked_at": "2026-12-10T00:49:23.207941+00:00",
       "release_name": "LLMPrint V3 topic-residual"
+    },
+    "V31A": {
+      "ref": "fad1928/llmprint-v31a-claude-specialist-cpu",
+      "status": "fad1928/llmprint-v31a-claude-specialist-cpu/1 has status \"KernelWorkerStatus.COMPLETE\"",
+      "accelerator": "CPU",
+      "started_at": "2026-12-10T01:11:39.849005+00:00",
+      "version": 1,
+      "code_sha256": "8c2f1f94653f310fd7197c6d6463272a19624e23f22bf0a2bcefda01ea67379f",
+      "dataset_versions": {
+        "lexical": 1,
+        "neural": 1,
+        "v3head": 1,
+        "claudehead": 1
+      },
+      "outputs": "artifacts/v2_2/kaggle_deploy/outputs/V31A-1",
+      "checked_at": "2026-12-10T01:13:10.736085+00:00",
+      "release_name": "LLMPrint V3.1a Claude specialist"
     }
   },
   "submissions": {
@@ -207,11 +236,20 @@
       "status": "SubmissionStatus.COMPLETE",
       "publicScore": "0.371",
       "privateScore": ""
+    },
+    "V31A": {
+      "ref": "59628151",
+      "fileName": "submission.parquet",
+      "date": "2026-12-10 01:13:23.517000",
+      "description": "LLMPrint V3.1a Claude specialist notebook v1",
+      "status": "SubmissionStatus.COMPLETE",
+      "publicScore": "0.373",
+      "privateScore": ""
     }
   },
   "quota": {
-    "remaining": 3,
-    "checked_at": "2026-12-10T00:49:29.665844+00:00"
+    "remaining": 2,
+    "checked_at": "2026-12-10T01:13:20.411391+00:00"
   },
   "historical_scores": {
     "V1": {

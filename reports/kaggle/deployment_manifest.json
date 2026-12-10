@@ -53,6 +53,18 @@
       "manifest_sha256": "5134b911b024e16bf73f29facdba6d12f68f5a095bef20a6dfc1337f8550e15d",
       "files": 4,
       "verified_download_bytes": 1115817
+    },
+    "claudehead": {
+      "ref": "fad1928/llmprint-v31a-claude-specialist",
+      "url": "https://www.kaggle.com/datasets/fad1928/llmprint-v31a-claude-specialist",
+      "id": 14219948,
+      "version": 1,
+      "status": "DATASET_READY",
+      "private": true,
+      "packed": false,
+      "manifest_sha256": "a3289a050424982c0a6b7fbcd5335ee0c2fae851b34cf668d58eca196c360833",
+      "files": 3,
+      "verified_download_bytes": 11074621
     }
   },
   "notebook_configuration": {
