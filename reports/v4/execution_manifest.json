@@ -1,0 +1,77 @@
+{
+  "champion": {
+    "lexical": {
+      "manifest_sha256": "459353fb28d51d80f2142687468e52f744ba692a87480fe3a3e7b7f06d7ff570",
+      "files_checked": 42
+    },
+    "neural": {
+      "manifest_sha256": "bcf50f06f27090838544b3d7c555321136b2361d188ad33ba49c099f7b0b5702",
+      "files_checked": 14
+    },
+    "recorded_kaggle_cpu_example": {
+      "submission": "59604234",
+      "rows": 3,
+      "output_sha256": "68dfe1848f2ec4204ac7c98881bbf8526914300ee10e06eab69ad12d1813c1b8",
+      "notebook_sha256": "de16ae33ec20d6079dfbc2c85c8709ba71c61436945831ab1b9212abc9abfcd3"
+    }
+  },
+  "train_sha256": "40a22ce8d88c5f46feb4637a099db815bef5f713ffe53e89dbe1b7b21de77707",
+  "folds_sha256": "412bc525938269debcf5c3e415e2096085e9bf07115e5bfd2dfe1bcb12b62d8d",
+  "champion_oof_sha256": "3327174be227af2bee1ec664fe9fd4f4a6227434455ac1bfcbf33087ad60d73f",
+  "class_order": [
+    "gpt-5.5",
+    "gpt-5.6-luna",
+    "gpt-5.6-sol",
+    "gpt-5.6-terra",
+    "gpt-6-astra",
+    "gemini-3.1-pro-preview",
+    "gemini-3.6-flash",
+    "gemini-3.7-flash",
+    "gemini-3.8-flash",
+    "claude-fable-5",
+    "claude-opus-4-6",
+    "claude-opus-4-8",
+    "claude-opus-5",
+    "claude-sonnet-5",
+    "qwen3.8-max",
+    "glm-5.3",
+    "glm-5.3-flash",
+    "kimi-k3"
+  ],
+  "duration_seconds": 41.2040471000073,
+  "process_rss_bytes": 301199360,
+  "settings": {
+    "seeds": [
+      42,
+      103,
+      271
+    ],
+    "batch_seeds": [
+      42,
+      103,
+      271,
+      509,
+      701
+    ],
+    "coverage": [
+      1.0,
+      0.75,
+      0.5,
+      0.25
+    ],
+    "majority_retention": [
+      1.0,
+      0.5,
+      0.25
+    ],
+    "length_word_edges": [
+      0,
+      75,
+      125,
+      175,
+      10000
+    ],
+    "threads": 4,
+    "bootstrap_draws": 1000
+  }
+}

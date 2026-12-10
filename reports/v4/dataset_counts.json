@@ -1,0 +1,46 @@
+{
+  "rows": 2699,
+  "groups": 150,
+  "classes": {
+    "qwen3.8-max": 150,
+    "claude-sonnet-5": 150,
+    "gemini-3.6-flash": 150,
+    "gpt-5.6-terra": 150,
+    "glm-5.3-flash": 150,
+    "gemini-3.1-pro-preview": 150,
+    "gemini-3.8-flash": 150,
+    "claude-opus-4-6": 150,
+    "gpt-5.6-luna": 150,
+    "claude-opus-4-8": 150,
+    "gemini-3.7-flash": 150,
+    "claude-opus-5": 150,
+    "kimi-k3": 150,
+    "gpt-5.5": 150,
+    "glm-5.3": 150,
+    "gpt-6-astra": 150,
+    "gpt-5.6-sol": 150,
+    "claude-fable-5": 149
+  },
+  "providers": {
+    "OpenAI": 750,
+    "Anthropic": 749,
+    "Google": 600,
+    "ZAI": 300,
+    "Qwen": 150,
+    "Moonshot AI": 150
+  },
+  "group_sizes": {
+    "18": 149,
+    "17": 1
+  },
+  "words": {
+    "min": 36,
+    "median": 101.0,
+    "max": 274,
+    "between_40_and_250": 2658
+  },
+  "exact_normalized_duplicate_rows": 0,
+  "multiline": 0,
+  "markdown_headings": 0,
+  "fenced_code": 0
+}

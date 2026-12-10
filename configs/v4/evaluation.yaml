@@ -1,0 +1,7 @@
+seeds: [42, 103, 271]
+batch_seeds: [42, 103, 271, 509, 701]
+coverage: [1.0, 0.75, 0.50, 0.25]
+majority_retention: [1.0, 0.5, 0.25]
+length_word_edges: [0, 75, 125, 175, 10000]
+threads: 4
+bootstrap_draws: 1000
