@@ -25,3 +25,5 @@ The reranking stress test replaced validation graph edges with random unlabeled 
 - [Reranking stress results](rerank_stress.csv)
 
 Noise-augmented training at 25% random graph replacements did not improve transfer on the controlled stress folds. It reduced clean accuracy from 44.82% to 43.34% and its gains at 50% replacement were inconclusive. This candidate was not promoted. [Graph robustness results](graph_robustness.csv)
+
+The CPU notebook completed the hidden test as submission 59627476 and scored **0.371**. That is 0.027 below B despite a +4.60-point grouped gain. Removing the probability reranker left a dependency on the topic graph in the encoder features, so this result does not isolate graph quality as the cause. The fixed V3.1a ablation estimates the effect of the screened Claude specialist on the same V3 base.

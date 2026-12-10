@@ -3,6 +3,7 @@
 import argparse
 import json
 import re
+import time
 from pathlib import Path
 
 import nbformat
@@ -73,6 +74,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--local-only", action="store_true")
     parser.add_argument("--submit", action="store_true")
+    parser.add_argument("--wait-for-v3", action="store_true")
     args = parser.parse_args()
     pin = digest((ROOT / "manifest.json").read_bytes())
     write_notebook(pin)
@@ -83,11 +85,19 @@ def main():
         rf"(?m)^[ \t]*(?:- )?username: {re.escape(OWNER)}[ \t]*$", account
     ):
         raise RuntimeError("Unexpected Kaggle account")
-    state = json.loads(STATE.read_text())
-    if not state["submissions"].get("V3", {}).get("publicScore"):
-        raise RuntimeError(
-            "Wait for V3's definitive public score before starting the V3.1a rollout"
-        )
+    while True:
+        state = json.loads(STATE.read_text())
+        v3 = state["submissions"].get("V3", {})
+        if v3.get("publicScore"):
+            break
+        terminal = ("COMPLETE", "ERROR", "FAILED", "CANCEL")
+        if not args.wait_for_v3 or any(
+            marker in v3.get("status", "") for marker in terminal
+        ):
+            raise RuntimeError(
+                "V3 must receive a public score before the V3.1a rollout"
+            )
+        time.sleep(CONFIG["poll_seconds"])
     if pin != package(state, ROOT, SHARD, SLUG):
         raise ValueError("V3.1a package manifest changed")
     CONFIG["notebooks"]["V31A"] = {

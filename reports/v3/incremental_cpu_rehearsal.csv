@@ -1,0 +1,3 @@
+rows,sklearn,cached_encoder,v3_incremental_seconds,claude_incremental_seconds,peak_rss_bytes
+4000,1.6.1,True,1.1840633999963757,11.555641900005867,764817408
+6000,1.6.1,True,2.046575699991081,13.306083000003127,958148608

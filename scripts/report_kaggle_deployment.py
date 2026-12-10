@@ -96,6 +96,7 @@ for variant, metric in (
     ("D", 46.60),
     ("E", 44.60),
     ("V3", 44.82),
+    ("V31A", 45.34),
 ):
     row = state["submissions"].get(variant, {})
     lines.append(

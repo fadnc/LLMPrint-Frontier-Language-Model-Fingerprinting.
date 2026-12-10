@@ -204,8 +204,8 @@
       "fileName": "submission.parquet",
       "date": "2026-12-10 00:49:31.833000",
       "description": "LLMPrint V3 topic-residual notebook v1",
-      "status": "SubmissionStatus.PENDING",
-      "publicScore": "",
+      "status": "SubmissionStatus.COMPLETE",
+      "publicScore": "0.371",
       "privateScore": ""
     }
   },

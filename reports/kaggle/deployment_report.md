@@ -1,6 +1,6 @@
 # Kaggle deployment record
 
-Updated 2026-12-10T00:50:21.863156+00:00. Kaggle CLI 2.2.5 with SDK 0.1.39 authenticated as `fad1928` and listed the account as an entrant in Name That LLM.
+Updated 2026-12-10T01:11:37.066489+00:00. Kaggle CLI 2.2.5 with SDK 0.1.39 authenticated as `fad1928` and listed the account as an entrant in Name That LLM.
 
 | Dataset | ID | Version | Files | Verified downloaded bytes | Manifest SHA-256 | Status |
 |---|---:|---:|---:|---:|---|---|
@@ -26,7 +26,8 @@ Updated 2026-12-10T00:50:21.863156+00:00. Kaggle CLI 2.2.5 with SDK 0.1.39 authe
 | C | 40.67% | 0.387 | 59605185 | SubmissionStatus.COMPLETE |
 | D | 46.60% | 0.374 | 59624598 | SubmissionStatus.COMPLETE |
 | E | 44.60% | 0.357 | 59626558 | SubmissionStatus.COMPLETE |
-| V3 | 44.82% |  | 59627476 | SubmissionStatus.PENDING |
+| V3 | 44.82% | 0.371 | 59627476 | SubmissionStatus.COMPLETE |
+| V31A | 45.34% |  |  | Pending |
 
 Variant B has the highest recorded V2.2 public score, **0.398** (+0.050 versus V1).
 
