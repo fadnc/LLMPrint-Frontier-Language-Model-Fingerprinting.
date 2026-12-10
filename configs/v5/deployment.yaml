@@ -1,7 +1,10 @@
 champion: V4
 submission_id: 59639863
 public_score: 0.401
-candidate: null
+candidate: V5 pooled Claude
+candidate_notebook: fad1928/llmprint-v5-pooled-claude-cpu
+candidate_notebook_version: 1
+candidate_status: validated_waiting_for_submission_quota
 require_positive_grouped_paired_lower_bound: true
 require_positive_topic_delta: true
 maximum_primary_environment_degradation: 0.01

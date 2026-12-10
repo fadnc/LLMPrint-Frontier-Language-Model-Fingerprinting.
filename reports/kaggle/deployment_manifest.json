@@ -77,6 +77,18 @@
       "manifest_sha256": "e294fc0a35a3578f16b2b8630c0a7a76a58feda4c60c6f01ada44e536af25d41",
       "files": 12,
       "verified_download_bytes": 308009145
+    },
+    "v5head": {
+      "ref": "fad1928/llmprint-v5-pooled-claude",
+      "url": "https://www.kaggle.com/datasets/fad1928/llmprint-v5-pooled-claude",
+      "id": 14248141,
+      "version": 1,
+      "status": "DATASET_READY",
+      "private": true,
+      "packed": false,
+      "manifest_sha256": "79eda3968d3385a2e342d77da569d45f64535f2786e75130e2ee18af8bbaab44",
+      "files": 3,
+      "verified_download_bytes": 198181
     }
   },
   "notebook_configuration": {

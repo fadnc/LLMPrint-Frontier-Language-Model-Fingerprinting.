@@ -36,3 +36,15 @@ The offline rehearsal uses the same official text sample and generated IDs on ei
 python scripts/v4_benchmark.py gpu
 python scripts/v4_benchmark.py cpu --full-size
 ```
+
+## V5 pooled Claude candidate
+
+The V5 notebook reuses the four pinned V4 shards and adds a small private shard containing a NumPy specialist and its inference module. The candidate predicts independently per passage and preserves the original V4 provider mass. The two notebooks use CPU with internet disabled.
+
+```powershell
+$env:PYTHONPATH = "src"
+python scripts/kaggle_deploy_v5.py --remote
+python scripts/kaggle_deploy_v5.py --submit
+```
+
+The first command resumes or verifies the private notebook version and diagnostic. The second reuses the verified versions and checks the official quota before submitting. Both require the completed local research and runtime evidence. The saved state prevents duplicate submissions of a recorded version. V4 remains the production champion unless a higher verified V5 score is returned. [V5 evidence](../reports/v5/final_report.md)

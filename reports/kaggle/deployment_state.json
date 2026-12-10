@@ -71,6 +71,18 @@
       "manifest_sha256": "e294fc0a35a3578f16b2b8630c0a7a76a58feda4c60c6f01ada44e536af25d41",
       "files": 12,
       "verified_download_bytes": 308009145
+    },
+    "v5head": {
+      "ref": "fad1928/llmprint-v5-pooled-claude",
+      "url": "https://www.kaggle.com/datasets/fad1928/llmprint-v5-pooled-claude",
+      "id": 14248141,
+      "version": 1,
+      "status": "DATASET_READY",
+      "private": true,
+      "packed": false,
+      "manifest_sha256": "79eda3968d3385a2e342d77da569d45f64535f2786e75130e2ee18af8bbaab44",
+      "files": 3,
+      "verified_download_bytes": 198181
     }
   },
   "notebooks": {
@@ -225,6 +237,41 @@
       "outputs": "artifacts/v2_2/kaggle_deploy/outputs/V4-1",
       "checked_at": "2026-12-10T06:53:32.090696+00:00",
       "release_name": "LLMPrint V4 independent LUAR-Claude"
+    },
+    "V5diag": {
+      "ref": "fad1928/llmprint-v5-pooled-claude-diagnostic",
+      "accelerator": "CPU",
+      "status": "fad1928/llmprint-v5-pooled-claude-diagnostic/1 has status \"KernelWorkerStatus.COMPLETE\"",
+      "started_at": "2026-12-10T18:37:43.878543+00:00",
+      "version": 1,
+      "code_sha256": "2dd0492fabb99f18e82dedef1bdc4eeebccf60833831c0a863c25e488faec92a",
+      "dataset_versions": {
+        "lexical": 1,
+        "neural": 1,
+        "v4head": 1,
+        "claudehead": 1,
+        "v5head": 1
+      },
+      "outputs": "artifacts/v2_2/kaggle_deploy/outputs/V5diag-1",
+      "checked_at": "2026-12-10T18:41:02.773153+00:00"
+    },
+    "V5": {
+      "ref": "fad1928/llmprint-v5-pooled-claude-cpu",
+      "accelerator": "CPU",
+      "status": "fad1928/llmprint-v5-pooled-claude-cpu/1 has status \"KernelWorkerStatus.COMPLETE\"",
+      "started_at": "2026-12-10T18:41:11.090484+00:00",
+      "version": 1,
+      "code_sha256": "531f129195ea0b502f37bc36e7b001eeb960afe78c0646bc33c1b2b2332b284f",
+      "dataset_versions": {
+        "lexical": 1,
+        "neural": 1,
+        "v4head": 1,
+        "claudehead": 1,
+        "v5head": 1
+      },
+      "outputs": "artifacts/v2_2/kaggle_deploy/outputs/V5-1",
+      "checked_at": "2026-12-10T18:42:40.645281+00:00",
+      "release_name": "LLMPrint V5 pooled neural Claude specialist"
     }
   },
   "submissions": {
@@ -303,7 +350,7 @@
   },
   "quota": {
     "remaining": 0,
-    "checked_at": "2026-12-10T07:25:44.392578+00:00"
+    "checked_at": "2026-12-10T18:43:29.092108+00:00"
   },
   "historical_scores": {
     "V1": {

@@ -13,3 +13,9 @@ The initial DistilRoBERTa sanity experiment exposed three early nonfinite gradie
 The same LUSR adapter ran a paired-sampler comparison with CE, auxiliary provider, contrastive, and both losses. All underperformed the plain-sampler adapted head on exact-model pilot BA. Discarding prompt information did not prove attribution improved. The cached-vector pair correction recovered eight net exact decisions on official folds and nine on the alternate topic partition. Both paired intervals cross zero.
 
 The first execution of the paired suite encountered a transient configuration revision key mismatch while the settings moved between YAML files. The plain pilot was retained and the paired factorial was restarted successfully with the new settings. Frozen DistilRoBERTa MLP fits reached the configured convergence limit.
+
+## Candidate qualification
+
+The pooled head beat V4 on all four full-corpus comparisons. The worst point-estimate change across the four environments and their length strata was -0.27 points. The frozen Claude cohort check rose from 44.33% to 50.67% conditional BA on the same GPU. This local evidence passed the predeclared research gates. Packaged a 211,900-byte head in a separate versioned artifact dataset and benchmarked the full path through 6,000 passages. The notebook output retained all example labels under CPU/GPU comparison and changed at most 2.10e-7 under singleton and reorder tests. Kaggle completed the 100-row private CPU diagnostic.
+
+Kaggle completed both private CPU notebooks. The 100-row diagnostic took 64.21 seconds. The production CPU example matched all three local GPU labels and IDs. The official CLI returned zero remaining slots after completion. Saved the exact candidate pins for the next available submission. V4 remains champion at 0.401.

@@ -1,6 +1,6 @@
 # Kaggle deployment record
 
-Updated 2026-12-10T07:25:47.958162+00:00. Kaggle CLI 2.2.5 with SDK 0.1.39 authenticated as `fad1928` and listed the account as an entrant in Name That LLM.
+Updated 2026-12-10T18:43:29.583894+00:00. Kaggle CLI 2.2.5 with SDK 0.1.39 authenticated as `fad1928` and listed the account as an entrant in Name That LLM.
 
 | Dataset | ID | Version | Files | Verified downloaded bytes | Manifest SHA-256 | Status |
 |---|---:|---:|---:|---:|---|---|
@@ -10,6 +10,7 @@ Updated 2026-12-10T07:25:47.958162+00:00. Kaggle CLI 2.2.5 with SDK 0.1.39 authe
 | [fad1928/llmprint-v3-topic-residual](https://www.kaggle.com/datasets/fad1928/llmprint-v3-topic-residual) | 14219491 | 1 | 4 | 1115817 | `5134b911b024e16bf73f29facdba6d12f68f5a095bef20a6dfc1337f8550e15d` | DATASET_READY |
 | [fad1928/llmprint-v31a-claude-specialist](https://www.kaggle.com/datasets/fad1928/llmprint-v31a-claude-specialist) | 14219948 | 1 | 3 | 11074621 | `a3289a050424982c0a6b7fbcd5335ee0c2fae851b34cf668d58eca196c360833` | DATASET_READY |
 | [fad1928/llmprint-v4-independent](https://www.kaggle.com/datasets/fad1928/llmprint-v4-independent) | 14227744 | 1 | 12 | 308009145 | `e294fc0a35a3578f16b2b8630c0a7a76a58feda4c60c6f01ada44e536af25d41` | DATASET_READY |
+| [fad1928/llmprint-v5-pooled-claude](https://www.kaggle.com/datasets/fad1928/llmprint-v5-pooled-claude) | 14248141 | 1 | 3 | 198181 | `79eda3968d3385a2e342d77da569d45f64535f2786e75130e2ee18af8bbaab44` | DATASET_READY |
 
 | Notebook | Version | Accelerator | Status |
 |---|---:|---|---|
@@ -22,6 +23,8 @@ Updated 2026-12-10T07:25:47.958162+00:00. Kaggle CLI 2.2.5 with SDK 0.1.39 authe
 | [fad1928/llmprint-v31a-claude-specialist-cpu](https://www.kaggle.com/code/fad1928/llmprint-v31a-claude-specialist-cpu) | 1 | CPU | fad1928/llmprint-v31a-claude-specialist-cpu/1 has status "KernelWorkerStatus.COMPLETE" |
 | [fad1928/llmprint-v4-independent-diagnostic](https://www.kaggle.com/code/fad1928/llmprint-v4-independent-diagnostic) | 1 | CPU | fad1928/llmprint-v4-independent-diagnostic/1 has status "KernelWorkerStatus.COMPLETE" |
 | [fad1928/llmprint-v4-independent-cpu](https://www.kaggle.com/code/fad1928/llmprint-v4-independent-cpu) | 1 | CPU | fad1928/llmprint-v4-independent-cpu/1 has status "KernelWorkerStatus.COMPLETE" |
+| [fad1928/llmprint-v5-pooled-claude-diagnostic](https://www.kaggle.com/code/fad1928/llmprint-v5-pooled-claude-diagnostic) | 1 | CPU | fad1928/llmprint-v5-pooled-claude-diagnostic/1 has status "KernelWorkerStatus.COMPLETE" |
+| [fad1928/llmprint-v5-pooled-claude-cpu](https://www.kaggle.com/code/fad1928/llmprint-v5-pooled-claude-cpu) | 1 | CPU | fad1928/llmprint-v5-pooled-claude-cpu/1 has status "KernelWorkerStatus.COMPLETE" |
 
 | Variant | Local BA | Public score | Submission | Status |
 |---|---:|---:|---:|---|

@@ -41,3 +41,7 @@ The V4 CPU notebook version 1 completed hidden scoring at 0.401 and superseded B
 
 - [Pinned notebook versions, artifact checksums and submission state](../reports/kaggle/deployment_state.json)
 - [Kaggle automation and resume commands](KAGGLE_AUTOMATION.md)
+
+## V5 staged candidate
+
+The independent pooled Claude specialist passed the local promotion gates. Kaggle verified the private version-1 artifact shard, completed the 100-passage CPU diagnostic, and completed the version-1 production example run. The daily competition allowance was zero after verification. V5 has no hidden-test result, and V4 remains the production champion at 0.401. [Research and deployment evidence](../reports/v5/final_report.md)
