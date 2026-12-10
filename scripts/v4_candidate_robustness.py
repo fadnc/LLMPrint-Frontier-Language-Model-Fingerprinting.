@@ -6,6 +6,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 import yaml
+from sklearn.metrics import confusion_matrix
 from v4_checkpoint1 import interval, metrics, subsets
 
 from llmprint.constants import MODEL_LABELS
@@ -34,6 +35,38 @@ def run():
         matrices["B_plus_LUAR_and_Claude"] = (
             matrices["B_plus_luar"] + matrices["B_plus_Claude"]
         ) / 2
+
+    per_class = []
+    confusion = []
+    for name, probabilities in matrices.items():
+        counts = confusion_matrix(
+            y, probabilities.argmax(1), labels=np.arange(len(MODEL_LABELS))
+        )
+        for true_index, label in enumerate(MODEL_LABELS):
+            support = int(counts[true_index].sum())
+            per_class.append(
+                {
+                    "candidate": name,
+                    "model": label,
+                    "support": support,
+                    "recall": counts[true_index, true_index] / support,
+                }
+            )
+            for predicted_index, predicted in enumerate(MODEL_LABELS):
+                confusion.append(
+                    {
+                        "candidate": name,
+                        "true_model": label,
+                        "predicted_model": predicted,
+                        "count": counts[true_index, predicted_index],
+                    }
+                )
+    pd.DataFrame(per_class).to_csv(
+        REPORT / "candidate_per_class_metrics.csv", index=False
+    )
+    pd.DataFrame(confusion).to_csv(
+        REPORT / "candidate_confusion_matrices.csv", index=False
+    )
 
     cases = defaultdict(list)
     for fold in range(5):

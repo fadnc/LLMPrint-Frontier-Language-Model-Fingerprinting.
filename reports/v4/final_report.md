@@ -68,6 +68,14 @@ The separate calibrated LUSR/LUAR nested ensemble trained weights and temperatur
 
 Hard provider routing reduced B from 40.23% to 38.79% BA and increased log loss to 9.32. It forces zero probability for 12 to 17 models whenever it chooses a provider, which strongly penalizes mistakes. The final candidate preserves B's probabilistic routing and uses the screened Claude specialist only to redistribute within Claude. [Routing comparison](hierarchical_routing.csv)
 
+## Where the candidate gains and loses
+
+On the original folds, V4 improved top-three accuracy from 73.77% to 74.95%, log loss from 1.829 to 1.754, and multiclass Brier score from 0.761 to 0.741. Ten-bin ECE remained 0.1325 and provider accuracy dipped from 75.58% to 75.32%. The largest model-level recall gain was Claude Opus 4.6 (+10.0 points). Claude Opus 5, Qwen 3.8 Max and GLM 5.3 Flash each gained 4.0 points. GPT-5.6 Luna fell 3.3 points and GPT-5.6 Sol fell 2.0 points. Claude Fable 5 remained difficult at 14.09% recall.
+
+- [Candidate per-class recall](candidate_per_class_metrics.csv)
+- [Candidate confusion matrices](candidate_confusion_matrices.csv)
+- [Candidate environment metrics and paired intervals](independent_candidate_robustness.csv)
+
 ## Production verification
 
 On the full offline inference path with the local RTX 3050, V4 validated 4,000 passages in **94.78 seconds** and 6,000 in **104.36 seconds**. Peak RAM was **2.22 GiB** and peak allocated GPU memory was about **313 MiB**. The CPU example run validated all three ordered IDs with the 1.6.1 artifact slot. Reversal and singleton inference preserved all labels, with a maximum probability difference of **2.09e-7**. The public release checkpoint is pinned at revision `f1db50251805ed69b43cf4f72ea2f0e231f36a1c`.
@@ -83,3 +91,7 @@ The private CPU diagnostic completed on notebook version 1 and validated 100 sam
 - [Kaggle diagnostic notebook](https://www.kaggle.com/code/fad1928/llmprint-v4-independent-diagnostic)
 - [Kaggle submissions](https://www.kaggle.com/competitions/name-that-llm/submissions)
 - [Execution manifest](execution_manifest.json)
+
+## Limits and next research
+
+The strongest direct test of the distribution-shift hypothesis would use a newly collected, eligible, exact-version corpus with unrelated prompt ancestries and a protocol fixed before seeing labels. For the current corpus, prioritize an independently defined held-topic partition and repeat the full B versus V4 comparison across multiple seeds. The existing repeated and nested full-corpus split results come from a frozen LUSR probe. Historical graph variants were replayed on their archived folds, without a full refit across every new partition. The external-source transfer analysis covers five Claude labels, with generation provenance attested by the publisher. A dependency parser, a second reference LM and representation fine-tuning remain untested.
