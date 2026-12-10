@@ -1,0 +1,6 @@
+{
+  "hypothesis": "Training on mildly corrupted neighborhoods reduces sensitivity of V3's embedding head to topic retrieval errors.",
+  "train_corruption": 0.25,
+  "validation_corruptions": [0.0, 0.25, 0.5],
+  "seed": 42
+}

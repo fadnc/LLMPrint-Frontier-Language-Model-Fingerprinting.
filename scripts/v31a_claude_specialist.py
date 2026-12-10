@@ -25,8 +25,8 @@ CLAUDE_MASK = np.array([MODEL_TO_PROVIDER[name] == "Anthropic" for name in MODEL
 CLAUDE = MODEL_NAMES[CLAUDE_MASK]
 
 
-def specialist(train, pool, valid, settings):
-    """Fit only within the current official training fold and optional external pool."""
+def fit_specialist(train, pool, settings):
+    """Fit only on the supplied official training partition and external pool."""
     x = pd.concat([train, pool], ignore_index=True)
     external_weight = (
         settings["external_to_official_training_weight"]
@@ -40,6 +40,11 @@ def specialist(train, pool, valid, settings):
         LogisticRegression(C=settings["regularization"], max_iter=1000),
     )
     classifier.fit(x.text, x.model, logisticregression__sample_weight=weights)
+    return classifier
+
+
+def specialist(train, pool, valid, settings):
+    classifier = fit_specialist(train, pool, settings)
     positions = pd.Index(classifier.classes_).get_indexer(CLAUDE)
     return classifier.predict_proba(valid.text)[:, positions]
 
@@ -54,13 +59,8 @@ def blend(base, specialist_probability, mix):
     return result
 
 
-def run():
-    settings = json.loads(SETTINGS.read_text())
-    audit = json.loads((REPORT / "claude_source_audit.json").read_text())
-    path = Path("artifacts/v3_1a/claude_screened.parquet")
-    if hashlib.sha256(path.read_bytes()).hexdigest() != audit["screened_file_sha256"]:
-        raise ValueError("Screened corpus digest mismatch")
-    external = pd.read_parquet(path)
+def select_pool(external, settings):
+    """Select complete sampled prompt groups as one training-only source."""
     coverage = external.groupby("ancestry").model.nunique()
     groups = coverage[coverage.eq(len(CLAUDE))].sample(
         n=min(settings["complete_ancestry_cap"], coverage.eq(len(CLAUDE)).sum()),
@@ -69,6 +69,16 @@ def run():
     pool = external[external.ancestry.isin(groups.index)]
     if not len(pool):
         raise ValueError("The external screen found no complete Claude groups")
+    return pool
+
+
+def run():
+    settings = json.loads(SETTINGS.read_text())
+    audit = json.loads((REPORT / "claude_source_audit.json").read_text())
+    path = Path("artifacts/v3_1a/claude_screened.parquet")
+    if hashlib.sha256(path.read_bytes()).hexdigest() != audit["screened_file_sha256"]:
+        raise ValueError("Screened corpus digest mismatch")
+    pool = select_pool(pd.read_parquet(path), settings)
 
     v3 = Path("reports/v3")
     intervals = json.loads((v3 / "topic_residual_intervals.json").read_text())

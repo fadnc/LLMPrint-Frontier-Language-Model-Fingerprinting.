@@ -27,34 +27,36 @@ DATASET = f"{OWNER}/{SLUG}"
 KERNEL = f"{OWNER}/llmprint-v3-topic-residual-cpu"
 
 
-def package(state):
-    raw = (ROOT / "manifest.json").read_bytes()
+def package(state, root=ROOT, shard=SHARD, slug=SLUG):
+    dataset = f"{OWNER}/{slug}"
+    raw = (root / "manifest.json").read_bytes()
     manifest = json.loads(raw)
     pin = digest(raw)
     expected = {
         "manifest.json": pin,
-        "augment_v3.py": manifest["source_sha256"],
         **{item["file"]: item["sha256"] for item in manifest["models"].values()},
     }
-    stage = RUN / "datasets" / SHARD
+    if manifest.get("source_sha256"):
+        expected["augment_v3.py"] = manifest["source_sha256"]
+    stage = RUN / "datasets" / shard
     stage.mkdir(parents=True, exist_ok=True)
-    with ZipFile(stage / f"{SHARD}_release.zip", "w") as archive:
+    with ZipFile(stage / f"{shard}_release.zip", "w") as archive:
         for name, sha in expected.items():
-            source = ROOT / name
+            source = root / name
             if digest(source.read_bytes()) != sha:
                 raise ValueError(f"V3 artifact mismatch: {name}")
             archive.write(source, name)
     (stage / "dataset-metadata.json").write_text(
-        json.dumps({"id": DATASET, "title": SLUG, "licenses": [{"name": "other"}]})
+        json.dumps({"id": dataset, "title": slug, "licenses": [{"name": "other"}]})
     )
-    if DATASET not in kaggle("datasets", "list", "--mine", "-s", SLUG):
+    if dataset not in kaggle("datasets", "list", "--mine", "-s", slug):
         print(kaggle("datasets", "create", "-q", cwd=stage), flush=True)
     while True:
         status = json.loads(
             kaggle(
                 "datasets",
                 "status",
-                DATASET,
+                dataset,
                 "--format",
                 "json(status,current_version_number)",
             )
@@ -64,30 +66,30 @@ def package(state):
         if status["status"].lower() not in {"pending", "processing", "creating"}:
             raise RuntimeError(f"V3 dataset processing returned {status}")
         time.sleep(CONFIG["poll_seconds"])
-    verified = RUN / "verified" / SHARD
+    verified = RUN / "verified" / shard
     verified.mkdir(parents=True, exist_ok=True)
-    kaggle("datasets", "metadata", DATASET, "-p", str(verified))
+    kaggle("datasets", "metadata", dataset, "-p", str(verified))
     info = json.loads((verified / "dataset-metadata.json").read_text())["info"]
     if info["isPrivate"] is not True:
         raise RuntimeError("V3 dataset must be private")
-    files = kaggle("datasets", "files", DATASET, "--page-size", "200", "-v")
-    packed = f"{SHARD}_release.zip" in files
+    files = kaggle("datasets", "files", dataset, "--page-size", "200", "-v")
+    packed = f"{shard}_release.zip" in files
     if packed:
-        filename = f"{SHARD}_release.zip"
+        filename = f"{shard}_release.zip"
         kaggle(
-            "datasets", "download", DATASET, "-f", filename, "-p", str(verified), "-q"
+            "datasets", "download", dataset, "-f", filename, "-p", str(verified), "-q"
         )
         remote = verified / filename
     else:
-        kaggle("datasets", "download", DATASET, "-p", str(verified), "-q")
-        remote = verified / f"{SLUG}.zip"
+        kaggle("datasets", "download", dataset, "-p", str(verified), "-q")
+        remote = verified / f"{slug}.zip"
     with ZipFile(remote) as archive:
         for name, sha in expected.items():
             if digest(archive.read(name)) != sha:
                 raise ValueError(f"Remote V3 artifact mismatch: {name}")
-    state["datasets"][SHARD] = {
-        "ref": DATASET,
-        "url": f"https://www.kaggle.com/datasets/{DATASET}",
+    state["datasets"][shard] = {
+        "ref": dataset,
+        "url": f"https://www.kaggle.com/datasets/{dataset}",
         "id": info["datasetId"],
         "version": status["current_version_number"],
         "status": "DATASET_READY",

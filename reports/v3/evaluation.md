@@ -23,3 +23,5 @@ The reranking stress test replaced validation graph edges with random unlabeled 
 - [V3 fold metrics](topic_residual_metrics.csv)
 - [V3 paired intervals](topic_residual_intervals.json)
 - [Reranking stress results](rerank_stress.csv)
+
+Noise-augmented training at 25% random graph replacements did not improve transfer on the controlled stress folds. It reduced clean accuracy from 44.82% to 43.34% and its gains at 50% replacement were inconclusive. This candidate was not promoted. [Graph robustness results](graph_robustness.csv)
