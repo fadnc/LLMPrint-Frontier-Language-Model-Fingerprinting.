@@ -1,0 +1,13 @@
+V5-E00: frozen V4 replay
+V5-E01: frozen alternative encoder
+V5-E02: neural classification head
+V5-E03: final transformer layer unfreeze
+V5-E04: rank-8 LoRA
+V5-E05: auxiliary provider cross entropy
+V5-E06: cross-prompt supervised contrastive
+V5-E07: soft provider specialists
+V5-E08: confusion-directed pair classifiers
+V5-E09: top-two probability correction
+V5-E10: conditional Claude source adaptation controls
+V5-E11: content shift stress tests
+V5-E12: fixed exploratory neural blend

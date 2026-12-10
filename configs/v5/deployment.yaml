@@ -1,0 +1,8 @@
+champion: V4
+submission_id: 59639863
+public_score: 0.401
+candidate: null
+require_positive_grouped_paired_lower_bound: true
+require_positive_topic_delta: true
+maximum_primary_environment_degradation: 0.01
+independent_passages: true

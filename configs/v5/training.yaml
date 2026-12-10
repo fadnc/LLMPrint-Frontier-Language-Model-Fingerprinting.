@@ -1,0 +1,7 @@
+max_tokens: 256
+physical_batch: 4
+accumulation: 4
+epochs: 3
+seed: 117
+lora_rank: 8
+lora_last_layers: 3

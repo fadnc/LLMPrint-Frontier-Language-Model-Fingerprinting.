@@ -1,0 +1,28 @@
+{
+  "source": "https://www.kaggle.com/datasets/prvsiyan/prvsiyans-extended-name-that-llm-dataset",
+  "license": "CC BY 4.0",
+  "files": {
+    "README.md": "a1117aa76c4dc3846123f835907779943b97914f61ffcacd52f23bb9207bc382",
+    "passages.csv": "09bc4f4e3c09f32dacee2093666327a4ffb4ae080c5a017c4c0a8c04df43ebe9",
+    "prompts.csv": "bc2da4cd8558a54e1dff57454a0e00eff8467a806fdc3e4ffb2970e65596404e",
+    "provenance_summary.json": "a3d76b7edeb8e35ac89c754ec4bab935df668b1a6da6549075b3835be2e59f4d"
+  },
+  "candidate_rows_before_overlap_screen": 765,
+  "prompt_overlap_hits": 0,
+  "response_overlap_hits": 0,
+  "removed_prompt_groups": 0,
+  "complete_screened_groups": 180,
+  "frozen_prompts": 60,
+  "frozen_rows": 240,
+  "class_counts": {
+    "gpt-5.6-luna": 60,
+    "gpt-5.6-sol": 60,
+    "gpt-5.6-terra": 60,
+    "gpt-6-astra": 60
+  },
+  "generation_date_range_utc": [
+    "2026-10-17T11:45:37.407Z",
+    "2026-10-17T12:12:11.972Z"
+  ],
+  "frozen_sha256": "e60625a73598aa4b817f9f5ed0934ae9270b8766f8e51bda31baf49195e7876f"
+}

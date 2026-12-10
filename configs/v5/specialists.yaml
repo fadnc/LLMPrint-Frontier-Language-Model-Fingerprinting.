@@ -1,0 +1,4 @@
+inner_fold_seed: 117
+top_pairs: 7
+blend: 0.30
+regularization_c: 0.1

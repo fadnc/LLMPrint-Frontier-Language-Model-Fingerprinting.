@@ -1,0 +1,8 @@
+distilroberta:
+  checkpoint: distilbert/distilroberta-base
+  revision: fb53ab8802853c8e4fbdbcd0529f21fc6f459b2b
+  cache: artifacts/v5/checkpoints/distilroberta
+lusr:
+  checkpoint: rrivera1849/LUSR
+  revision: ab7852825ad1be40112bbfdaf1f9e2315a1727b7
+  cache: artifacts/v2_2/neural_release/lusr

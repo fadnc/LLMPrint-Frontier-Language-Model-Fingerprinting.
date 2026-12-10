@@ -1,0 +1,10 @@
+official: data/raw/train.csv
+official_sha256: 40a22ce8d88c5f46feb4637a099db815bef5f713ffe53e89dbe1b7b21de77707
+external_evaluation:
+  dataset: prvsiyan/prvsiyans-extended-name-that-llm-dataset
+  provider_route: anthropic
+  eligible_splits: [new, new2]
+  prompt_cosine_threshold: 0.80
+  response_cosine_threshold: 0.85
+  sample_seed: 571
+  complete_groups: 60
