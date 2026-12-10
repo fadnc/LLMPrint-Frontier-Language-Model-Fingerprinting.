@@ -1,0 +1,10 @@
+{
+  "hypothesis": "Text-only topic centroid subtraction can expose author style in the frozen LUSR representation and add complementary evidence to D.",
+  "embedding_file": "artifacts/v2/embeddings/official_lusr.npz",
+  "fused_oof": "fused-6af5c19692da.csv",
+  "ridge_c": 1.0,
+  "residual_strength": 1.0,
+  "new_head_weight": 0.25,
+  "rerank_strength": 3.0,
+  "threads": 4
+}
