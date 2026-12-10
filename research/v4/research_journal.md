@@ -19,3 +19,7 @@ DistilGPT2 and LUAR-MUD ran locally on the RTX 3050 using pinned Safetensors. Th
 The full B recipe was freshly refitted for each of five held topic clusters. The exploratory fixed LUAR/Claude average was positive across all measured original-fold stress environments and improved held-topic BA by 1.81 points (paired interval +0.67 to +2.96). The local evidence qualified one independent V4 candidate for deployment checks. It does not establish a public-score gain.
 
 Reviewed the pinned LUAR module and reproduced its single-document episode computation with the backbone, masked mean pooling and saved projection. The standalone path matched all eight selected GPU vectors bitwise without executing the remote model module in production. Only model weights, official model heads and fitted screened specialist artifacts are needed to score.
+
+## Checkpoint 5
+
+The private V4 artifact dataset passed remote byte verification. Kaggle completed the CPU diagnostic on 100 passages in 55.67 seconds and the production example run on version 1. Submitted the pinned CPU notebook once as entry `59639863`. Hidden-test scoring is pending.

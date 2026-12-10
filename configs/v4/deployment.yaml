@@ -1,7 +1,7 @@
 champion: "V2.2 B"
 champion_submission: 59604234
 champion_public_balanced_accuracy: 0.398
-candidate_submission: null
+candidate_submission: 59639863
 device: cpu
 artifact_manifest_required: true
 require_unlabeled_batch_invariance: true

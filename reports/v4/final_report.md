@@ -74,3 +74,12 @@ On the full offline inference path with the local RTX 3050, V4 validated 4,000 p
 
 - [4,000- and 6,000-row measurements](production_gpu_benchmark.csv)
 - [CPU and invariance measurement](production_cpu_benchmark.csv)
+
+## Kaggle execution
+
+The private CPU diagnostic completed on notebook version 1 and validated 100 sampled official passages in 55.67 seconds. The production CPU notebook also completed its example run on version 1. Kaggle accepted code submission `59639863` at 12:23:40 IST on December 10. Hidden-test scoring is pending. The private V4 artifact dataset is pinned to version 1 and its manifest SHA-256 is `e294fc0a35a3578f16b2b8630c0a7a46ac60c6f01ada44e536af25d41`. The production and diagnostic notebook records include the four dataset versions and code hashes.
+
+- [Kaggle production notebook](https://www.kaggle.com/code/fad1928/llmprint-v4-independent-cpu)
+- [Kaggle diagnostic notebook](https://www.kaggle.com/code/fad1928/llmprint-v4-independent-diagnostic)
+- [Kaggle submissions](https://www.kaggle.com/competitions/name-that-llm/submissions)
+- [Execution manifest](execution_manifest.json)

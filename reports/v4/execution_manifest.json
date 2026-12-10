@@ -73,5 +73,65 @@
     ],
     "threads": 4,
     "bootstrap_draws": 1000
+  },
+  "candidate_deployment": {
+    "dataset": {
+      "ref": "fad1928/llmprint-v4-independent",
+      "url": "https://www.kaggle.com/datasets/fad1928/llmprint-v4-independent",
+      "id": 14227744,
+      "version": 1,
+      "status": "DATASET_READY",
+      "private": true,
+      "packed": false,
+      "manifest_sha256": "e294fc0a35a3578f16b2b8630c0a7a76a58feda4c60c6f01ada44e536af25d41",
+      "files": 12,
+      "verified_download_bytes": 308009145
+    },
+    "diagnostic_notebook": {
+      "ref": "fad1928/llmprint-v4-independent-diagnostic",
+      "status": "fad1928/llmprint-v4-independent-diagnostic/1 has status \"KernelWorkerStatus.COMPLETE\"",
+      "accelerator": "CPU",
+      "started_at": "2026-12-10T06:48:08.393121+00:00",
+      "version": 1,
+      "code_sha256": "cce488eeb209741b244c2de0da7c377adf11c53969425ecd8139f9fc376e6312",
+      "dataset_versions": {
+        "lexical": 1,
+        "neural": 1,
+        "v4head": 1,
+        "claudehead": 1
+      },
+      "outputs": "artifacts/v2_2/kaggle_deploy/outputs/V4diag-1",
+      "checked_at": "2026-12-10T06:51:26.485185+00:00"
+    },
+    "diagnostic_benchmark": {
+      "rows": 100,
+      "wall_seconds": 55.66646584399996
+    },
+    "production_notebook": {
+      "ref": "fad1928/llmprint-v4-independent-cpu",
+      "status": "fad1928/llmprint-v4-independent-cpu/1 has status \"KernelWorkerStatus.COMPLETE\"",
+      "accelerator": "CPU",
+      "started_at": "2026-12-10T06:51:34.631688+00:00",
+      "version": 1,
+      "code_sha256": "058c4ac1593f39bd7b7a5104f9b90762207f8e9250fe8556a847a5a3153b4dd0",
+      "dataset_versions": {
+        "lexical": 1,
+        "neural": 1,
+        "v4head": 1,
+        "claudehead": 1
+      },
+      "outputs": "artifacts/v2_2/kaggle_deploy/outputs/V4-1",
+      "checked_at": "2026-12-10T06:53:32.090696+00:00",
+      "release_name": "LLMPrint V4 independent LUAR-Claude"
+    },
+    "submission": {
+      "ref": "59639863",
+      "fileName": "submission.parquet",
+      "date": "2026-12-10 06:53:40.407000",
+      "description": "LLMPrint V4 independent LUAR-Claude notebook v1",
+      "status": "SubmissionStatus.PENDING",
+      "publicScore": "",
+      "privateScore": ""
+    }
   }
 }
