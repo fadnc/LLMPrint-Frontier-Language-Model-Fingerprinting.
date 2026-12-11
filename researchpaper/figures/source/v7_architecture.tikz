@@ -1,0 +1,26 @@
+\begin{tikzpicture}[
+  node distance=6mm and 7mm,
+  box/.style={draw,rounded corners,align=center,minimum height=9mm,text width=30mm,font=\small},
+  data/.style={box,fill=blue!7},
+  model/.style={box,fill=orange!13},
+  op/.style={box,fill=green!10},
+  arrow/.style={-{Latex[length=2mm]},thick}
+]
+\node[data] (in) {Official train text + labeled external pool\\test passages};
+\node[op,right=of in,yshift=13mm] (lex) {Four TF--IDF views\\balanced LinearSVC};
+\node[model,right=of in,yshift=3mm] (q8) {Qwen3-8B base\\LoRA + pooled-layer head};
+\node[model,right=of in,yshift=-13mm] (q14) {Qwen3-14B base\\LoRA + pooled-layer head};
+\node[op,right=of lex,xshift=8mm] (topic) {Text similarity clustering\\centered-twin correction};
+\node[op,right=of q14,xshift=8mm] (logit) {Weighted log-probability sum\\SVC + Qwen readers};
+\node[op,right=of logit] (batch) {If batch size $\geq50$: marginal normalization\\toward uniform 18-class counts};
+\node[data,right=of batch] (out) {Argmax labels\\Parquet $\langle$id, model$\rangle$};
+\draw[arrow] (in.east) -- (lex.west);
+\draw[arrow] (in.east) -- (q8.west);
+\draw[arrow] (in.east) -- (q14.west);
+\draw[arrow] (lex.east) -- (topic.west);
+\draw[arrow] (q8.east) -- (logit.west);
+\draw[arrow] (q14.east) -- (logit.west);
+\draw[arrow] (topic.east) -- (logit.west);
+\draw[arrow] (logit.east) -- (batch.west);
+\draw[arrow] (batch.east) -- (out.west);
+\end{tikzpicture}

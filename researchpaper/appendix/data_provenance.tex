@@ -1,0 +1,17 @@
+\section{Data and artifact provenance summary}\label{app:provenance}
+\begin{table}[h]\centering\small
+\begin{tabular}{llll}\toprule
+Resource & Declared source & Audit status & Paper use\\\midrule
+Official competition CSV & Kaggle Name That LLM & Verified local schema/counts & Main corpus\\
+V6 canonical external data & Multiple public publishers & Tiered screening; 21,386 Tier A admitted & Specialist training\\
+300 Claude passages & Publisher-attested Tier B cohort & Locked once; now opened & Conditional confirmation only\\
+PB115 paired likelihood & lumibee/ntl-prefixb-full-115 & CC0 declared; IDs/features aligned; lineage partial & Fold-local conditional head\\
+Qwen3 bases & Kaggle model attachments & Qwen3 8B/14B; attached version 1 in deployment & V7 inference\\
+Qwen3 adapters & nishantdahal/ntl-two-stage-lora & CC BY-SA 4.0 declared; training lineage incomplete & V7 inference\\
+GLM IQ3-XXS shards & jinghengwu Kaggle datasets & 395.70 GB; metadata unknown; conversion lineage unresolved & Blocked\\
+UltraBERT checkpoints & pjmathematician Kaggle dataset & Apache-2.0 declared; fold lineage contradicted & Forensic negative result\\\bottomrule
+\end{tabular}\caption{Declared licenses and audit conclusions are source-specific; this table is not a legal opinion.}\end{table}
+
+V6 acquired and screened 136 Kaggle dataset candidates and eight GitHub leads. The audit discovered 491,841 raw rows and 404,002 unique normalized passages across inputs, but only 21,386 Tier A rows were admitted for exact-model supervised training. This is a selective corpus, not a license-cleared blanket redistribution of every discovered source. A further 300 Tier B Claude examples were set aside for a final conditional comparison. V5/V6 external train overlap was measured at 4,435 passages out of V5's 5,000.
+
+The public PB115 feature dataset aligns by ID to all 2,699 official passages and has 61 ordered finite paired features. Feature alignment and declared CC0 licensing are verified; the exact generator revisions, tokenizer, quantization, and inference runtime are not. GLM model segment files are from three Kaggle datasets with empty descriptions and unknown licenses. The official model pages' separate license declarations do not by themselves identify the provenance or notices of those converted shards.

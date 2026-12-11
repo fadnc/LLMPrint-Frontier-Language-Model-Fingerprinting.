@@ -1,0 +1,29 @@
+\section{Results}
+\subsection{Historical public scoring}
+\Cref{tab:publicscores} reports completed submissions verified both in the repository's submission history and the authenticated Kaggle CLI on 2026-12-11. V1 scored 0.348. V2 and V2.1 completed submission jobs but produced no public score after hidden execution failures. V2.2-A through V6 and V7 have numerical results. V7 Qwen scored 0.586 and is the highest verified project submission in this record. The later score is not directly comparable to grouped validation and cannot identify which of its multiple components accounts for its gain.
+
+The separately audited public queue-ramp notebook reports a score of 0.729 in its abstract and 0.730 in another section. The local saved preview follows a three-row FAST\_COMMIT path that skips the production readers and likelihood stage; LLMPrint did not reproduce the full scoring run. A related sibling-odds notebook has a 0.721 page title while its local narrative says 0.719, and later notebook material describes a different pipeline. These figures are retained as conflicting author-reported technical-artifact claims, not LLMPrint scores, OOF results, or validated model performance \citep{queue_ramp_notebook,sibling_odds_notebook}.
+
+\input{tables/generated/public_scores.tex}
+\begin{figure}[t]\centering\includegraphics[width=0.72\linewidth]{validation_public_comparison.pdf}\caption{Archived grouped BA and public BA for releases with both values. Systems and data histories differ; the plot is descriptive, not causal.}\label{fig:internalpublic}\end{figure}
+
+\subsection{Prompt-grouped internal evaluations}
+The early grouped table demonstrates a core project observation: batch-aware methods increased the original-fold score, but that increase was fragile under independent-batch replay. In original folds, V2.2-D scored 46.60\% while B scored 40.23\%. Under singleton replay D fell to 40.67\%, and topic-residual variants V3 and V3.1a fell to roughly 25.5\%. Later V5 and V6 results used different frozen recipes and revised evaluation pipelines and should not be merged as a single controlled learning curve.
+
+V5 reproduced at 42.97\% original grouped BA, 39.56\% topic-held-out BA, 42.30\% seed 103, and 42.63\% seed 271. The frozen V6 Claude+Google candidate scored 44.75\% on original grouped folds, 41.68\% topic-held-out, 43.60\% seed 103, and 44.90\% seed 271. Paired intervals were positive in the archived prompt-group comparisons, but these reuse the official corpus and follow multiple exploratory experiments. On the one-time 300-passage Tier B Claude cohort (five-class conditional task), V6 scored 55.00\% BA versus 48.67\% for its V5 specialist, with a paired ancestry bootstrap interval of +2.00 to +10.67 percentage points. This is not full 18-class evidence.
+
+\subsection{Likelihood and reader results}
+The PB115 conditional GLM-pair head scored 94.67\% BA on the original grouped folds, 94.00\% topic-held-out, and 94.33\% on each of seeds 103 and 271. The full 18-class PB115-only classifier was approximately 21.1--21.8\% BA. The V5-plus-likelihood result of 46.82\% on original folds is exploratory because fusion strength was selected on reused predictions without nested refitting. It is not used as a public score or deployment result.
+\begin{figure}[t]\centering\includegraphics[width=0.88\linewidth]{likelihood_ablation.pdf}\caption{Conditional likelihood discrimination and exploratory full-class fusion from PB115. Conditional five-class performance and full 18-class performance are different tasks.}\label{fig:likelihood}\end{figure}
+\begin{figure}[t]\centering\includegraphics[width=0.84\linewidth]{v5_confusion_matrix.pdf}\caption{Archived V5 OOF confusion counts across the 18 model labels. This is reused-corpus grouped validation, not an independent test.}\label{fig:confusion}\end{figure}
+\begin{figure}[t]\centering\includegraphics[width=0.72\linewidth]{provider_vs_model.pdf}\caption{Provider-level accuracy and exact-model balanced accuracy on V5's archived OOF rows. Provider prediction has six outcomes; exact attribution has 18.}\label{fig:provider}\end{figure}
+
+The UltraBERT diagnostic yielded an apparent 0.89699 BA on reconstructed grouped folds. A separate checkpoint-by-fold lineage matrix showed all five checkpoint files performed highly on every reconstructed fold (range 0.724--0.976), which contradicts expected held-fold exclusions; this score was invalidated as OOF evidence. The actual UltraBERT Kaggle score was 0.393. V7 Qwen completed a 4,000-row runtime rehearsal and a successful competition submission at 0.586; no unbiased grouped score is claimed for its released adapter stack.
+
+V5's archived OOF provider accuracy was 75.32\%, compared with 42.97\% exact-model BA. Provider attribution collapses sibling labels into six classes and is easier; these are not equivalent classification tasks.
+
+\begin{figure}[t]
+\centering\includegraphics[width=0.82\linewidth]{public_progression.pdf}
+\caption{Verified public balanced-accuracy scores by submitted release. V2/V2.1 produced no score. The values come from hidden Kaggle scoring and are separate from internal grouped-CV estimates.}
+\label{fig:public}
+\end{figure}

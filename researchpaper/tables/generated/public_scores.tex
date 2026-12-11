@@ -1,0 +1,23 @@
+\begin{table}[t]
+\centering\small
+\begin{tabular}{lrrrl}\toprule
+Release & Local grouped BA & Public BA & Submission & Note\\\midrule
+V1 & 34.56\% & 0.348 & 59567909 & Verified\\
+V2 & 46.60\% & -- & 59573567 & Hidden scoring failed\\
+V2.1 & -- & -- & 59574553 & Hidden scoring failed\\
+V2.2-A & 37.38\% & 0.359 & 59600748 & Verified\\
+V2.2-B & 40.23\% & 0.398 & 59604234 & Verified\\
+V2.2-C & 40.67\% & 0.387 & 59605185 & Verified\\
+V2.2-D & 46.60\% & 0.374 & 59624598 & Verified\\
+V2.2-E & 44.60\% & 0.357 & 59626558 & Verified\\
+V3 & 44.82\% & 0.371 & 59627476 & Verified\\
+V3.1a & 45.34\% & 0.373 & 59628151 & Verified\\
+V4 & 42.04\% & 0.401 & 59639863 & Verified\\
+V5 & 42.97\% & 0.409 & 59683300 & Verified\\
+V6 & 44.75\% & 0.419 & 59699955 & Verified\\
+V7 UltraBERT & -- & 0.393 & 59701815 & Not promoted\\
+V7 Qwen3 & -- & 0.586 & 59707527 & Champion; no valid local OOF\\
+\bottomrule\end{tabular}
+\caption{Project history through V7. Internal grouped balanced accuracy and hidden Kaggle public scores are distinct evaluation sources. V7 local OOF is unavailable; the UltraBERT 0.897 diagnostic is omitted because its checkpoint fold lineage was contradicted.}
+\label{tab:publicscores}
+\end{table}

@@ -1,0 +1,42 @@
+{
+  "manuscript_version": "v0.1-v7-research-draft",
+  "research_checkpoint": "V7 Qwen production release",
+  "evidence_base_commit": "3ba4dfe",
+  "manifest_generation_commit": "3ba4dfe8cfd4f96a887e7a19ffaabf2a84466263",
+  "generation_date": "2026-12-11",
+  "included_experiments": [
+    "V1-BASE",
+    "V2-ENSEMBLE",
+    "V2.2-ABC",
+    "V2.2-DE",
+    "V3-RESIDUAL",
+    "V3.1A-CLAUDE",
+    "V4-INDEPENDENT",
+    "V5-POOLED",
+    "V6-MULTILAYER",
+    "V6-PB115",
+    "V7-ULTRABERT",
+    "V7-QWEN",
+    "V6-R-REFERENCE",
+    "V7-SIBLING-ODDS"
+  ],
+  "figure_sha256": {
+    "batch_sensitivity.pdf": "076b6db9eb53b2f817067f391825e4798ac2b143d70eec81e01b8e32bac58bc9",
+    "class_distribution.pdf": "050c8994def18ea7f730c32ad3f1833080d9ee069cb72a73c84f22661c128a36",
+    "external_screening_funnel.pdf": "93c1ae61cfb5ab86757053c6aa909c531645bb1916c5bffd3fff58d805493a32",
+    "likelihood_ablation.pdf": "e9b864cc4d5319087e1c11199009e8d73d2895d2d5055ccba8ceb2622275580b",
+    "passage_length.pdf": "0b1ef88d8df7036cb80fd98902b2ffb54f36a6f3eb1ed05128008ab61060d9ed",
+    "provider_vs_model.pdf": "e1c0da25f3527a8998f4ecbbe21b1edd37da18e48513e1bdc7d2ed3ee9a833d0",
+    "public_progression.pdf": "f9bd42837d7bb0b2a989c9300c589be64f3994fa8232f77e0b61d5908ea6ea91",
+    "v5_confusion_matrix.pdf": "5805fe1fc3e0114852bf2c411e7192ea9448b04f971f55aba0816fa11e3ca572",
+    "validation_public_comparison.pdf": "d39b8738c165e1dea9eeb1e11da0ab434dfe568768815e5bc9f208d0a8052bfc"
+  },
+  "table_sha256": {
+    "historical_release_data.csv": "a52d5af396843e5fa46d98e105156449ab93f135cd72ec19688f10eb79044de2",
+    "public_scores.tex": "ec75bbb6996cd1a7415ad10e19f59eb78a80063ebee7b811428948df5118e344"
+  },
+  "pdf_path": "build/LLMPrint_Research_Paper.pdf",
+  "compilation_status": "NOT_COMPILED",
+  "compiler": "not found in initial environment inspection",
+  "verification_errors": []
+}

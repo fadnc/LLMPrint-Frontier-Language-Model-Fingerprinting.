@@ -1,0 +1,17 @@
+\section{Selected supplementary results}\label{app:supplementary}
+\subsection{V2.2 batch replay}
+\begin{table}[h]\centering\small
+\begin{tabular}{lrrrrrr}\toprule
+Condition & B & C & D & E & V3 & V3.1a\\\midrule
+Original grouped & 40.23 & 40.67 & 46.60 & 44.60 & 44.82 & 45.34\\
+75\% prompt coverage & 40.24 & 40.50 & 45.91 & 44.30 & 44.59 & 44.55\\
+50\% prompt coverage & 39.81 & 40.44 & 44.16 & 42.69 & 43.31 & 43.43\\
+25\% prompt coverage & 40.17 & 39.85 & 40.29 & 39.57 & 40.84 & 41.13\\
+Singleton & 40.23 & 40.67 & 40.67 & 40.23 & 25.45 & 25.53\\\bottomrule
+\end{tabular}\caption{Balanced accuracy in percent from the V4 report. Incomplete-coverage values average five predetermined repetitions. Same held-out rows are replayed under changed batch construction.}\end{table}
+
+\subsection{V6 performance and calibration}
+V5 original grouped metrics: 42.97\% BA, 42.24\% macro-F1, 75.32\% provider accuracy, 75.66\% top-three accuracy, log loss 1.735, Brier 0.735, and 10-bin ECE 0.138. The frozen V6 candidate reached 44.75\% BA and 44.26\% macro-F1; provider accuracy remained 75.32\%, top-three accuracy was 76.07\%, log loss 1.713, Brier 0.727, and ECE 0.151. These archived estimates use the official corpus and are exploratory after repeated selection.
+
+\subsection{Runtime}
+V7's 4,000-row Kaggle rehearsal on two Tesla T4s took 1,329.59 seconds end-to-end, peak host RSS was 22.69 GB, and the 8B stage reserved 15.41 GB on a 15.64 GB device. This runtime is measured for the synthetic-ID scalability diagnostic; it contains no accuracy evaluation. V7 submission 59707527 completed hidden scoring at 0.586.

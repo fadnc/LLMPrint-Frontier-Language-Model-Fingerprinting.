@@ -1,0 +1,15 @@
+experiment_id,version,summary,status,evidence_scope,source_report
+V1-BASE,V1,Character-word TFIDF plus stylometry,COMPLETED,prompt-grouped five-fold,reports/smoke_final_report.md
+V2-ENSEMBLE,V2,Multiview lexical plus frozen LUSR contrastive and rerank,DEPLOYMENT_FAILED,internal grouped only; hidden execution threw exception,docs/KAGGLE_DEPLOYMENT_HISTORY.md
+V2.2-ABC,V2.2,Incremental lexical LUSR and contrastive variants,COMPLETED,grouped folds plus public scores,reports/v2_2/variant_metrics.csv
+V2.2-DE,V2.2,Topic-neighbor rerank variants,COMPLETED,batch sensitivity/replay,reports/v4/final_report.md
+V3-RESIDUAL,V3,Topic-centered representation residual,COMPLETED,grouped and singleton stress,reports/v3/evaluation.md
+V3.1A-CLAUDE,V3.1a,External Claude provider specialist,COMPLETED,grouped and provenance audit,reports/v3_1a/evaluation.md
+V4-INDEPENDENT,V4,Independent B plus LUAR and Claude specialist,COMPLETED,grouped topic source and public score,reports/v4/final_report.md
+V5-POOLED,V5,Pooled Claude specialist,COMPLETED,grouped seeds and external cohort,reports/v5/final_report.md
+V6-MULTILAYER,V6,Multi-layer LUSR Claude and Google specialists,COMPLETED,official reused folds plus locked conditional cohort,reports/v6/training/final_report.md
+V6-PB115,V6.1,Precomputed paired GLM likelihood classifier,EXPLORATORY,conditional grouped validation; nested fusion blocked,reports/v6_1/final_report.md
+V7-ULTRABERT,V7,Public UltraBERT reader,REJECTED,apparent OOF score invalidated; public score 0.393,reports/v7/final_report.md
+V7-QWEN,V7,Public Qwen3 8B/14B LoRA plus n-gram SVC,DEPLOYED_SCORE_CHAMPION,public 0.586; no valid local OOF,reports/v7/final_report.md
+V6-R-REFERENCE,V6-R,Forensic review of queue-ramp public notebook,COMPLETED,audit only; score claims not reproduced,reports/v6/reproduction/reproduction_report.md
+V7-SIBLING-ODDS,V7,Forensic review of sibling-odds notebook,COMPLETED,audit only; conflicting author-reported scores,research/v7/sibling_odds_review.md

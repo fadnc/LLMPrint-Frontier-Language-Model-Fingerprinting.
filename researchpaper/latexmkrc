@@ -1,0 +1,4 @@
+$out_dir = 'build';
+$aux_dir = 'build';
+$pdf_mode = 1;
+$pdflatex = 'pdflatex %O -interaction=nonstopmode -halt-on-error -file-line-error %S';

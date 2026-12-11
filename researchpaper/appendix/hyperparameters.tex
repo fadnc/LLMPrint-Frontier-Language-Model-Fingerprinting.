@@ -1,0 +1,17 @@
+\section{Verified hyperparameters and configurations}\label{app:hyperparameters}
+\begin{table}[h]
+\centering\small
+\begin{tabular}{lll}\toprule
+Component & Configuration & Evidence scope\\\midrule
+V1 char TF--IDF & 3--5 grams; max 60k; min DF 2; sublinear TF & Official grouped CV\\
+V1 word TF--IDF & 1--2 grams; max 55k; min DF 2; sublinear TF & Official grouped CV\\
+V1 classifier & Balanced logistic; $C=4$; dense block weight 0.04 & Official grouped CV\\
+V6 Claude head & GELU hidden width 64; seed 117; conditional mix 0.30 & Frozen release\\
+V6 Google head & LUSR layer 6; binary 3.6/3.8 correction 0.30 mass & Frozen release\\
+V7 lexical & four views; LinearSVC $C=0.5$; balanced; seed 42 & Production notebook\\
+V7 Qwen3-8B & keep 24 blocks; pooled layers 2,4,6,8,12,16,20,24 & Public metadata\\
+V7 Qwen3-14B & keep 27 blocks; pooled layers 2,4,6,9,13,17,22,27 & Public metadata\\
+V7 adapters & LoRA rank 16; alpha 32; dropout 0.05; max length 447 & Public metadata\\
+V7 probability weights & SVC 1.021; 8B 0.226; 14B 0.429 & Production notebook\\
+\bottomrule\end{tabular}\caption{Only configurations directly recovered from source artifacts are listed. V7 training data details remain incomplete.}\end{table}
+The public adapter metadata lists 300 training steps for each reader and records final training losses of 1.755 (8B) and 1.586 (14B); it also mentions triplet sampling and two epochs. These are source-recorded metadata, not independently reproduced training outcomes. Adapter target modules include attention projections and MLP projections. No V7 full-data training reproduction was performed in this documentation phase.

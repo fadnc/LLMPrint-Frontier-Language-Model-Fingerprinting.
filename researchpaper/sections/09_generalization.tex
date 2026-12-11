@@ -1,0 +1,12 @@
+\section{Generalization and batch sensitivity}
+The project's internal-to-public gap motivates a central caution: prompt grouping addresses one leakage path but not all distribution shifts. It cannot guarantee matched source, model-serving route, prompt ancestry, response length, or hidden-batch composition. The public score reflects the competition's private test and submission process; the available evidence does not reveal the hidden labels or exact score-generating distribution.
+
+V2.2-D provides a controlled batch replay example. Its 46.60\% original grouped score dropped to 40.67\% when predictions were replayed one passage at a time. At 25\% prompt coverage, mean D BA across five repetitions fell to about 40.29\%, close to B's 40.17\%. V3 and V3.1a singleton replay reached 25.45\% and 25.53\%, and their labels changed on roughly 64.5\% of passages relative to full-fold batches. B and C, which did not use the same transductive structure, were invariant in the cached replay. These are direct internal observations. They support batch composition as a plausible contributor to generalization failures, but they do not prove why the original hidden V2 jobs threw exceptions or explain the full public-score differences.
+
+The public score progression is not a controlled architecture study: data pools, model artifacts, inference algorithms, and run conditions changed across releases. Repeatedly using the same 2,699 examples for model selection also means that alternative folds and topic partitions are not untouched external tests. The V7 Qwen score increase is real as a competition outcome, while the lack of clean OOF predictions prevents attribution of that gain to model capacity, adapters, external pool labels, lexical views, topic centering, or batch calibration separately.
+
+\begin{figure}[t]
+\centering\includegraphics[width=0.9\linewidth]{batch_sensitivity.pdf}
+\caption{Original-fold versus singleton replay balanced accuracy for B, C, D, E, V3, and V3.1a. The two conditions reuse the same held-out examples; singleton is a batch sensitivity test, not a new split.}
+\label{fig:batch}
+\end{figure}

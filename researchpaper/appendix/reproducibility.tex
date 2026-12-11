@@ -1,0 +1,12 @@
+\section{Reproducibility record}\label{app:reproducibility}
+The initial evidence snapshot is the local Git branch \texttt{research/v7-large-neural-ensemble}, based on commit \texttt{3ba4dfe} before the paper-only checkpoint. The V7 production notebook is \texttt{kaggle/v7\_twostage/submission\_v7\_twostage.ipynb}; its recorded SHA-256 is \texttt{f980a04402998d0a61317df2b6ba7daa412ad4043c5977d9bfa147833e714b56}. Kaggle submission 59707527, notebook version 5, is complete at public score 0.586. The exact active submission list was retrieved using \texttt{kaggle competitions submissions name-that-llm -v} on 2026-12-11.
+
+Reproduce paper figures and tables from the repository root with:
+\begin{verbatim}
+python researchpaper/scripts/generate_figures.py
+python researchpaper/scripts/generate_tables.py
+python researchpaper/scripts/verify_manuscript.py
+\end{verbatim}
+Compile with \texttt{latexmk -pdf -interaction=nonstopmode -halt-on-error main.tex} from \texttt{researchpaper/}. Python figure generation requires pandas and matplotlib. A compilation status is recorded in \texttt{metadata/paper\_manifest.json}; no compilation is claimed until the PDF has been produced and checked.
+
+This manuscript does not redistribute model weights or external text. Large datasets are not copied into the paper repository. Checkpoints, external rows, and the three-row interactive test preview are not sufficient to reconstruct the hidden competition scoring set.

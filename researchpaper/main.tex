@@ -1,0 +1,44 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=25mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{amsmath,amssymb,booktabs,graphicx,xcolor,siunitx,tikz}
+\usepackage{hyperref,cleveref}
+\usepackage[numbers,sort&compress]{natbib}
+\usetikzlibrary{arrows.meta,positioning,fit,shapes.geometric}
+\hypersetup{colorlinks=true,linkcolor=blue!55!black,citecolor=blue!55!black,urlcolor=blue!55!black}
+\sisetup{detect-all,round-mode=places,round-precision=3}
+\graphicspath{{figures/generated/}}
+\newcommand{\BA}{\mathrm{BA}}
+\newcommand{\LLMPrint}{\textsc{LLMPrint}}
+\newcommand{\PublicScore}[1]{\textbf{#1}}
+\title{LLMPrint: A Systematic Investigation of Frontier Language Model Attribution through Stylometry, Neural Representations, and Generative Likelihood}
+\author{Fadhil Muhammed N C\\\small Independent Researcher\\\small MSc Computer Science; BSc Mathematics\\\small \url{https://github.com/fadnc} \quad \url{https://www.kaggle.com/fad1928}}
+\date{Research draft v0.1-v7-research-draft\\\today}
+\begin{document}
+\maketitle
+\begin{abstract}\input{sections/00_abstract}\end{abstract}
+\input{sections/01_introduction}
+\input{sections/02_related_work}
+\input{sections/03_problem_formulation}
+\input{sections/04_dataset}
+\input{sections/05_methodology}
+\input{sections/06_experimental_setup}
+\input{sections/07_results}
+\input{sections/08_ablation_studies}
+\input{sections/09_generalization}
+\input{sections/10_discussion}
+\input{sections/11_limitations}
+\input{sections/12_ethics}
+\input{sections/13_conclusion}
+\appendix
+\input{appendix/model_taxonomy}
+\input{appendix/feature_definitions}
+\input{appendix/hyperparameters}
+\input{appendix/supplementary_results}
+\input{appendix/data_provenance}
+\input{appendix/reproducibility}
+\bibliographystyle{plainnat}
+\bibliography{references}
+\end{document}

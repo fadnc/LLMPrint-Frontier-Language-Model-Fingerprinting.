@@ -1,0 +1,22 @@
+﻿claim_id,manuscript_claim,evidence_ids,claim_category,verification_status,required_qualification
+C001,Official training data has 2699 rows 150 prompts 18 classes,E001;E004,dataset fact,verified,near-balanced; one absent prompt-model pair
+C002,V1 reached 0.348 public BA,E003,public score,verified,one hidden leaderboard observation
+C003,V7 Qwen reached 0.586 public BA,E015,public score,verified,no valid local OOF; no causal attribution to components
+C004,V6 frozen candidate reached 44.75% grouped BA,E008,internal validation,verified historical,official data reused
+C005,V6 Claude lockbox BA was 55%,E009,conditional external evaluation,verified final comparison,5-class only and already opened
+C006,PB115 conditional classifier reached about 94.67%,E010,conditional internal evaluation,verified feature evaluation,precomputed features; exact raw lineage unresolved
+C007,PB115 fusion reached 46.82%,E011,exploratory fusion,exploratory,not nested; no deployment claim
+C008,UltraBERT apparent grouped score was about 0.897,E012,forensic anomaly,rejected,not valid OOF evidence; do not describe as model performance
+C009,Incomplete batch conditions can reduce batch-dependent scores,E004,robustness observation,verified historical,internal replay; not proof of hidden failure cause
+C010,V7 uses two Qwen3 LoRA readers plus lexical SVC,E015,architecture audit,verified source implementation,training provenance incomplete and inference is batch-dependent
+C011,GLM artifacts are not deployment-qualified,E026,artifact governance,blocked,license field unknown and conversion lineage unavailable
+C012,Claude generative-proxy training was withheld,E016,ethics decision,verified project decision,do not infer universal prohibition from this project decision
+C013,Queue-ramp public score is reported as 0.729/0.730,E027,author-reported technical artifact,unverified,conflicting notebook claims; FAST_COMMIT preview does not reproduce scoring path
+C014,Sibling-odds score is reported as 0.721 title and 0.719 rerun,E028,author-reported technical artifact,unverified,different notebook versions; not an LLMPrint submission result
+C015,Intermediate V2.2 through V6 public scores are as tabulated,E017;E018;E019;E020;E021;E022;E023;E024;E025,public score history,authenticated Kaggle verified,individual hidden scores are single observations and not controlled comparisons
+C016,V7 4000-row rehearsal took 1329.587 seconds,E014,runtime measurement,verified diagnostic,no accuracy measured; two T4 and tight VRAM headroom
+C017,V1 grouped balanced accuracy and macro F1 were 34.56% and 33.95%,E001;E002,internal validation,verified historical,prompt-grouped reused corpus
+C018,V2.2-D batch replay fell from 46.60% grouped to 40.67% singleton,E004,robustness observation,verified historical,internal held-out examples; not a confirmed hidden-test failure cause
+C019,V6 audit admitted 21386 Tier A records across eight labels with 6223 ancestries,E029,external data audit,verified historical,not uniformly distributed; 4435 of V5 5000 external rows overlapped pool
+C020,V7 inference integrates lexical SVC with 8B and 14B readers and batch stages,E030,architecture audit,verified source implementation,public third-party adapter; training lineage incomplete
+C021,V1 punctuation ablation and perturbation changed measured BA as recorded,E031,ablation,verified historical,not evidence of universally stable fingerprints

@@ -1,0 +1,16 @@
+release,local_grouped_ba_percent,public_ba,submission_id,notes
+V1,34.56,0.348,59567909,five-fold prompt-grouped baseline
+V2,46.6,,59573567,hidden scoring failed
+V2.1,,,59574553,hidden scoring failed
+V2.2-A,37.38,0.359,59600748,lexical ensemble
+V2.2-B,40.23,0.398,59604234,frozen LUSR addition
+V2.2-C,40.67,0.387,59605185,contrastive head
+V2.2-D,46.6,0.374,59624598,topic-neighbor reranking
+V2.2-E,44.6,0.357,59626558,reranking without contrastive head
+V3,44.82,0.371,59627476,topic-residual representation
+V3.1a,45.34,0.373,59628151,Claude specialist
+V4,42.04,0.401,59639863,independent LUAR + specialist
+V5,42.97,0.409,59683300,pooled Claude specialist
+V6,44.75,0.419,59699955,multi-layer Claude + Google
+V7 UltraBERT,,0.393,59701815,lineage score rejected
+V7 Qwen3,,0.586,59707527,no unbiased OOF score
