@@ -1,0 +1,159 @@
+{
+  "release": "llmprint-v8-reader-diagnostic-r1",
+  "branch": "research/v8-large-neural-ensemble",
+  "base_commit": "2cc3faa",
+  "diagnostic_notebook": {
+    "slug": "fad1928/llmprint-v8-reader-runtime-diagnostic",
+    "version": 1,
+    "status": "COMPLETE",
+    "public": false,
+    "internet": false,
+    "accelerator": "Tesla T4 x2 configured; inference ran on cuda:0 only",
+    "kaggle_runtime_seconds": 417.0,
+    "test_rows": 3,
+    "accuracy_computed": false,
+    "diagnostic_batches": [
+      3,
+      100,
+      500,
+      1000,
+      2699,
+      4000,
+      6000
+    ],
+    "software": {
+      "python": "3.13.16",
+      "torch": "2.11.0+cu130",
+      "transformers": "5.20.2",
+      "numpy": "2.1.3"
+    },
+    "artifacts": {
+      "dataset": "nuridudak/ntl-two-stage-encoders (attached current version)",
+      "modernbert_large": {
+        "parameters": 395849746,
+        "weights_sha256": "657ab9d2177da319be03cef6b2188e9eadcaa7fa79f3cd7a53687c8223c3479c",
+        "config_sha256": "56eef0e29511d4b950cde4d85fb988548daa6fad11a57a1f90a744f4c5ebc574",
+        "tokenizer_sha256": "ca870c678352403d107496dc78899fa666ed0f56fef63e88ae398fafe5d78c45",
+        "tokenizer_config_sha256": "3a576be01da5ad9a59fc451401d59aa4d56642fe9e98fd20850f7a9b05b8c9b6"
+      },
+      "desklib_deberta_large": {
+        "parameters": 435080210,
+        "weights_sha256": "61590ab25a33ed6c2ff5d9f93666feaac061cf5c0bdf528304c7ce59e02935be",
+        "config_sha256": "7e0bdff7ebf392ad154939fc63182a9c6578aea63a2733f155948d717f873655",
+        "tokenizer_sha256": "133b1071a455bb96ec0d7aa1242e616cc42ec29652fded524fb6883832afa903",
+        "tokenizer_config_sha256": "54e750217f6ac9abd3f8bf8c0f7a65edd57e6cb372be6d40cae2db389a604bdc"
+      }
+    },
+    "results": {
+      "modernbert_4000_seconds": 39.035,
+      "modernbert_6000_seconds": 65.821,
+      "deberta_4000_seconds": 47.622,
+      "deberta_6000_seconds": 72.401,
+      "peak_rss_observed_bytes": 2864164864,
+      "peak_gpu_reserved_bytes": 4657774592,
+      "cuda_allocated_after_unload_bytes": 9568256
+    },
+    "output_files": [
+      "v8_encoder_runtime.csv",
+      "v8_encoder_manifest.json",
+      "modernbert_large_visible_probabilities.npz",
+      "desklib_deberta_large_visible_probabilities.npz"
+    ]
+  },
+  "champion": {
+    "release": "V7 two-stage Qwen3 8B+14B LoRA + four-view n-gram SVC",
+    "submission_id": 59707527,
+    "public_score": 0.586,
+    "notebook": "fad1928/llmprint-v7-two-stage-qwen3-lora",
+    "version": 5,
+    "preserved": true
+  },
+  "gpu_quota_after_diagnostic": {
+    "remaining_hours_last_recorded": 15.92,
+    "measurement_context": "before integrated V8-A runtime runs; not a current quota reading",
+    "refreshed_at_utc": "2026-12-12T00:00:00+00:00"
+  },
+  "next_action": "Build V7 plus two encoders, then run a genuine full-pipeline Kaggle scale rehearsal.",
+  "integrated_diagnostic": {
+    "kernel": "fad1928/llmprint-v8a-ensemble-runtime-diagnostic",
+    "version": 4,
+    "status": "COMPLETE",
+    "private": true,
+    "internet": false,
+    "diagnostic_only": true,
+    "accuracy_computed": false,
+    "run_1": "FAILED after V7 Qwen 8B and 14B stages; bad expected ModernBERT tokenizer_config SHA-256 length",
+    "local_notebook_after_version_2": "reconstructed from valid V8-A production cell, corrected digest from standalone manifest, AST and nbformat valid",
+    "next_action": "run official-only ModernBERT grouped OOF training; no more integrated runtime retries",
+    "remote_version_2_verified": true,
+    "remote_version_2_encoder_cell_newline_count": 0,
+    "kaggle_runtime_seconds": 1319.38,
+    "qwen_8b_seconds": 614.0,
+    "qwen_14b_seconds": 1313.0,
+    "encoder_executed": true,
+    "rows": 4000,
+    "output_schema": [
+      "id",
+      "model"
+    ],
+    "output_manifest": "research/v8/v8a_output/version_4/v7_manifest.json",
+    "terminal_log": "research/v8/v8a_output/version_4/kaggle_log.txt",
+    "remote_source_verified": true,
+    "remote_encoder_cell_newlines": 45,
+    "remote_encoder_stage_present": true,
+    "remote_expected_hashes_match_manifest": true,
+    "run_2_parquet_readback": {
+      "rows": 4000,
+      "columns": [
+        "id",
+        "model"
+      ],
+      "unique_ids": 4000,
+      "valid_labels": true,
+      "encoder_stage_present": false
+    },
+    "run_3": "FAILED after Qwen readers; ModernBERT executed but failed row-sum assertion because scipy.special.softmax default axis=None",
+    "row_softmax_fix": "All V8 notebook matrix softmax calls use axis=1; V7 release untouched",
+    "local_sinkhorn_stability": "3 synthetic 4000x18 matrices: zero argmax changes; max absolute probability difference 4.1e-11 after 100 iterations",
+    "encoder_stage_seconds": 42.8114,
+    "encoder_load_seconds": 1.3001,
+    "encoder_peak_allocated_bytes": 2109228032,
+    "encoder_peak_reserved_bytes": 12394168320,
+    "unique_ids": 4000,
+    "missing_predictions": 0,
+    "valid_label_count": 18,
+    "different_labels_vs_v7_only": 88,
+    "difference_is_not_accuracy_evidence": true,
+    "version_3_status": "FAILED after encoder inference due to scipy.special.softmax default axis=None; version 4 fixed this",
+    "notebook_version": 4,
+    "local_code_sha256": "1c92972f40cb22821f80d5159237ace4d8ae9de403881d0cb5c370ee5e3e6936",
+    "remote_code_sha256": "1c92972f40cb22821f80d5159237ace4d8ae9de403881d0cb5c370ee5e3e6936",
+    "remote_code_matches_local": true,
+    "run_1_log": "research/v8/v8a_output/version_1_kaggle_log.txt",
+    "run_2_log": "research/v8/v8a_output/version_2/kaggle_log.txt",
+    "run_3_log": "research/v8/v8a_output/version_3_kaggle_log.txt",
+    "run_4_log": "research/v8/v8a_output/version_4/kaggle_log.txt"
+  },
+  "submission_quota": {
+    "submissions_today": 5,
+    "lifetime_submissions": 16,
+    "remaining_today": 0,
+    "checked_at_utc": "2026-12-11 22:19 UTC",
+    "current_status": "not rechecked after that time"
+  },
+  "official_only_training": {
+    "kernel": "fad1928/llmprint-v8-modernbert-oof-train",
+    "version": 1,
+    "status": "RUNNING",
+    "base_model": "answer-ai/modernbert/Transformers/large/2",
+    "base_license": "Apache-2.0",
+    "training_data": "official train.csv only",
+    "folds": 5,
+    "group": "prompt_id",
+    "seed": 42,
+    "epochs": 2,
+    "training_started_utc": "2026-12-11",
+    "accuracy_selected_on_OOF": false,
+    "next_action": "monitor execution and retrieve OOF artifacts"
+  }
+}

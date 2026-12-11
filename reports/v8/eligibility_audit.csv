@@ -1,0 +1,7 @@
+artifact_id,competition_inference,redistribution,unbiased_evaluation,training_data_provenance,runtime_feasibility,decision
+v7_qwen3,verified-by-successful-public-submission,not-redistributed,not-OOF,documented-in-V7-record,4000-row-2xT4-measured,retain-champion
+ntl_two_stage_encoders,blocked-pending-source-rights-review,Apache-2.0-package-declaration-with-45-source-pool-attribution,not-established-for-released-full-checkpoints,mixed-45-source-pool-most-CC-BY-4.0-per-publisher-source-list; V6 audit flags unresolved terms for many sources,measured-in-diagnostic-but-not-yet-qualified,do-not-submit-until-rights-and-evaluation-path-are-resolved
+atlas_qwen3_8b,conditional-public-pretrained-artifact-under-competition-rules,CC-BY-SA-weights-and-Apache-code,trained-on-entire-official-train,source-specific-Qwen8B-adapter,not-tested-in-V8,review-later
+ultrabert_380m,public-inference-artifact,Apache-2.0-declared,OOF-lineage-unresolved,conflicting-publisher-description,measured-but-poor-public-score,do-not-promote
+glm_segments,blocked,unresolved,not-applicable,unverified-model-origin-and-conversion,very-large-and-unverified,blocked
+modernbert_large_pretrained_base,eligible pretrained model subject to current rules,Apache-2.0; preserve notices,eligible after fold-local training only,pretrained base; V8 supervised adaptation uses official training fold only,not yet trained; frozen-reader inference measured only for another fine-tuned artifact,run official-only grouped training pilot

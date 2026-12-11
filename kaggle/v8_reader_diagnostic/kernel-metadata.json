@@ -1,0 +1,24 @@
+{
+  "id": "fad1928/llmprint-v8-reader-runtime-diagnostic",
+  "title": "LLMPrint V8 Reader Runtime Diagnostic",
+  "code_file": "debug_v8_reader.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": [
+    "gpu",
+    "nlp"
+  ],
+  "dataset_sources": [
+    "nuridudak/ntl-two-stage-encoders"
+  ],
+  "competition_sources": [
+    "name-that-llm"
+  ],
+  "kernel_sources": [],
+  "model_sources": [],
+  "machine_shape": "NvidiaTeslaT4"
+}

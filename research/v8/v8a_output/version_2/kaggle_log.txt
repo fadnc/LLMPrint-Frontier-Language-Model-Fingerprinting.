@@ -1,0 +1,122 @@
+[{"stream_name":"stderr","time":6.504674472,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":6.5047185,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":6.5047227880000005,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":6.504725451,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":7.054232918,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.054272009,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.054289296,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.054293437,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":21.160290161,"data":"RELEASE_MANIFEST {\"dataset\": \"nishantdahal/ntl-two-stage-lora (attached latest)\", \"files\": {\"lora14b_v1/adapter/adapter_config.json\": \"28574e93c9fe2fda535f59f5b4723185ad418d39d59a48650c0cd48b7404fce5\", \"lora14b_v1/adapter/adapter_model.safetensors\": \"79952085c422373803acc7339544e6775c1d55eaca5ccd82492edd90a975eec1\", \"lora14b_v1/heads.safetensors\": \"43edc4e808b9d0114fbdbfe2fdaae307f0f99e07896b1d45e8548aeec310d089\", \"lora14b_v1/meta.json\": \"ef274e94503adb1c5a4910dc3002a4595d63c525dac11d37a973ec2343de0c5e\", \"lora8b_v1/adapter/adapter_config.json\": \"cd1f40e92124ea643f934c4c3431385b11f37681f5de30a437b8022124c23043\", \"lora8b_v1/adapter/adapter_model.safetensors\": \"25d56499c7888dd1e274a92f35efd6acadf06349c928944c8cbee6eb56aabc4d\", \"lora8b_v1/heads.safetensors\": \"aedeb224fe743f2a9f1e2f3344208d27e3fdc9f99df5a084f3280baee383a8b4\", \"lora8b_v1/meta.json\": \"d84edb29b2c1c3b555a366dcb43df5661faed3a5b12abaf0f18e96cdf8aa5cda\", \"pool_v1.parquet\": \"a24588c1d78660077d53b93af4829206ac8e6d5362639d0f2dfcb0d5177e425d\", \"qwen_14b/config.json\": \"eb65771c8f108f88e4d87f771e1c9d40b7e35bc8070be8c97246c9446ccdf179\", \"qwen_8b/config.json\": \"3bd01d7ad7a2e203ecbbe84e24087a51c6d2a108ee4bcc42d0016bf49564983a\"}, \"git_commit\": \"2cc3faa\", \"model_sources\": {\"14b\": \"qwen-lm/qwen-3/Transformers/14b-base/1\", \"8b\": \"qwen-lm/qwen-3/Transformers/8b-base/1\"}, \"release\": \"llmprint-v8a-v7-qwen-modernbert-r1\"}\n"}
+,{"stream_name":"stdout","time":21.195783523,"data":"GPU_RUNTIME {\"count\": 2, \"devices\": [\"Tesla T4\", \"Tesla T4\"], \"memory_bytes\": [15636037632, 15636037632]}\n"}
+,{"stream_name":"stdout","time":21.257865402,"data":"train (2699, 4) test (3, 2) prompt_groups 150\n"}
+,{"stream_name":"stdout","time":21.258992215,"data":"train (2699, 4) test (3, 2)\n"}
+,{"stream_name":"stdout","time":21.267076612,"data":"RUNTIME_ONLY_DIAGNOSTIC 4000 unique synthetic IDs; accuracy disabled\n"}
+,{"stream_name":"stdout","time":225.280378329,"data":"n-gram model done (211s)\n"}
+,{"stream_name":"stdout","time":240.597292046,"data":"TRANSFORMERS 5.20.2 TORCH 2.11.0+cu130\n"}
+,{"stream_name":"stdout","time":241.885757388,"data":"topic clusters: 69 singletons, 909 passages in clusters of 2-18\n"}
+,{"stream_name":"stderr","time":259.506842198,"data":"[transformers] \u001b[1mQwen3Model LOAD REPORT\u001b[0m from: /kaggle/input/models/qwen-lm/qwen-3/transformers/8b-base/1\n"}
+,{"stream_name":"stderr","time":259.506893975,"data":"Key                                                    | Status     |  | \n"}
+,{"stream_name":"stderr","time":259.506900228,"data":"-------------------------------------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":259.506905107,"data":"model.layers.{24...35}.mlp.down_proj.weight            | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":259.506921889,"data":"model.layers.{24...35}.self_attn.k_proj.weight         | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":259.506925855,"data":"model.layers.{24...35}.mlp.gate_proj.weight            | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":259.506931368,"data":"model.layers.{24...35}.self_attn.q_norm.weight         | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":259.506934913,"data":"model.layers.{24...35}.self_attn.k_norm.weight         | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":259.506938682,"data":"model.layers.{24...35}.self_attn.q_proj.weight         | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":259.506944131,"data":"model.layers.{24...35}.self_attn.o_proj.weight         | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":259.50694825,"data":"model.layers.{24...35}.self_attn.v_proj.weight         | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":259.50695236,"data":"model.layers.{24...35}.post_attention_layernorm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":259.506956623,"data":"model.layers.{24...35}.mlp.up_proj.weight              | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":259.506960958,"data":"model.layers.{24...35}.input_layernorm.weight          | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":259.506965284,"data":"lm_head.weight                                         | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":259.506969614,"data":"\n"}
+,{"stream_name":"stderr","time":259.506973102,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":259.506976707,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":259.506980604,"data":"\n"}
+,{"stream_name":"stderr","time":259.506984085,"data":"[transformers] \u001b[1mQwen3Model LOAD REPORT\u001b[0m from: /kaggle/input/models/qwen-lm/qwen-3/transformers/8b-base/1\n"}
+,{"stream_name":"stderr","time":259.506988051,"data":"Key                                                    | Status     |  | \n"}
+,{"stream_name":"stderr","time":259.506991722,"data":"-------------------------------------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":259.506995267,"data":"model.layers.{24...35}.mlp.down_proj.weight            | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":259.506998944,"data":"model.layers.{24...35}.self_attn.k_proj.weight         | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":259.50700262,"data":"model.layers.{24...35}.mlp.gate_proj.weight            | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":259.507006332,"data":"model.layers.{24...35}.self_attn.q_norm.weight         | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":259.507010076,"data":"model.layers.{24...35}.self_attn.k_norm.weight         | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":259.507013749,"data":"model.layers.{24...35}.self_attn.q_proj.weight         | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":259.507017472,"data":"model.layers.{24...35}.self_attn.o_proj.weight         | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":259.507022342,"data":"model.layers.{24...35}.self_attn.v_proj.weight         | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":259.507031951,"data":"model.layers.{24...35}.post_attention_layernorm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":259.507035337,"data":"model.layers.{24...35}.mlp.up_proj.weight              | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":259.507052749,"data":"model.layers.{24...35}.input_layernorm.weight          | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":259.507062341,"data":"lm_head.weight                                         | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":259.507066864,"data":"\n"}
+,{"stream_name":"stderr","time":259.507070945,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":259.507074397,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stdout","time":628.580457474,"data":"lora8b_v1 done (614s)\n"}
+,{"stream_name":"stderr","time":660.984110789,"data":"[transformers] \u001b[1mQwen3Model LOAD REPORT\u001b[0m from: /kaggle/input/models/qwen-lm/qwen-3/transformers/14b-base/1\n"}
+,{"stream_name":"stderr","time":660.984157047,"data":"Key                                                    | Status     |  | \n"}
+,{"stream_name":"stderr","time":660.984161188,"data":"-------------------------------------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":660.984164305,"data":"model.layers.{27...39}.mlp.down_proj.weight            | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":660.984167354,"data":"model.layers.{27...39}.self_attn.k_proj.weight         | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":660.984170298,"data":"model.layers.{27...39}.self_attn.q_norm.weight         | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":660.984173463,"data":"model.layers.{27...39}.self_attn.q_proj.weight         | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":660.984176293,"data":"model.layers.{27...39}.mlp.gate_proj.weight            | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":660.984179024,"data":"model.layers.{27...39}.self_attn.k_norm.weight         | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":660.984181759,"data":"model.layers.{27...39}.self_attn.o_proj.weight         | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":660.984184497,"data":"model.layers.{27...39}.self_attn.v_proj.weight         | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":660.984187314,"data":"model.layers.{27...39}.post_attention_layernorm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":660.984190128,"data":"model.layers.{27...39}.mlp.up_proj.weight              | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":660.984192857,"data":"model.layers.{27...39}.input_layernorm.weight          | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":660.984195566,"data":"lm_head.weight                                         | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":660.984198392,"data":"\n"}
+,{"stream_name":"stderr","time":660.984201019,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":660.984203716,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":660.984206633,"data":"\n"}
+,{"stream_name":"stderr","time":660.98420932,"data":"[transformers] \u001b[1mQwen3Model LOAD REPORT\u001b[0m from: /kaggle/input/models/qwen-lm/qwen-3/transformers/14b-base/1\n"}
+,{"stream_name":"stderr","time":660.984212261,"data":"Key                                                    | Status     |  | \n"}
+,{"stream_name":"stderr","time":660.984215014,"data":"-------------------------------------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":660.984217719,"data":"model.layers.{27...39}.mlp.down_proj.weight            | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":660.984220539,"data":"model.layers.{27...39}.self_attn.k_proj.weight         | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":660.984223247,"data":"model.layers.{27...39}.self_attn.q_norm.weight         | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":660.984235141,"data":"model.layers.{27...39}.self_attn.q_proj.weight         | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":660.984237607,"data":"model.layers.{27...39}.mlp.gate_proj.weight            | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":660.984239821,"data":"model.layers.{27...39}.self_attn.k_norm.weight         | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":660.984242054,"data":"model.layers.{27...39}.self_attn.o_proj.weight         | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":660.984246004,"data":"model.layers.{27...39}.self_attn.v_proj.weight         | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":660.984248296,"data":"model.layers.{27...39}.post_attention_layernorm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":660.984250497,"data":"model.layers.{27...39}.mlp.up_proj.weight              | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":660.984252699,"data":"model.layers.{27...39}.input_layernorm.weight          | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":660.984254934,"data":"lm_head.weight                                         | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":660.984257176,"data":"\n"}
+,{"stream_name":"stderr","time":660.984259295,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":660.984261431,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stdout","time":1327.556214456,"data":"lora14b_v1 done (1313s)\n"}
+,{"stream_name":"stdout","time":1327.670416156,"data":"VALIDATED_SCHEMA {'id': 'object', 'model': 'object'} rows 4000\n"}
+,{"stream_name":"stdout","time":1327.672075967,"data":"model\n"}
+,{"stream_name":"stdout","time":1327.672100382,"data":"gpt-5.6-luna              238\n"}
+,{"stream_name":"stdout","time":1327.672107393,"data":"qwen3.8-max               235\n"}
+,{"stream_name":"stdout","time":1327.672112782,"data":"glm-5.3-flash             232\n"}
+,{"stream_name":"stdout","time":1327.672117438,"data":"claude-opus-4-8           229\n"}
+,{"stream_name":"stdout","time":1327.67212194,"data":"claude-fable-5            227\n"}
+,{"stream_name":"stdout","time":1327.672126345,"data":"glm-5.3                   227\n"}
+,{"stream_name":"stdout","time":1327.672130831,"data":"gpt-5.6-terra             225\n"}
+,{"stream_name":"stdout","time":1327.672137819,"data":"claude-opus-5             225\n"}
+,{"stream_name":"stdout","time":1327.672145854,"data":"gemini-3.7-flash          224\n"}
+,{"stream_name":"stdout","time":1327.672148991,"data":"gpt-5.5                   222\n"}
+,{"stream_name":"stdout","time":1327.672151925,"data":"gpt-6-astra               221\n"}
+,{"stream_name":"stdout","time":1327.672154862,"data":"gemini-3.6-flash          219\n"}
+,{"stream_name":"stdout","time":1327.672157812,"data":"claude-sonnet-5           219\n"}
+,{"stream_name":"stdout","time":1327.672160855,"data":"gpt-5.6-sol               217\n"}
+,{"stream_name":"stdout","time":1327.672163851,"data":"claude-opus-4-6           215\n"}
+,{"stream_name":"stdout","time":1327.672166919,"data":"gemini-3.1-pro-preview    213\n"}
+,{"stream_name":"stdout","time":1327.672169896,"data":"gemini-3.8-flash          213\n"}
+,{"stream_name":"stdout","time":1327.672173428,"data":"kimi-k3                   199\n"}
+,{"stream_name":"stdout","time":1327.672189098,"data":"done in 1314s\n"}
+,{"stream_name":"stderr","time":1333.543742733,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":1333.543780397,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":1333.689263145,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":1333.689285726,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":1334.478162211,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":1334.56216106,"data":"[NbConvertApp] Writing 65440 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":1337.117487955,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":1337.690747523,"data":"[NbConvertApp] Writing 402187 bytes to __results__.html\n"}
+]

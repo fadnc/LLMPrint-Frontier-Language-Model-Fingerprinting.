@@ -1,0 +1,64 @@
+release: llmprint-v8-reader-research-r1
+canonical_classes:
+  - gpt-5.5
+  - gpt-5.6-luna
+  - gpt-5.6-sol
+  - gpt-5.6-terra
+  - gpt-6-astra
+  - gemini-3.1-pro-preview
+  - gemini-3.6-flash
+  - gemini-3.7-flash
+  - gemini-3.8-flash
+  - claude-opus-4-6
+  - claude-opus-4-8
+  - claude-opus-5
+  - claude-sonnet-5
+  - claude-fable-5
+  - qwen3.8-max
+  - glm-5.3
+  - glm-5.3-flash
+  - kimi-k3
+readers:
+  v7_qwen:
+    status: pinned_champion
+    notebook: fad1928/llmprint-v7-two-stage-qwen3-lora
+    notebook_version: 5
+    submission_id: 59707527
+    public_score: 0.586
+    measured_rows: 4000
+    measured_seconds: 1329.59
+    measured_gpu: 2x_T4
+    measured_peak_rss_gib: 22.69
+  modernbert_large:
+    status: diagnostic_candidate
+    dataset: nuridudak/ntl-two-stage-encoders
+    dataset_license_declared: apache-2.0
+    dataset_version: latest_at_attachment
+    model_path: modernbert
+    model_revision: publisher_checkpoint_no_upstream_revision_recorded
+    class_order_source: modernbert/config.json:id2label
+    precision: fp32_weights_fp16_autocast
+    max_length: 512
+    batch_size: 32
+    unbiased_official_eval: false
+    notes: >-
+      Publisher reports 0.569 grouped OOF, but published attachment has only
+      one full checkpoint; OOF lineage cannot be independently verified from
+      that attachment. Never use it to score the official training rows.
+  desklib_deberta_large:
+    status: diagnostic_candidate
+    dataset: nuridudak/ntl-two-stage-encoders
+    dataset_license_declared: apache-2.0
+    model_path: desklib
+    base_model: desklib/ai-text-detector-v1.01
+    base_model_license: MIT_declared_by_publisher
+    model_revision: publisher_checkpoint_no_upstream_revision_recorded
+    class_order_source: desklib/config.json:id2label
+    precision: fp32_weights_fp16_autocast
+    max_length: 512
+    batch_size: 32
+    unbiased_official_eval: false
+    notes: >-
+      Publisher reports 0.523 grouped OOF, but published attachment has only
+      one full checkpoint; OOF lineage cannot be independently verified from
+      that attachment. Never use it to score the official training rows.

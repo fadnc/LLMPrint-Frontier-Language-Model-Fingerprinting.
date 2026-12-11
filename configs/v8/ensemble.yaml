@@ -1,0 +1,32 @@
+release: llmprint-v8-ensemble-r1
+canonical_classes_from: readers.yaml
+candidate_v8a:
+  status: not_yet_qualified
+  components:
+    - v7_qwen
+    - modernbert_large
+  fusion: fixed_weight_log_probability_sum
+  weights:
+    v7_qwen: 1.0
+    modernbert_large: 0.25
+  weight_source: >-
+    The ModernBERT weight is copied from the publisher's reported public blend;
+    this recipe is exploratory for V7+ModernBERT integration and has no valid
+    cross-fitted evaluation on the released full encoder checkpoint.
+candidate_v8b:
+  status: planned_not_qualified
+  components:
+    - v7_qwen
+    - modernbert_large
+    - desklib_deberta_large
+  weights:
+    v7_qwen: 1.0
+    modernbert_large: 0.25
+    desklib_deberta_large: 0.10
+  promotion_blocker: source-rights-review-and-valid-complementarity-evidence
+candidate_v8a_promotion_requires:
+  - genuine_kaggle_gpu_diagnostic
+  - exact_artifact_hashes
+  - dynamic_input_and_parquet_validation
+  - full_scale_runtime_validation
+  - a clearly labeled competition score, with OOF limits documented

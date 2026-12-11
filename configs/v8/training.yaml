@@ -1,0 +1,28 @@
+release: llmprint-v8-modernbert-official-oof-r1
+backbone:
+  kaggle_model: answer-ai/modernbert/Transformers/large/2
+  license: Apache-2.0
+  parameters: 395000000
+data:
+  source: official_name_that_llm_train_csv
+  external_data: false
+  max_length: 512
+  group_column: prompt_id
+evaluation:
+  splitter: StratifiedGroupKFold
+  n_splits: 5
+  shuffle: true
+  random_state: 42
+training:
+  epochs: 2
+  batch_size: 4
+  gradient_accumulation_steps: 4
+  effective_batch_size: 16
+  optimizer: AdamW
+  learning_rate: 0.00001
+  weight_decay: 0.01
+  warmup_ratio: 0.1
+  precision: fp16-autocast-with-fp32-master-weights
+  max_grad_norm: 1.0
+  seed: 42
+  model_selection: fixed-epoch-count-no-validation-based-selection

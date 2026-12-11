@@ -1,0 +1,259 @@
+{
+  "release": "llmprint-v8-reader-diagnostic-r1",
+  "git_commit": "2cc3faa",
+  "dataset": "nuridudak/ntl-two-stage-encoders (attached current version)",
+  "competition": "name-that-llm",
+  "internet_required": false,
+  "test_rows": 3,
+  "official_training_text_count": 2699,
+  "accuracy_computed": false,
+  "readers": [
+    {
+      "identifier": "modernbert_large",
+      "path": "/kaggle/input/datasets/nuridudak/ntl-two-stage-encoders/modernbert",
+      "class_order": [
+        "claude-fable-5",
+        "claude-opus-4-6",
+        "claude-opus-4-8",
+        "claude-opus-5",
+        "claude-sonnet-5",
+        "gemini-3.1-pro-preview",
+        "gemini-3.6-flash",
+        "gemini-3.7-flash",
+        "gemini-3.8-flash",
+        "glm-5.3",
+        "glm-5.3-flash",
+        "gpt-5.5",
+        "gpt-5.6-luna",
+        "gpt-5.6-sol",
+        "gpt-5.6-terra",
+        "gpt-6-astra",
+        "kimi-k3",
+        "qwen3.8-max"
+      ],
+      "parameters": 395849746,
+      "load_seconds": 4.1122706270000435,
+      "artifact_sha256": {
+        "config.json": "56eef0e29511d4b950cde4d85fb988548daa6fad11a57a1f90a744f4c5ebc574",
+        "tokenizer.json": "ca870c678352403d107496dc78899fa666ed0f56fef63e88ae398fafe5d78c45",
+        "tokenizer_config.json": "3a576be01da5ad9a59fc451401d59aa4d56642fe9e98fd20850f7a9b05b8c9b6",
+        "model.safetensors": "657ab9d2177da319be03cef6b2188e9eadcaa7fa79f3cd7a53687c8223c3479c"
+      },
+      "total_seconds": 157.72951065100006
+    },
+    {
+      "identifier": "desklib_deberta_large",
+      "path": "/kaggle/input/datasets/nuridudak/ntl-two-stage-encoders/desklib",
+      "class_order": [
+        "claude-fable-5",
+        "claude-opus-4-6",
+        "claude-opus-4-8",
+        "claude-opus-5",
+        "claude-sonnet-5",
+        "gemini-3.1-pro-preview",
+        "gemini-3.6-flash",
+        "gemini-3.7-flash",
+        "gemini-3.8-flash",
+        "glm-5.3",
+        "glm-5.3-flash",
+        "gpt-5.5",
+        "gpt-5.6-luna",
+        "gpt-5.6-sol",
+        "gpt-5.6-terra",
+        "gpt-6-astra",
+        "kimi-k3",
+        "qwen3.8-max"
+      ],
+      "parameters": 435080210,
+      "load_seconds": 2.081295227000055,
+      "artifact_sha256": {
+        "config.json": "7e0bdff7ebf392ad154939fc63182a9c6578aea63a2733f155948d717f873655",
+        "tokenizer.json": "133b1071a455bb96ec0d7aa1242e616cc42ec29652fded524fb6883832afa903",
+        "tokenizer_config.json": "54e750217f6ac9abd3f8bf8c0f7a65edd57e6cb372be6d40cae2db389a604bdc",
+        "model.safetensors": "61590ab25a33ed6c2ff5d9f93666feaac061cf5c0bdf528304c7ce59e02935be"
+      },
+      "total_seconds": 185.56859932200007
+    }
+  ],
+  "benchmarks": [
+    {
+      "reader": "modernbert_large",
+      "batch": "visible_test",
+      "rows": 3,
+      "load_seconds": 4.1122706270000435,
+      "predict_seconds": 3.2718839330000264,
+      "rows_per_second": 0.9169029407621031,
+      "rss_peak_observed_bytes": 1566617600,
+      "gpu_allocated_peak_bytes": 1623148032,
+      "gpu_reserved_peak_bytes": 1740636160
+    },
+    {
+      "reader": "modernbert_large",
+      "batch": "3",
+      "rows": 3,
+      "load_seconds": 4.1122706270000435,
+      "predict_seconds": 0.1060334530000091,
+      "rows_per_second": 28.292957695150626,
+      "rss_peak_observed_bytes": 1566834688,
+      "gpu_allocated_peak_bytes": 1638562304,
+      "gpu_reserved_peak_bytes": 1769996288
+    },
+    {
+      "reader": "modernbert_large",
+      "batch": "100",
+      "rows": 100,
+      "load_seconds": 4.1122706270000435,
+      "predict_seconds": 1.0903905659999964,
+      "rows_per_second": 91.71025788203704,
+      "rss_peak_observed_bytes": 1588428800,
+      "gpu_allocated_peak_bytes": 1969857536,
+      "gpu_reserved_peak_bytes": 2365587456
+    },
+    {
+      "reader": "modernbert_large",
+      "batch": "500",
+      "rows": 500,
+      "load_seconds": 4.1122706270000435,
+      "predict_seconds": 4.472504875000027,
+      "rows_per_second": 111.79417663574866,
+      "rss_peak_observed_bytes": 1604145152,
+      "gpu_allocated_peak_bytes": 1964655616,
+      "gpu_reserved_peak_bytes": 2365587456
+    },
+    {
+      "reader": "modernbert_large",
+      "batch": "1000",
+      "rows": 1000,
+      "load_seconds": 4.1122706270000435,
+      "predict_seconds": 8.704843144999927,
+      "rows_per_second": 114.87857774604488,
+      "rss_peak_observed_bytes": 1622388736,
+      "gpu_allocated_peak_bytes": 2021076480,
+      "gpu_reserved_peak_bytes": 2610954240
+    },
+    {
+      "reader": "modernbert_large",
+      "batch": "2699",
+      "rows": 2699,
+      "load_seconds": 4.1122706270000435,
+      "predict_seconds": 24.1623481150001,
+      "rows_per_second": 111.7027197503395,
+      "rss_peak_observed_bytes": 1667723264,
+      "gpu_allocated_peak_bytes": 2021864960,
+      "gpu_reserved_peak_bytes": 2610954240
+    },
+    {
+      "reader": "modernbert_large",
+      "batch": "4000",
+      "rows": 4000,
+      "load_seconds": 4.1122706270000435,
+      "predict_seconds": 39.03532903500002,
+      "rows_per_second": 102.47127663285491,
+      "rss_peak_observed_bytes": 1702584320,
+      "gpu_allocated_peak_bytes": 2104329216,
+      "gpu_reserved_peak_bytes": 2864709632
+    },
+    {
+      "reader": "modernbert_large",
+      "batch": "6000",
+      "rows": 6000,
+      "load_seconds": 4.1122706270000435,
+      "predict_seconds": 65.82060929500005,
+      "rows_per_second": 91.15685898786992,
+      "rss_peak_observed_bytes": 1763262464,
+      "gpu_allocated_peak_bytes": 2024784384,
+      "gpu_reserved_peak_bytes": 2864709632
+    },
+    {
+      "reader": "desklib_deberta_large",
+      "batch": "visible_test",
+      "rows": 3,
+      "load_seconds": 2.081295227000055,
+      "predict_seconds": 0.505246048999993,
+      "rows_per_second": 5.937701058598563,
+      "rss_peak_observed_bytes": 2774396928,
+      "gpu_allocated_peak_bytes": 1840897024,
+      "gpu_reserved_peak_bytes": 1866465280
+    },
+    {
+      "reader": "desklib_deberta_large",
+      "batch": "3",
+      "rows": 3,
+      "load_seconds": 2.081295227000055,
+      "predict_seconds": 1.221734035000054,
+      "rows_per_second": 2.4555262553521864,
+      "rss_peak_observed_bytes": 2819428352,
+      "gpu_allocated_peak_bytes": 1908579840,
+      "gpu_reserved_peak_bytes": 1952448512
+    },
+    {
+      "reader": "desklib_deberta_large",
+      "batch": "100",
+      "rows": 100,
+      "load_seconds": 2.081295227000055,
+      "predict_seconds": 1.8910251649999736,
+      "rows_per_second": 52.881369243968464,
+      "rss_peak_observed_bytes": 2828742656,
+      "gpu_allocated_peak_bytes": 3210444800,
+      "gpu_reserved_peak_bytes": 3688890368
+    },
+    {
+      "reader": "desklib_deberta_large",
+      "batch": "500",
+      "rows": 500,
+      "load_seconds": 2.081295227000055,
+      "predict_seconds": 6.1562264539999205,
+      "rows_per_second": 81.21858475091216,
+      "rss_peak_observed_bytes": 2828812288,
+      "gpu_allocated_peak_bytes": 3210444800,
+      "gpu_reserved_peak_bytes": 3848273920
+    },
+    {
+      "reader": "desklib_deberta_large",
+      "batch": "1000",
+      "rows": 1000,
+      "load_seconds": 2.081295227000055,
+      "predict_seconds": 12.183373335000056,
+      "rows_per_second": 82.07907387416488,
+      "rss_peak_observed_bytes": 2829426688,
+      "gpu_allocated_peak_bytes": 3432984576,
+      "gpu_reserved_peak_bytes": 4204789760
+    },
+    {
+      "reader": "desklib_deberta_large",
+      "batch": "2699",
+      "rows": 2699,
+      "load_seconds": 2.081295227000055,
+      "predict_seconds": 33.944566054999996,
+      "rows_per_second": 79.51199009664289,
+      "rss_peak_observed_bytes": 2838159360,
+      "gpu_allocated_peak_bytes": 3448192000,
+      "gpu_reserved_peak_bytes": 4404019200
+    },
+    {
+      "reader": "desklib_deberta_large",
+      "batch": "4000",
+      "rows": 4000,
+      "load_seconds": 2.081295227000055,
+      "predict_seconds": 47.622017311000036,
+      "rows_per_second": 83.9947617900692,
+      "rss_peak_observed_bytes": 2846904320,
+      "gpu_allocated_peak_bytes": 3715815424,
+      "gpu_reserved_peak_bytes": 4657774592
+    },
+    {
+      "reader": "desklib_deberta_large",
+      "batch": "6000",
+      "rows": 6000,
+      "load_seconds": 2.081295227000055,
+      "predict_seconds": 72.40060466699993,
+      "rows_per_second": 82.87223604825486,
+      "rss_peak_observed_bytes": 2864164864,
+      "gpu_allocated_peak_bytes": 3485394944,
+      "gpu_reserved_peak_bytes": 4657774592
+    }
+  ],
+  "runtime_seconds_total": 328.7823013420002,
+  "process_rss_after_all_bytes": 2816892928,
+  "cuda_allocated_after_all_bytes": 9568256
+}

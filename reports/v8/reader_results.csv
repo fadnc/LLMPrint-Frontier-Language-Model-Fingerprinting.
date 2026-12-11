@@ -1,0 +1,4 @@
+reader,validation_protocol,rows,balanced_accuracy,macro_f1,log_loss,brier,ece,source_of_predictions,status,notes
+v7_qwen,official-public-test,hidden-test,0.586,,,,,Kaggle-submission-59707527,verified-public-score,No comparable local OOF result
+modernbert_large,none,,,,,,,not-run,planned,Released full checkpoint is not a valid official-train OOF scorer
+desklib_deberta_large,none,,,,,,,not-run,planned,Released full checkpoint is not a valid official-train OOF scorer

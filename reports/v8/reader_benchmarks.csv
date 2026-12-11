@@ -1,0 +1,3 @@
+reader,parameters,artifact_sha256,load_seconds,rows_4000,predict_seconds_4000,rows_per_second_4000,rows_6000,predict_seconds_6000,rows_per_second_6000,peak_rss_bytes_observed,peak_gpu_allocated_bytes,peak_gpu_reserved_bytes,hardware,accuracy_measured
+modernbert_large,395849746,657ab9d2177da319be03cef6b2188e9eadcaa7fa79f3cd7a53687c8223c3479c,4.112,4000,39.035,102.471,6000,65.821,91.157,1763262464,2104329216,2864709632,Tesla T4 x2 machine; one T4 used,false
+desklib_deberta_large,435080210,61590ab25a33ed6c2ff5d9f93666feaac061cf5c0bdf528304c7ce59e02935be,2.081,4000,47.622,83.995,6000,72.401,82.872,2864164864,3715815424,4657774592,Tesla T4 x2 machine; one T4 used,false

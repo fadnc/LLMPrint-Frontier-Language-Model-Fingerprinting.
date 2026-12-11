@@ -1,0 +1,28 @@
+{
+  "id": "fad1928/llmprint-v8a-v7-qwen-modernbert",
+  "title": "LLMPrint V8A V7 Qwen ModernBERT",
+  "code_file": "submission_v8a.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": [
+    "gpu",
+    "nlp"
+  ],
+  "dataset_sources": [
+    "nishantdahal/ntl-two-stage-lora",
+    "nuridudak/ntl-two-stage-encoders"
+  ],
+  "competition_sources": [
+    "name-that-llm"
+  ],
+  "kernel_sources": [],
+  "model_sources": [
+    "qwen-lm/qwen-3/Transformers/8b-base/1",
+    "qwen-lm/qwen-3/Transformers/14b-base/1"
+  ],
+  "machine_shape": "NvidiaTeslaT4"
+}

@@ -1,0 +1,4 @@
+seed,rows,classes,max_absolute_sinkhorn_probability_difference,argmax_changes
+0,4000,18,3.966948991518393e-11,0
+1,4000,18,4.0932701672602434e-11,0
+2,4000,18,1.023259255106268e-11,0

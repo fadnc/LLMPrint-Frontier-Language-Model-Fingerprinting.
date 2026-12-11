@@ -1,0 +1,23 @@
+{
+  "id": "fad1928/llmprint-v8-modernbert-oof-train",
+  "title": "LLMPrint V8 ModernBERT OOF Train",
+  "code_file": "train_v8_modernbert_oof.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": [
+    "gpu",
+    "nlp"
+  ],
+  "dataset_sources": [],
+  "competition_sources": [
+    "name-that-llm"
+  ],
+  "kernel_sources": [],
+  "model_sources": [
+    "answer-ai/modernbert/Transformers/large/2"
+  ]
+}
