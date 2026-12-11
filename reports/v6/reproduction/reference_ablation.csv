@@ -1,0 +1,6 @@
+component,author_reported_result,independent_result,status
+GLM token likelihood,+0.0496 BA; GLM sibling 0.568 to 0.996,see PB115 fold-local feature experiment; raw GGUF stage not reproduced,PARTIAL
+sibling residual,absolute local change under 0.002,not measured,NOT_RUN
+binary sibling classifiers,absolute local change under 0.002,not measured,NOT_RUN
+typographic masks,absolute local change under 0.002,not measured,NOT_RUN
+Sinkhorn batch calibration,included in parent pipeline; isolated value not verified,not measured,NOT_RUN

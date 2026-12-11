@@ -1,0 +1,17 @@
+{
+  "id": "fad1928/llmprint-v6-pb115-likelihood-diagnostic",
+  "title": "LLMPrint V6 PB115 Likelihood Diagnostic",
+  "code_file": "pb115_diagnostic.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": false,
+  "dataset_sources": [
+    "lumibee/ntl-prefixb-full-115"
+  ],
+  "competition_sources": [
+    "name-that-llm"
+  ],
+  "kernel_sources": []
+}

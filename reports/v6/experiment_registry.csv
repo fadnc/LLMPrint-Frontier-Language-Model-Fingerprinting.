@@ -1,0 +1,24 @@
+experiment_id,experiment,status,report
+V6-R00,Reference notebook forensic audit,COMPLETED,notebook_forensic_audit.md
+V6-R01,Dependency availability and eligibility,PARTIAL,dataset_metadata_audit.csv; artifact_eligibility.csv
+V6-R02,Individual neural reader benchmarks,BLOCKED,reader_benchmarks.csv
+V6-R03,Reduced public reader ensemble,BLOCKED,reader_benchmarks.csv
+V6-R04,Full public reference reproduction,BLOCKED,reproduction_report.md
+V6-H00,V5 reproduction,COMPLETED,baseline_reproduction.md
+V6-H01,PB115 feature audit,COMPLETED,../hybrid/pb115_audit.md
+V6-H02,Fold-local likelihood classifiers and Kaggle grouped diagnostic,COMPLETED,../hybrid/likelihood_reproduction.csv; Kaggle PB115 diagnostic v2
+V6-H03,Raw GLM likelihood extraction,BLOCKED,../hybrid/pb115_audit.md
+V6-H04,V5 plus GLM likelihood,EXPLORATORY,../hybrid/robustness_results.csv
+V6-H05,V5 plus public readers,BLOCKED,../hybrid/final_report.md
+V6-H06,Hybrid reader and likelihood ensemble,BLOCKED,../hybrid/final_report.md
+V6-H07,Queue and calibration ablations,PARTIAL,../hybrid/calibration_results.csv
+V6-H08,Robust candidate selection,NOT_QUALIFIED,../hybrid/candidate_ranking.csv
+V6-G00,Generative proxy feasibility,BLOCKED,../generative/feasibility_report.md
+V6-G01,Shared base likelihood,NOT_STARTED,
+V6-G02,Claude model-specific LoRA pilot,BLOCKED,../generative/feasibility_report.md
+V6-G03,Generative likelihood features,BLOCKED,../generative/feasibility_report.md
+V6-G04,Source-held-out proxy evaluation,BLOCKED,../generative/feasibility_report.md
+V6-G05,Generative/discriminative fusion,BLOCKED,../generative/feasibility_report.md
+V6-S01,Multi-layer LUSR,COMPLETED,../training/layer_probe_results.csv
+V6-S02,Claude data scaling,COMPLETED,../training/data_scaling_results.csv
+V6-S03,Gemini specialist,COMPLETED,../training/gemini_specialist_results.csv

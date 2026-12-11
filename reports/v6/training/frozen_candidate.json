@@ -1,0 +1,21 @@
+{
+  "name": "claude_google",
+  "research_commit": "c07167f1b6e2d16e29fe1beb334cb1bd53ae8fb1",
+  "seed": 117,
+  "mix": 0.3,
+  "layers": [
+    6,
+    12
+  ],
+  "training_rows": 21754,
+  "weights_sha256": "ca35d05a2ea6c9d1d3e78b04ff27699294a568146461e5c45d03425e68b54e05",
+  "training_sha256": "b1ff51cda598e6487bffdf0a50d0496952d1134c69532021a192d866e9b4612f",
+  "class_order": [
+    "claude-fable-5",
+    "claude-opus-4-6",
+    "claude-opus-4-8",
+    "claude-opus-5",
+    "claude-sonnet-5"
+  ],
+  "lockbox_accessed_at_freeze": false
+}

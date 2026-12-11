@@ -1,0 +1,17 @@
+reader,implementation,source_modules,balanced_accuracy,macro_f1,provider_accuracy,top3,log_loss,runtime_seconds,peak_gpu_memory,evaluation_status,reason
+stylegram,character/word n-gram linear ensemble,comp_stack.py,,,,,,,,BLOCKED_NOT_RUN,large artifacts or missing fold-specific training exclusions; no valid reader OOF set
+stylometry_lgb,stylometry LightGBM,comp_stack.py,,,,,,,,BLOCKED_NOT_RUN,large artifacts or missing fold-specific training exclusions; no valid reader OOF set
+ultrabert,UltraBERT-380M,ntl660_readout.py,,,,,,,,BLOCKED_NOT_RUN,large artifacts or missing fold-specific training exclusions; no valid reader OOF set
+q3_8b,Qwen3-8B multi-layer reader,"comp_stack.py, gauss.py",,,,,,,,BLOCKED_NOT_RUN,large artifacts or missing fold-specific training exclusions; no valid reader OOF set
+q25_7b,Qwen2.5-7B reader,comp_stack.py,,,,,,,,BLOCKED_NOT_RUN,large artifacts or missing fold-specific training exclusions; no valid reader OOF set
+q3_4b,Qwen3-4B reader,"comp_stack.py, gauss.py",,,,,,,,BLOCKED_NOT_RUN,large artifacts or missing fold-specific training exclusions; no valid reader OOF set
+glm9b,GLM-4-9B reader,"comp_stack.py, gauss.py",,,,,,,,BLOCKED_NOT_RUN,large artifacts or missing fold-specific training exclusions; no valid reader OOF set
+debv3l,DeBERTa-v3-large encoder reader,"comp_stack.py, gauss.py",,,,,,,,BLOCKED_NOT_RUN,large artifacts or missing fold-specific training exclusions; no valid reader OOF set
+electl,ELECTRA-large encoder reader,comp_stack.py,,,,,,,,BLOCKED_NOT_RUN,large artifacts or missing fold-specific training exclusions; no valid reader OOF set
+desk,DeskLib detector reader,comp_stack.py,,,,,,,,BLOCKED_NOT_RUN,large artifacts or missing fold-specific training exclusions; no valid reader OOF set
+lora24_public,Qwen3-8B public LoRA,"comp_stack.py, adapter.py",,,,,,,,BLOCKED_NOT_RUN,large artifacts or missing fold-specific training exclusions; no valid reader OOF set
+lora24_seed7,Qwen3-8B seed-7 LoRA,"comp_stack.py, adapter.py",,,,,,,,BLOCKED_NOT_RUN,large artifacts or missing fold-specific training exclusions; no valid reader OOF set
+lora24_claude,Qwen3-8B Claude LoRA,"comp_stack.py, adapter.py",,,,,,,,BLOCKED_NOT_RUN,large artifacts or missing fold-specific training exclusions; no valid reader OOF set
+lora20_q25_instyle,Qwen2.5-7B in-style LoRA,"comp_stack.py, adapter.py",,,,,,,,BLOCKED_NOT_RUN,large artifacts or missing fold-specific training exclusions; no valid reader OOF set
+tokattn_q35,Qwen3.5 token-attention head,comp_stack.py,,,,,,,,BLOCKED_NOT_RUN,large artifacts or missing fold-specific training exclusions; no valid reader OOF set
+tokattn_deb,DeBERTa token-attention head,comp_stack.py,,,,,,,,BLOCKED_NOT_RUN,large artifacts or missing fold-specific training exclusions; no valid reader OOF set

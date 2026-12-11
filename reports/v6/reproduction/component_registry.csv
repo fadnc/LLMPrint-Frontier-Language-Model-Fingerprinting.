@@ -1,0 +1,11 @@
+component,source_modules,notebook_cells,implementation,output_or_behavior,independently_reproduced
+S10 reader ensemble,comp_stack.py,cell 32,"Qwen3/Qwen2.5 LoRA readers, pooled encoders, DeBERTa/ELECTRA, OLMo2, UltraBERT, native multi-depth and optional ATLAS",18-label logits; configured weights/gates; optional reader fallback,no
+PB115 GLM likelihood head,"pipe.py, gauss.py",cells 32-33,54- or 61-feature head over GLM-5.3 and Flash token statistics,18-class likelihood probabilities; 40% ranked coverage; alpha 0.50 plus queue ramp,no
+GLM token likelihood runtime,"v1_stage.py, run_pipeline.py, segio.py, features.py",embedded payload in cell 32; cell 33,llama.cpp with GLM-5.3 19 IQ3-XXS segments and Flash six segments,"per-passage token log probability, entropy, rank and paired statistics",no
+Batch calibration,comp_stack.py,cell 32,Sinkhorn adjustment using batch posterior and configured prior blend,batch-dependent probabilities,no
+Sibling residual,pngy_residual.py,cell 36,text-conditioned residual on training passages,log-probability score adjustment,no
+Sibling/typography decision layer,"prefix_decisions.py, quote_masks.py",cells 34-36,"family sibling odds, published masks and train-audited quote masks",conditional log-odds shifts and hard masks,no
+ATLAS reader,atlas_infer.py,cell 15,Qwen3-8B causal reader with adapters and optional likelihood-lite mode,optional 18-label scores; dynamic top-margin/timeout fallback,no
+Native Q8 reader,native_q8.py,cell 16,Qwen3 8B native multi-depth LoRA checkpoints,fold-specific probabilities,no
+GSQ reader,"gsq_infer_model.py, gsq_infer_layers.py, gsq_infer.py",cells 18-22,Qwen3.5-derived GSQ 27B base with layered low-rank adapters,inference logits/features,no
+Output and scheduling,"infer.py, gsq_stage.py, prefix_variant_stage.py","cells 23,25,31","sequential staging, resume/checkpoint and timeout controls",submission output plus intermediate arrays,no

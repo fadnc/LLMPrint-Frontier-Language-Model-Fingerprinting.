@@ -1,5 +1,5 @@
 key,ref,version,status,outputs,code_sha256,retries
-debug,fad1928/llmprint-v2-2-debug,2,"fad1928/llmprint-v2-2-debug/2 has status ""KernelWorkerStatus.COMPLETE""",artifacts/v2_2/kaggle_deploy/outputs/debug-2,,1
+debug,fad1928/llmprint-v2-2-debug,2,"fad1928/llmprint-v2-2-debug/2 has status ""KernelWorkerStatus.COMPLETE""",artifacts/v2_2/kaggle_deploy/outputs/debug-2,,1.0
 A,fad1928/llmprint-v22-a,1,"fad1928/llmprint-v22-a/1 has status ""KernelWorkerStatus.COMPLETE""",artifacts/v2_2/kaggle_deploy/outputs/A-1,189716b154673aa44f1a1044ec9a2037f170967efc492abb377d7972491202b1,
 B,fad1928/llmprint-v22-b-cpu,1,"fad1928/llmprint-v22-b-cpu/1 has status ""KernelWorkerStatus.COMPLETE""",artifacts/v2_2/kaggle_deploy/outputs/B-1,de16ae33ec20d6079dfbc2c85c8709ba71c61436945831ab1b9212abc9abfcd3,
 C,fad1928/llmprint-v22-c-cpu,1,"fad1928/llmprint-v22-c-cpu/1 has status ""KernelWorkerStatus.COMPLETE""",artifacts/v2_2/kaggle_deploy/outputs/C-1,c90e37f305089d11d4780acc63da495dd05f1967e50187cc730dbff9efe7d36a,
@@ -10,3 +10,4 @@ V4diag,fad1928/llmprint-v4-independent-diagnostic,1,"fad1928/llmprint-v4-indepen
 V4,fad1928/llmprint-v4-independent-cpu,1,"fad1928/llmprint-v4-independent-cpu/1 has status ""KernelWorkerStatus.COMPLETE""",artifacts/v2_2/kaggle_deploy/outputs/V4-1,058c4ac1593f39bd7b7a5104f9b90762207f8e9250fe8556a847a5a3153b4dd0,
 V5diag,fad1928/llmprint-v5-pooled-claude-diagnostic,1,"fad1928/llmprint-v5-pooled-claude-diagnostic/1 has status ""KernelWorkerStatus.COMPLETE""",artifacts/v2_2/kaggle_deploy/outputs/V5diag-1,2dd0492fabb99f18e82dedef1bdc4eeebccf60833831c0a863c25e488faec92a,
 V5,fad1928/llmprint-v5-pooled-claude-cpu,1,"fad1928/llmprint-v5-pooled-claude-cpu/1 has status ""KernelWorkerStatus.COMPLETE""",artifacts/v2_2/kaggle_deploy/outputs/V5-1,531f129195ea0b502f37bc36e7b001eeb960afe78c0646bc33c1b2b2332b284f,
+V6PB115diag,fad1928/llmprint-v6-pb115-likelihood-diagnostic,2,KernelWorkerStatus.COMPLETE,artifacts/v6/kaggle_pb115_v2,a588084a954705d231b2ed591babc89d4a0fae8432c50506f79cae1168605206,1.0

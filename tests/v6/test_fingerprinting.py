@@ -6,6 +6,9 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
+from llmprint.constants import MODEL_LABELS
+from llmprint.v6.fingerprinting import correct_google
+
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "scripts"))
 from v6_nested import temperature
 from v6_train import conditional, fixed_budget
@@ -42,3 +45,20 @@ def test_temperature_is_row_normalized_and_order_preserving() -> None:
     np.testing.assert_allclose(q.sum(1), 1.0)
     np.testing.assert_array_equal(q.argmax(1), p.argmax(1))
     np.testing.assert_allclose(temperature(p, 1.0), p)
+
+
+def test_deployment_gemini_head_preserves_uncovered_labels() -> None:
+    base = np.full((2, len(MODEL_LABELS)), 1 / len(MODEL_LABELS))
+    x = np.zeros((2, 1536))
+    x[0, 0] = 1
+    coefficient = np.zeros(768)
+    coefficient[0] = 8
+    weights = {"google_coef": coefficient, "google_intercept": 0}
+    corrected = correct_google(base.copy(), x, weights)
+    pair = [
+        MODEL_LABELS.index(label) for label in ("gemini-3.6-flash", "gemini-3.8-flash")
+    ]
+    unaffected = np.setdiff1d(np.arange(len(MODEL_LABELS)), pair)
+    np.testing.assert_array_equal(corrected[:, unaffected], base[:, unaffected])
+    np.testing.assert_allclose(corrected[:, pair].sum(1), base[:, pair].sum(1))
+    assert corrected[0, pair[1]] > corrected[0, pair[0]]

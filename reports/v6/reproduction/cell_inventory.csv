@@ -1,0 +1,65 @@
+cell,type,role,chars,outputs,first_line
+0,markdown,documentation,1398,0,# Telling sibling LLMs apart: token likelihood beats surface form
+1,markdown,documentation,1366,0,## 1. Introduction
+2,markdown,documentation,3899,0,## 2. Public approaches and notebooks review
+3,markdown,documentation,1436,0,## 3. Hypotheses
+4,markdown,documentation,1932,0,## 4. Implementation
+5,markdown,documentation,6905,0,### 4.1 Parent pipeline (credited): Name That LLM | GLM Queue Ramp + Train-Audited Quote Masks
+6,markdown,documentation,1803,0,#### Name That LLM | GLM Queue Ramp from Alpha 0.50
+7,code,environment and artifact validation,586,0,from pathlib import Path
+8,code,environment and artifact validation,4768,1,'''Check all source mounts before a visible preview can write its submission.'''
+9,code,environment and artifact validation,3606,0,if not FAST_COMMIT:
+10,code,environment and artifact validation,2334,0,if not FAST_COMMIT:
+11,code,environment and artifact validation,9373,0,if not FAST_COMMIT:
+12,code,module implementation,3576,1,%%writefile pngy_residual.py
+13,code,module implementation,3227,1,%%writefile pipe.py
+14,code,module implementation,6270,1,%%writefile gauss.py
+15,code,module implementation,13479,1,%%writefile atlas_infer.py
+16,code,module implementation,13846,1,%%writefile native_q8.py
+17,code,module implementation,6116,1,%%writefile ntl660_readout.py
+18,code,module implementation,10640,1,%%writefile gsq_infer_model.py
+19,code,module implementation,3051,1,%%writefile gsq_infer_layers.py
+20,code,module implementation,3600,1,%%writefile delta_turing.py
+21,code,module implementation,2266,1,%%writefile adapter.py
+22,code,module implementation,7061,1,%%writefile gsq_infer.py
+23,code,module implementation,4458,1,%%writefile gsq_stage.py
+24,code,module implementation,4221,1,%%writefile qwen_groups.py
+25,code,module implementation,33532,1,%%writefile infer.py
+26,code,module implementation,50050,1,%%writefile comp_stack.py
+27,code,code,427,0,if not FAST_COMMIT:
+28,code,code,2752,0,if not FAST_COMMIT:
+29,code,code,660,0,if not FAST_COMMIT:
+30,code,code,799,0,if not FAST_COMMIT:
+31,code,module implementation,18446,1,%%writefile /kaggle/working/prefix_variant_stage.py
+32,code,reader execution and ensemble inference,49757,0,if not FAST_COMMIT:
+33,code,GLM likelihood subprocess and final submission,3960,0,if not FAST_COMMIT:
+34,code,module implementation,952,1,%%writefile prefix_decisions.py
+35,code,module implementation,4931,1,%%writefile quote_masks.py
+36,code,decision refinement and submission writing,9300,0,if not FAST_COMMIT:
+37,code,"preview, mask test and submission validation",677,0,# Verify a real predictions file on Kaggle's visible sample.
+38,code,"preview, mask test and submission validation",1837,1,# Commit-time checks of the quote masks (the scoring rerun applies them in the last stage).
+39,code,"preview, mask test and submission validation",616,1,# Audit the ID order and the artifact that Kaggle scores.
+40,markdown,documentation,5225,0,## 5. Results
+41,markdown,documentation,1761,0,## 6. Error analysis
+42,markdown,documentation,2598,0,"## 7. Explainability: character, token and word level"
+43,markdown,documentation,20,0,## 8. Visualizations
+44,markdown,documentation,117,0,"**Figure 1. Floor replay confusion matrix (row-normalised, OOF). Blocks along the diagonal are the vendor families.**"
+45,code,offline research visualization,80456,1,"# Figure (display only, pre-rendered offline from the prompt-grouped replay; does not touch the submission)"
+46,markdown,documentation,106,0,**Figure 2. D1: same-family hard-pool size per validation fold as a function of the top-2 gap threshold.**
+47,code,offline research visualization,34680,1,"# Figure (display only, pre-rendered offline from the prompt-grouped replay; does not touch the submission)"
+48,markdown,documentation,75,0,**Figure 3. D3: sibling recall with and without the GLM likelihood stage.**
+49,code,offline research visualization,27652,1,"# Figure (display only, pre-rendered offline from the prompt-grouped replay; does not touch the submission)"
+50,markdown,documentation,79,0,"**Figure 4. Section 7: OOF pair accuracy of character, token and word probes.**"
+51,code,offline research visualization,31116,1,"# Figure (display only, pre-rendered offline from the prompt-grouped replay; does not touch the submission)"
+52,markdown,documentation,171,0,"**Figure 5. Attribution strips for one passage of gemini-3.7-flash vs gemini-3.8-flash that the floor replay misassigns (true gemini-3.7-flash, replay gemini-3.8-flash).**"
+53,code,offline research visualization,146400,1,"# Figure (display only, pre-rendered offline from the prompt-grouped replay; does not touch the submission)"
+54,markdown,documentation,155,0,"**Figure 6. Attribution strips for one passage of gpt-5.6-sol vs gpt-5.6-terra that the floor replay misassigns (true gpt-5.6-sol, replay gpt-5.6-terra).**"
+55,code,offline research visualization,130280,1,"# Figure (display only, pre-rendered offline from the prompt-grouped replay; does not touch the submission)"
+56,markdown,documentation,147,0,"**Figure 7. Attribution strips for one passage of glm-5.3 vs glm-5.3-flash that the floor replay misassigns (true glm-5.3-flash, replay glm-5.3).**"
+57,code,offline research visualization,102796,1,"# Figure (display only, pre-rendered offline from the prompt-grouped replay; does not touch the submission)"
+58,markdown,documentation,128,0,"**Figure 8. D5: contribution of each component (floor minus ablated), 95% prompt-bootstrap interval; grey band = ±0.002 noise.**"
+59,code,offline research visualization,32124,1,"# Figure (display only, pre-rendered offline from the prompt-grouped replay; does not touch the submission)"
+60,markdown,documentation,1486,0,## 9. Ablation study
+61,markdown,documentation,818,0,## 10. Conclusion
+62,markdown,documentation,1459,0,## 11. Next steps
+63,markdown,documentation,6657,0,## Credits and sources

@@ -1,0 +1,5 @@
+environment,experiment,rows,features,balanced_accuracy,macro_f1,provider_accuracy,top3,log_loss,brier,ece_10,mix,glm_probability_mass_max_abs_delta,paired_prompt_bootstrap_delta_ci_low,paired_prompt_bootstrap_delta_ci_high
+original,paired_61_glm_conditional,300.0,61.0,0.9466666666666668,0.9466642961909416,,,,,,,,,
+topic,paired_61_glm_conditional,300.0,61.0,0.94,0.9399893314366998,,,,,,,,,
+103,paired_61_glm_conditional,300.0,61.0,0.9433333333333334,0.9433276660999432,,,,,,,,,
+271,paired_61_glm_conditional,300.0,61.0,0.9433333333333334,0.9433276660999432,,,,,,,,,

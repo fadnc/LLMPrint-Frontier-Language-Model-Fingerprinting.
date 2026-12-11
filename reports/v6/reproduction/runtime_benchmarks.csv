@@ -1,0 +1,8 @@
+system,device,rows,mode,inference_or_job_seconds,initialization_seconds,peak_rss_bytes,peak_gpu_allocated_bytes,peak_gpu_reserved_bytes,notes
+local,cuda,3,V6 candidate production inference,11.383,24.518,2496167936,487595520,568328192,first full local rehearsal; independent-passage invariance max diff 0.000354
+local,cuda,100,V6 candidate production inference,7.624,24.518,,,,warm-cache wall time; measured same run
+local,cuda,1000,V6 candidate production inference,153.522,24.518,,,,measured wall time; stage logs retained in artifacts/v6_confirm_cuda.log
+local,cuda,4000,V6 candidate production inference,223.786,24.518,2496167936,487595520,568328192,read-only test passages; IDs synthetic
+local,cuda,6000,V6 candidate production inference,220.036,24.518,2496167936,487472640,568328192,read-only test passages; IDs synthetic
+local,cpu,3,V6 candidate production inference,11.723,27.133,2045702144,,,CUDA_VISIBLE_DEVICES=-1; labels match CUDA; max probability diff 0.0003982
+Kaggle,cpu,2699,PB115 five-fold grouped CV,33.656,0,,,"private diagnostic v2; Python 3.13.18, scikit-learn 1.6.1; no competition test inference"

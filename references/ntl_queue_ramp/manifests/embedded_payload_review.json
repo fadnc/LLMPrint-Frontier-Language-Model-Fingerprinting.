@@ -1,0 +1,42 @@
+{
+  "compressed_bytes": 26304,
+  "uncompressed_bytes": 81920,
+  "archive_members": [
+    {
+      "name": "run_pipeline.py",
+      "size": 23154,
+      "sha256": "a00d3f9978f360ab87ecaec055b5ebfff17b1b01a4fad2c10ab0fc3da07da1ce",
+      "parsed_python_only": true,
+      "executed": false
+    },
+    {
+      "name": "segio.py",
+      "size": 1998,
+      "sha256": "a3ed5a0e7557a8dad1a1af343f502cc306293b5393fb36f62e13c7f654c8e7d2",
+      "parsed_python_only": true,
+      "executed": false
+    },
+    {
+      "name": "features.py",
+      "size": 1744,
+      "sha256": "e22615ef548eab2bbc8fc8276d3e2fb5e7bf88331fe06322cc11a3df4896641f",
+      "parsed_python_only": true,
+      "executed": false
+    },
+    {
+      "name": "v1_stage.py",
+      "size": 15419,
+      "sha256": "d88b0834a751770a2c250151b683701309cc66316a1b8af396e5c33e8eed5fff",
+      "parsed_python_only": true,
+      "executed": false
+    },
+    {
+      "name": "ll_model.json",
+      "size": 25427,
+      "sha256": "655cc452b8ef217ec0100245747bfe484698c010158ed532542ae654455ec0a5",
+      "parsed_python_only": false,
+      "executed": false
+    }
+  ],
+  "executed": false
+}

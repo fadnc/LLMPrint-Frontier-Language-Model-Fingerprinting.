@@ -1,0 +1,2 @@
+device,rows,inference_seconds,init_seconds
+cuda,3,8.983165599987842,31.6267137999821

@@ -1,0 +1,27 @@
+{
+  "dataset": "lumibee/ntl-prefixb-full-115",
+  "dataset_license": "CC0-1.0 per Kaggle metadata",
+  "feature_files_sha256": {
+    "flash_features.csv": "35c2b383fb45d4797091d401f7e9d951051d68dbed8cb8eb6fd2c66ee5394f36",
+    "glm53_features.csv": "882b695788b06fdd5717bcab1cce663ea26628cecc6dcca237c3255f92a9817b",
+    "paired_token_features.parquet": "55860b37a488c5a94533524973666b25b2474df1649a86ba11f1c62f1d61210a",
+    "spec.json": "8b9513abdd1c07497a7a11daa3fbaa0c551bf22f120b51a974e8129124521488"
+  },
+  "rows": 2699,
+  "paired_features": 61,
+  "id_alignment": "exact row-by-row alignment verified",
+  "folds": "archived original, topic-held-out, seed 103 and seed 271 grouped partitions",
+  "preprocessing": "StandardScaler fit on each training fold only",
+  "classifier": "balanced LogisticRegression C=0.1",
+  "labels_used": "official training labels only",
+  "lockbox_used": false,
+  "base_probabilities": "V5 aligned OOF probabilities",
+  "blend_grid": [
+    0.0,
+    0.1,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ]
+}

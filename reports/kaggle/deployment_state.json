@@ -272,6 +272,36 @@
       "outputs": "artifacts/v2_2/kaggle_deploy/outputs/V5-1",
       "checked_at": "2026-12-10T18:42:40.645281+00:00",
       "release_name": "LLMPrint V5 pooled neural Claude specialist"
+    },
+    "V6PB115diag": {
+      "ref": "fad1928/llmprint-v6-pb115-likelihood-diagnostic",
+      "url": "https://www.kaggle.com/code/fad1928/llmprint-v6-pb115-likelihood-diagnostic",
+      "version": 2,
+      "status": "KernelWorkerStatus.COMPLETE",
+      "visibility": "private",
+      "accelerator": "CPU",
+      "internet": false,
+      "datasets": [
+        "name-that-llm",
+        "lumibee/ntl-prefixb-full-115"
+      ],
+      "diagnostic_only": true,
+      "version_1_error": "Expected PB115 at /kaggle/input/ntl-prefixb-full-115; corrected to owner-qualified mount path.",
+      "result": {
+        "diagnostic": "PB115 grouped-CV feature reproduction; not a competition submission",
+        "rows": 2699,
+        "feature_count": 61,
+        "classes": 18,
+        "prompt_groups": 150,
+        "folds": 5,
+        "fold_seed": 571,
+        "full_18_class_ba": 0.21785483470047226,
+        "glm_pair_conditional_ba": 0.95,
+        "runtime_python": "3.13.18",
+        "runtime_scikit_learn": "1.6.1",
+        "paired_feature_sha256": "55860b37a488c5a94533524973666b25b2474df1649a86ba11f1c62f1d61210a",
+        "fold_group_overlap": 0
+      }
     }
   },
   "submissions": {

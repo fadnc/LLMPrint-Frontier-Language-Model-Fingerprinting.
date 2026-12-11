@@ -52,5 +52,17 @@
     "cpu_gpu_label_agreement": 3
   },
   "v5_notebook_cpu_gpu_labels": 3,
-  "official_sha256": "40a22ce8d88c5f46feb4637a099db815bef5f713ffe53e89dbe1b7b21de77707"
+  "official_sha256": "40a22ce8d88c5f46feb4637a099db815bef5f713ffe53e89dbe1b7b21de77707",
+  "selection": {
+    "evaluated_arms": 98,
+    "metric_passes": [
+      "claude_google",
+      "nested_mixture_blend",
+      "nested_stack_blend",
+      "proj_matched_ce_projection_blend",
+      "factor_D",
+      "google_official_6"
+    ],
+    "source": "candidate_ranking.csv"
+  }
 }

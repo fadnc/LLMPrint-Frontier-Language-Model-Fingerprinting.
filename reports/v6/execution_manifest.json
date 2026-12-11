@@ -1,0 +1,162 @@
+{
+  "generated_utc": "2026-12-11T10:37:36.378149+00:00",
+  "reference_notebook": {
+    "path": "ntl-0730-queue-ramp.ipynb",
+    "sha256": "5459295c87b43b8d4b11e586bb08b70e7c1e5d112c2608ddece410ac43d02e1e",
+    "cells": 64,
+    "extracted_modules": 18,
+    "reported_public_score_range": [
+      0.729,
+      0.73
+    ],
+    "reported_scores_verified": false
+  },
+  "pb115": {
+    "dataset": "lumibee/ntl-prefixb-full-115",
+    "dataset_license": "CC0-1.0 per Kaggle metadata",
+    "feature_files_sha256": {
+      "flash_features.csv": "35c2b383fb45d4797091d401f7e9d951051d68dbed8cb8eb6fd2c66ee5394f36",
+      "glm53_features.csv": "882b695788b06fdd5717bcab1cce663ea26628cecc6dcca237c3255f92a9817b",
+      "paired_token_features.parquet": "55860b37a488c5a94533524973666b25b2474df1649a86ba11f1c62f1d61210a",
+      "spec.json": "8b9513abdd1c07497a7a11daa3fbaa0c551bf22f120b51a974e8129124521488"
+    },
+    "rows": 2699,
+    "paired_features": 61,
+    "id_alignment": "exact row-by-row alignment verified",
+    "folds": "archived original, topic-held-out, seed 103 and seed 271 grouped partitions",
+    "preprocessing": "StandardScaler fit on each training fold only",
+    "classifier": "balanced LogisticRegression C=0.1",
+    "labels_used": "official training labels only",
+    "lockbox_used": false,
+    "base_probabilities": "V5 aligned OOF probabilities",
+    "blend_grid": [
+      0.0,
+      0.1,
+      0.25,
+      0.5,
+      0.75,
+      1.0
+    ]
+  },
+  "v5_release": {
+    "class_order": [
+      "gpt-5.5",
+      "gpt-5.6-luna",
+      "gpt-5.6-sol",
+      "gpt-5.6-terra",
+      "gpt-6-astra",
+      "gemini-3.1-pro-preview",
+      "gemini-3.6-flash",
+      "gemini-3.7-flash",
+      "gemini-3.8-flash",
+      "claude-fable-5",
+      "claude-opus-4-6",
+      "claude-opus-4-8",
+      "claude-opus-5",
+      "claude-sonnet-5",
+      "qwen3.8-max",
+      "glm-5.3",
+      "glm-5.3-flash",
+      "kimi-k3"
+    ],
+    "v5_manifest": "79eda3968d3385a2e342d77da569d45f64535f2786e75130e2ee18af8bbaab44",
+    "other_release_pins": {
+      "lexical": {
+        "manifest_sha256": "459353fb28d51d80f2142687468e52f744ba692a87480fe3a3e7b7f06d7ff570",
+        "files_checked": 42
+      },
+      "neural": {
+        "manifest_sha256": "bcf50f06f27090838544b3d7c555321136b2361d188ad33ba49c099f7b0b5702",
+        "files_checked": 14
+      },
+      "v4head": {
+        "manifest_sha256": "e294fc0a35a3578f16b2b8630c0a7a76a58feda4c60c6f01ada44e536af25d41",
+        "files_checked": 11
+      },
+      "claudehead": {
+        "manifest_sha256": "a3289a050424982c0a6b7fbcd5335ee0c2fae851b34cf668d58eca196c360833",
+        "files_checked": 2
+      }
+    },
+    "v5_rows_recovered_in_v6": 4435,
+    "v5_external_rows": 5000,
+    "prior_evaluation_overlap": {
+      "text": 0,
+      "prompt": 0
+    },
+    "lock_labels_read": false,
+    "verified_input_parquets": 9,
+    "v5_existing_invariance": {
+      "rows": 3,
+      "max_absolute_probability_change": 2.0920522614265025e-07,
+      "cpu_gpu_label_agreement": 3
+    },
+    "v5_notebook_cpu_gpu_labels": 3,
+    "official_sha256": "40a22ce8d88c5f46feb4637a099db815bef5f713ffe53e89dbe1b7b21de77707",
+    "selection": {
+      "evaluated_arms": 98,
+      "metric_passes": [
+        "claude_google",
+        "nested_mixture_blend",
+        "nested_stack_blend",
+        "proj_matched_ce_projection_blend",
+        "factor_D",
+        "google_official_6"
+      ],
+      "source": "candidate_ranking.csv"
+    }
+  },
+  "external_confirmation": {
+    "rows": 300,
+    "class_coverage": {
+      "claude-opus-5": 60,
+      "claude-sonnet-5": 60,
+      "claude-opus-4-8": 60,
+      "claude-fable-5": 60,
+      "claude-opus-4-6": 60
+    },
+    "prompt_ancestries": 60,
+    "conditional_v6_ba": 0.55,
+    "conditional_v5_ba": 0.4866666666666667,
+    "conditional_v6_f1": 0.5391032497602829,
+    "paired_ci": [
+      0.02,
+      0.10666666666666666
+    ],
+    "predictions": "five-class conditional"
+  },
+  "external_confirmation_protocol": {
+    "labels_read_before_candidate_freeze": false,
+    "labels_read_for_one_time_frozen_candidate_confirmation": true,
+    "further_tuning_allowed_on_cohort": false
+  },
+  "git": {
+    "branch": "research/v6-public-reproduction",
+    "base_checkpoint": "c07167f",
+    "remote_push_performed": false
+  },
+  "kaggle_identity": "fad1928 verified by kaggle kernels list --mine",
+  "kaggle_submission_quota_remaining_at_check": 4,
+  "new_submissions": 0,
+  "private_diagnostic": {
+    "ref": "fad1928/llmprint-v6-pb115-likelihood-diagnostic",
+    "version": 2,
+    "status": "COMPLETE",
+    "url": "https://www.kaggle.com/code/fad1928/llmprint-v6-pb115-likelihood-diagnostic",
+    "result": {
+      "diagnostic": "PB115 grouped-CV feature reproduction; not a competition submission",
+      "rows": 2699,
+      "feature_count": 61,
+      "classes": 18,
+      "prompt_groups": 150,
+      "folds": 5,
+      "fold_seed": 571,
+      "full_18_class_ba": 0.21785483470047226,
+      "glm_pair_conditional_ba": 0.95,
+      "runtime_python": "3.13.18",
+      "runtime_scikit_learn": "1.6.1",
+      "paired_feature_sha256": "55860b37a488c5a94533524973666b25b2474df1649a86ba11f1c62f1d61210a",
+      "fold_group_overlap": 0
+    }
+  }
+}

@@ -1,0 +1,12 @@
+experiment_id,description,status,report
+V6-E00,V5 reproduction,executed,baseline_metrics.csv
+V6-E01,Claude scaling,executed,data_scaling_results.csv
+V6-E02,Claude sampling,executed,source_balancing_results.csv
+V6-E03,Frozen LUSR,executed,layer_probe_results.csv
+V6-E04,Layer fusion,executed,layer_fusion_results.csv
+V6-E05,Claude factorial,executed,claude_specialist_results.csv
+V6-E06,Gemini specialist,executed,gemini_specialist_results.csv
+V6-E07,Representation adaptation,executed,adaptation_results.csv
+V6-E08,Provider correction,executed,provider_correction_results.csv
+V6-E09,Robust candidate selection,executed,candidate_ranking.csv
+V6-E10,Frozen candidate confirmation,pending,frozen_external_evaluation.json
