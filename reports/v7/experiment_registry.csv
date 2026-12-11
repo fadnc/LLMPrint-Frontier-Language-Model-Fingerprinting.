@@ -5,4 +5,4 @@ V7-R01a,UltraBERT checkpoint-by-fold matrix,QUEUED,fad1928/llmprint-v7-ultrabert
 V7-R02,blend public reader with V6,NOT_STARTED,,requires aligned validated OOF predictions
 V7-R03,additional public readers,NOT_STARTED,,eligibility/runtime screening first
 V7-R04,GLM likelihood raw extraction,BLOCKED,,artifact provenance unresolved
-V7-R05,Kaggle competition submission,NOT_STARTED,,retain V6 until evidence qualifies
+V7-R05,Kaggle competition submission,COMPLETED,59701815,UltraBERT scored 0.393; below V6 0.419; do not promote

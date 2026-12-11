@@ -2,7 +2,7 @@
 
 ## Verified baseline
 
-Kaggle submissions confirm V6 submission `59699955`, notebook `fad1928/llmprint-v6-multilayer-claude-cpu` version 1, completed at public balanced accuracy **0.419**. V5 submission `59683300` scored **0.409**. V6 release payload manifest SHA-256 is `ca1acec3bdae61a059bc259ae20e1ecd20480135a790e05ecdea61b4f78a76a9`. V6 remains champion while the V7 candidate is scored.
+Kaggle submissions confirm V6 submission `59699955`, notebook `fad1928/llmprint-v6-multilayer-claude-cpu` version 1, completed at public balanced accuracy **0.419**. V5 submission `59683300` scored **0.409**. V6 release payload manifest SHA-256 is `ca1acec3bdae61a059bc259ae20e1ecd20480135a790e05ecdea61b4f78a76a9`. V6 remains champion.
 
 ## First large reader: UltraBERT-380M
 
@@ -18,15 +18,17 @@ That result is not accepted as valid OOF evidence. It is sharply inconsistent wi
 
 A follow-up private GPU diagnostic is queued to score each of the five checkpoints against all five reconstructed validation folds. This will test whether the uploaded fold directories are permuted or appear to include rows assigned to their purported holdout.
 
+The 0.393 public result is a direct warning against interpreting the provisional 0.897 local calculation as generalization. The latter remains invalid for model selection until checkpoint fold exclusions are reconciled.
+
 ## Kaggle candidate
 
-The clean production notebook `fad1928/llmprint-v7-ultrabert-neural` version 1 completed its ordinary private GPU execution. A code competition submission was created using the supported Kaggle mechanism: submission **59701815**, description “LLMPrint V7 candidate A: public UltraBERT-380M five-fold GPU reader”. It is pending scoring. No score is claimed yet.
+The clean production notebook `fad1928/llmprint-v7-ultrabert-neural` version 1 completed its ordinary private GPU execution. Code submission **59701815** completed with public score **0.393**, 0.026 below V6. UltraBERT is not promoted. Kaggle reported one submission remaining today after this result.
 
 The competition overview permits freely and publicly available external data, including pretrained models, with internet disabled during notebook execution; the notebook meets those conditions. The dataset and base model declare Apache-2.0. See the linked rule and model sources in `research/v7/public_model_review.md`.
 
 ## Decisions and next work
 
-- Keep V6 at 0.419 as champion until submission 59701815 returns a definitive score.
+- Keep V6 at 0.419 as champion; UltraBERT scored 0.393.
 - Investigate the checkpoint/OOF discrepancy by comparing public checkpoint fold lineage and, if needed, evaluating each checkpoint against every reconstructed fold. Do not use the 0.897 as a promotion signal.
 - Do not blend UltraBERT with V6 until OOF lineage is resolved or independent evaluation is available.
 - Continue artifact audits for smaller eligible readers. GLM likelihood weights remain blocked by unresolved mirror provenance and licensing.

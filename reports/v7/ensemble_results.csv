@@ -1,3 +1,4 @@
 candidate,components,validation_type,balanced_accuracy,macro_f1,paired_ci_low,paired_ci_high,status
 V6 champion,LLMPrint V6,public competition score,0.419,,,,VERIFIED
+V7 UltraBERT,UltraBERT-380M five-fold,public competition score,0.393,,,,COMPLETED_NOT_PROMOTED
 V7 first hybrid,UltraBERT-380M + V6,valid aligned OOF required,,,,,NOT_STARTED
