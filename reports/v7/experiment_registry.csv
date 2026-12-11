@@ -1,6 +1,7 @@
 experiment_id,description,status,artifact,notes
 V7-R00,verify V6 champion,COMPLETED,59699955,public BA 0.419
 V7-R01,UltraBERT-380M fold-aligned GPU diagnostic,COMPLETED_WITH_DISCREPANCY,pjmathematician/ultrabert-380m-ntl,diagnostic reports 0.897 reconstructed grouped metric; checkpoint lineage unresolved due mismatch with publisher OOF 0.408
+V7-R01a,UltraBERT checkpoint-by-fold matrix,QUEUED,fad1928/llmprint-v7-ultrabert-fold-lineage-diagnostic,tests whether released folds align with the reconstructed GroupKFold validation folds
 V7-R02,blend public reader with V6,NOT_STARTED,,requires aligned validated OOF predictions
 V7-R03,additional public readers,NOT_STARTED,,eligibility/runtime screening first
 V7-R04,GLM likelihood raw extraction,BLOCKED,,artifact provenance unresolved

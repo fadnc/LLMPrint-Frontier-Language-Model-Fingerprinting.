@@ -50,6 +50,14 @@
     "competition_submission_id": "59701815",
     "competition_status": "PENDING"
   },
+  "fold_lineage_diagnostic": {
+    "notebook": "fad1928/llmprint-v7-ultrabert-fold-lineage-diagnostic",
+    "version": 1,
+    "status": "QUEUED",
+    "accelerator": "Tesla T4",
+    "internet": false,
+    "purpose": "score every released fold checkpoint against every reconstructed prompt-group fold"
+  },
   "notes": [
     "V6 remains production champion until a better actual Kaggle score is verified.",
     "The UltraBERT OOF result is not accepted as valid because it conflicts sharply with the publisher-reported 0.408 and checkpoint exclusion is not independently verified.",

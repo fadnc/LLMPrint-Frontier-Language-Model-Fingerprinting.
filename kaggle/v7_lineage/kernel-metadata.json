@@ -1,0 +1,17 @@
+{
+  "id": "fad1928/llmprint-v7-ultrabert-fold-lineage-diagnostic",
+  "title": "LLMPrint V7 UltraBERT Fold Lineage Diagnostic",
+  "code_file": "debug_v7_fold_lineage.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": false,
+  "dataset_sources": [
+    "pjmathematician/ultrabert-380m-ntl"
+  ],
+  "competition_sources": [
+    "name-that-llm"
+  ],
+  "kernel_sources": []
+}

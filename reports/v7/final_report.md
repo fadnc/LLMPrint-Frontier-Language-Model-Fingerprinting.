@@ -16,6 +16,8 @@ The diagnostic reconstructed the public training notebook's `GroupKFold(5)` on a
 
 That result is not accepted as valid OOF evidence. It is sharply inconsistent with the publisher's stated OOF balanced accuracy of 0.408 and fold scores around 0.36–0.45. The dataset card also mentions external training data, while the inspected public training notebook reads official `train.csv`. Checkpoint training exclusions, source revisions and artifact lineage are therefore unresolved. The calculated 0.897 is reported as a forensic anomaly, not as a qualified validation score; no fusion selection used it.
 
+A follow-up private GPU diagnostic is queued to score each of the five checkpoints against all five reconstructed validation folds. This will test whether the uploaded fold directories are permuted or appear to include rows assigned to their purported holdout.
+
 ## Kaggle candidate
 
 The clean production notebook `fad1928/llmprint-v7-ultrabert-neural` version 1 completed its ordinary private GPU execution. A code competition submission was created using the supported Kaggle mechanism: submission **59701815**, description “LLMPrint V7 candidate A: public UltraBERT-380M five-fold GPU reader”. It is pending scoring. No score is claimed yet.
