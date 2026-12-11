@@ -21,3 +21,16 @@
 ## 2026-12-11 — Higher-potential public two-stage reader identified
 
 The public two-stage Qwen3-8B/14B LoRA notebook reports 0.592 public score and declares a CC BY-SA 4.0 dataset with attributable source datasets. Its attached base model sources are version-pinned official Qwen3 Apache-2.0 models. The released checkpoints train on the complete official training set, so they are competition-inference candidates but not valid local OOF models. A private path-explicit GPU reproduction is being prepared; its author-reported scores remain unverified.
+
+
+## 2026-12-11 ? Qwen3 full-scale rehearsal and submission
+
+**Observation:** Kaggle diagnostic versions processed 100, 1,000, and 4,000 label-free passages. The 4,000-row run completed on two Tesla T4 GPUs in 1,329.59 s. Peak RSS was 22.69 GB. The 8B stage took 369.76 s and reserved 15.41 GB of 15.64 GB on one T4; the sharded 14B stage took 696.03 s. Synthetic output IDs were unique, and `id, model` schema/labels validated. This is a scalability rehearsal, not an accuracy evaluation.
+
+**Caveat:** 8B GPU memory headroom is narrow. The rehearsal's passages came from official train text and the attached public pool with labels removed from the inference frame; it does not establish hidden-distribution accuracy.
+
+**Action:** Submitted the Qwen3 two-reader production notebook, version 5, through Kaggle code submission. Submission `59707527` is pending hidden scoring. V6 remains the production champion at 0.419 until a higher score is returned.
+
+## 2026-12-11 ? Sibling Odds notebook audited
+
+Inspected the local `name-that-llm-sibling-odds.ipynb` and pulled the latest public source into `base_scratch/sibling_odds_latest/`. The local saved run takes FAST_COMMIT and writes placeholder labels for the 3-row visible sample; it is not the reported scored execution. The useful lead is the complete six-reader + native/27B Qwen + selective real GLM-5.3 likelihood system. The sibling log-odds rule is only a guarded within-family correction. Its artifact tree is large and GLM source/license provenance remains a deployment gate. See `research/v7/sibling_odds_review.md`.

@@ -3,3 +3,4 @@ V5,fad1928/llmprint-v5-pooled-claude-cpu,1,59683300,0.409,COMPLETE
 V6,fad1928/llmprint-v6-multilayer-claude-cpu,1,59699955,0.419,COMPLETE
 V7 UltraBERT diagnostic,fad1928/llmprint-v7-ultrabert-gpu-diagnostic,1,,,COMPLETE diagnostic only; not submitted
 V7 UltraBERT candidate,fad1928/llmprint-v7-ultrabert-neural,1,59701815,0.393,COMPLETE
+V7 Qwen3 two-reader,fad1928/llmprint-v7-two-stage-qwen3-lora,5,59707527,,PENDING; 4000-row Kaggle diagnostic passed

@@ -1,3 +1,6 @@
 stage,accelerator,batch_size,max_length,load_seconds,predict_seconds,peak_rss_bytes,peak_gpu_allocated_bytes,peak_gpu_reserved_bytes,status
 UltraBERT fold OOF,Tesla T4,8,512,136.08,37.19,1532080128,1519795200,1528823808,COMPLETE
 UltraBERT visible test x5,Tesla T4,8,512,3.39,0.20,1548419072,1519795200,1526726656,COMPLETE
+Qwen3 8B+14B synthetic 100 rows,2x Tesla T4,16/8,checkpoint configured,included in stage,87.36,22230786048,12562460672;12065605632+9309679616,13455327232;12436111360+9330229248,COMPLETE; runtime-only; synthetic ids; no accuracy
+Qwen3 8B+14B synthetic 1000 rows,2x Tesla T4,16/8,checkpoint configured,included in stage,286.60,22245453824,12978977792;12374471168+9309679616,14839447552;13180600320+9428795392,COMPLETE; runtime-only; label-free inference frame
+Qwen3 8B+14B synthetic 4000 rows,2x Tesla T4,16/8,checkpoint configured,included in stage,1065.79,22687825920,13357343744;12489884672+9412143104,15414067200;12958302208+9615441920,COMPLETE; 1330s end-to-end; synthetic id/text; no accuracy

@@ -1,3 +1,5 @@
 reader,accelerator,gpu_memory_total_bytes,checkpoint_bytes,load_seconds,prediction_rows,prediction_seconds,peak_process_rss_bytes,peak_gpu_allocated_bytes,peak_gpu_reserved_bytes,measurement_scope
 UltraBERT-380M,Tesla T4,15636037632,755137636 per fold,6.674,3 visible test rows x 5 folds,1.721,1483112448,783196160,796917760,ordinary Kaggle notebook preview; not full hidden scale
 UltraBERT-380M,Tesla T4,15636037632,755137636 per fold,136.081,2699 held-out OOF rows across five folds,37.186,1548419072,1519795200,1528823808,diagnostic; checkpoint lineage unresolved
+Qwen3-8B early-layer LoRA,2x Tesla T4,15636037632 each,attached public model + pinned adapter,included in stage,4000 label-free passages,369.756,22327414784,13357343744,15414067200,Kaggle scalability rehearsal; actual inference; no accuracy evaluation
+"Qwen3-14B early-layer LoRA, sharded",2x Tesla T4,15636037632 each,attached public model + pinned adapter,included in stage,4000 label-free passages,696.033,22687825920,12489884672;9412143104,12958302208;9615441920,Kaggle scalability rehearsal; actual inference; no accuracy evaluation

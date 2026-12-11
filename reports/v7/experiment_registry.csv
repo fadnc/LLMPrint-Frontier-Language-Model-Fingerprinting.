@@ -2,7 +2,7 @@ experiment_id,description,status,artifact,notes
 V7-R00,verify V6 champion,COMPLETED,59699955,public BA 0.419
 V7-R01,UltraBERT-380M fold-aligned GPU diagnostic,COMPLETED_WITH_DISCREPANCY,pjmathematician/ultrabert-380m-ntl,diagnostic reports 0.897 reconstructed grouped metric; checkpoint lineage unresolved due mismatch with publisher OOF 0.408
 V7-R01a,UltraBERT checkpoint-by-fold matrix,COMPLETED,fad1928/llmprint-v7-ultrabert-fold-lineage-diagnostic,all checkpoints score 0.724-0.976 on every fold; artifacts are not valid held-fold OOF checkpoints
-V7-R06,two-stage Qwen3 public LoRA reproduction,VISIBLE_PREVIEW_COMPLETE_SCALE_DIAGNOSTIC_QUEUED,fad1928/llmprint-v7-two-stage-qwen3-lora/v5,"Offline two-reader preview completed on 2x T4, 3 visible rows, 295.64s total; v4 NameError fixed; no valid OOF; 100-row runtime diagnostic queued; not submitted"
+V7-R06,two-stage Qwen3 public LoRA reproduction,SUBMITTED_PENDING_SCORE,fad1928/llmprint-v7-two-stage-qwen3-lora/v5; submission 59707527,"100/1000/4000 row Kaggle scalability diagnostics complete; 4000 in 1329.6s, peak RSS 22.69GB, 8B peak reserved 15.41/15.64GB; valid schema; competition score pending"
 V7-R02,blend public reader with V6,NOT_STARTED,,requires aligned validated OOF predictions
 V7-R03,additional public readers,NOT_STARTED,,eligibility/runtime screening first
 V7-R04,GLM likelihood raw extraction,BLOCKED,,artifact provenance unresolved
