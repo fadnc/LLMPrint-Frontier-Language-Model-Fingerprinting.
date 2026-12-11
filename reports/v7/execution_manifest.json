@@ -1,0 +1,58 @@
+{
+  "branch": "research/v7-large-neural-ensemble",
+  "base_commit": "c6a85c0",
+  "baseline": {
+    "variant": "V6",
+    "submission_id": "59699955",
+    "notebook": "fad1928/llmprint-v6-multilayer-claude-cpu",
+    "notebook_version": 1,
+    "public_score": 0.419,
+    "release_manifest_sha256": "ca1acec3bdae61a059bc259ae20e1ecd20480135a790e05ecdea61b4f78a76a9"
+  },
+  "ultrabert_diagnostic": {
+    "notebook": "fad1928/llmprint-v7-ultrabert-gpu-diagnostic",
+    "version": 1,
+    "status": "COMPLETE",
+    "accelerator": "Tesla T4",
+    "internet": false,
+    "test_rows": 3,
+    "elapsed_kernel_seconds": 224.2,
+    "reported_oof_balanced_accuracy": 0.896992,
+    "reported_oof_macro_f1": 0.896658,
+    "oof_status": "UNTRUSTED_PENDING_CHECKPOINT_LINEAGE_RESOLUTION",
+    "max_rss_bytes": 1548419072,
+    "max_gpu_reserved_bytes": 1528823808,
+    "output_schema": ["id", "model"]
+  },
+  "ultrabert_production_candidate": {
+    "notebook": "fad1928/llmprint-v7-ultrabert-neural",
+    "version": 1,
+    "status": "COMPLETE",
+    "accelerator": "Tesla T4",
+    "internet": false,
+    "dataset": "pjmathematician/ultrabert-380m-ntl",
+    "dataset_version": "attached current version at run time",
+    "notebook_sha256": "eee6aed948f86e9ccfb0fc7a0dc7158bef4e78c43b20fe4a7aeb1781aeb74e71",
+    "metadata_sha256": "fcbc273917480ed0ba62e2e707131df13bf27f82fb95b6401cf149e74e2d33fc",
+    "checkpoint_sha256": {
+      "fold0": "d2e10bac853aa0ba1229d3ba468eb5d6615ed30f824133b7a28e9b5d5228b3c6",
+      "fold1": "8f88b29e4f98c5c1556a6da5958aebc3e3d6dd2f9bd382d98ddf8d59f0959009",
+      "fold2": "d8fc6529105893bc601ef3075f9d4c197001a1f71504e9951c2ee9f8db381ff2",
+      "fold3": "91435b5efc25d632324fdc14fa2ecc7ef3e0ae2f288a6de4f476821ea2701462",
+      "fold4": "62313e5d7bb9a431b658fce2e17122caf001d1a431193b4004dd6173a9e6b7ed"
+    },
+    "preview_rows": 3,
+    "stage_load_seconds": 6.674,
+    "stage_prediction_seconds": 1.721,
+    "max_rss_bytes": 1483112448,
+    "max_gpu_reserved_bytes": 796917760,
+    "submission_schema": ["id", "model"],
+    "competition_submission_id": "59701815",
+    "competition_status": "PENDING"
+  },
+  "notes": [
+    "V6 remains production champion until a better actual Kaggle score is verified.",
+    "The UltraBERT OOF result is not accepted as valid because it conflicts sharply with the publisher-reported 0.408 and checkpoint exclusion is not independently verified.",
+    "Do not treat the three visible test rows as full-scale validation."
+  ]
+}

@@ -1,0 +1,4 @@
+artifact_id,source,declared_license,files_or_size,provenance_status,eligibility_status,notes
+UltraBERT-380M five-fold,https://www.kaggle.com/datasets/pjmathematician/ultrabert-380m-ntl,Apache-2.0,5 checkpoints x 755137636 bytes; custom code/tokenizers/configs per fold,public training notebook inspected; metadata wording conflicts,competition inference candidate; runtime running,fold accuracy claims are publisher-reported until this run
+LLMPrint V6 release,local artifacts/v6/release/manifest.json,internal pinned artifacts,see manifest,verified local manifest,production champion,submission 59699955 score 0.419
+GLM IQ3-XXS mirrors,jinghengwu/ntl-glm53-iq3xxs-segs-a+b and ntl-flash-iq3xxs-segs,unknown,395.70 GB combined,not verified,BLOCKED,license/source provenance unresolved

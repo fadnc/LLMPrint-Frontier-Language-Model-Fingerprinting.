@@ -1,0 +1,11 @@
+diagnostic:
+  id: fad1928/llmprint-v7-ultrabert-gpu-diagnostic
+  private: true
+  internet: false
+  accelerator: NvidiaTeslaT4
+  competition: name-that-llm
+  datasets:
+    - pjmathematician/ultrabert-380m-ntl
+production_gate:
+  keep_v6_champion_until_better_verified_public_score: true
+  max_initial_submissions: 2

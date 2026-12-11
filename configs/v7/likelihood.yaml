@@ -1,0 +1,6 @@
+glm_segments:
+  status: blocked_pending_provenance
+  datasets:
+    - jinghengwu/ntl-glm53-iq3xxs-segs-a
+    - jinghengwu/ntl-glm53-iq3xxs-segs-b
+    - jinghengwu/ntl-flash-iq3xxs-segs

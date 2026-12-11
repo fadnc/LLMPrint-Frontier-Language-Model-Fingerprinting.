@@ -1,0 +1,5 @@
+release,notebook,version,submission_id,public_score,status
+V5,fad1928/llmprint-v5-pooled-claude-cpu,1,59683300,0.409,COMPLETE
+V6,fad1928/llmprint-v6-multilayer-claude-cpu,1,59699955,0.419,COMPLETE
+V7 UltraBERT diagnostic,fad1928/llmprint-v7-ultrabert-gpu-diagnostic,1,,,COMPLETE diagnostic only; not submitted
+V7 UltraBERT candidate,fad1928/llmprint-v7-ultrabert-neural,1,,,PENDING kernel execution before code submission

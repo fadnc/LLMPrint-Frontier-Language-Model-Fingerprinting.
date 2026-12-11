@@ -1,0 +1,3 @@
+reader,accelerator,gpu_memory_total_bytes,checkpoint_bytes,load_seconds,prediction_rows,prediction_seconds,peak_process_rss_bytes,peak_gpu_allocated_bytes,peak_gpu_reserved_bytes,measurement_scope
+UltraBERT-380M,Tesla T4,15636037632,755137636 per fold,6.674,3 visible test rows x 5 folds,1.721,1483112448,783196160,796917760,ordinary Kaggle notebook preview; not full hidden scale
+UltraBERT-380M,Tesla T4,15636037632,755137636 per fold,136.081,2699 held-out OOF rows across five folds,37.186,1548419072,1519795200,1528823808,diagnostic; checkpoint lineage unresolved

@@ -1,0 +1,4 @@
+component,competition_inference,redistribution,unbiased_local_evaluation,training_provenance,runtime,decision
+UltraBERT-380M five-fold,public Kaggle dataset declared Apache-2.0; check source terms,not required for direct Kaggle attachment,possible if split reconstruction and source rows match,public training notebook shows official train.csv and GroupKFold(5); dataset metadata has conflicting external-data phrase,one 380M model at a time on Kaggle GPU expected; actual run pending,run diagnostic only
+V6 champion,verified through Kaggle submission,private artifacts attached by owner,valid archived grouped reports,manifest pinned; external data attribution recorded,CPU inference previously run,retain as rollback/champion
+GLM segments,unresolved,unresolved,PB115 feature evaluation exists but raw scorer not evaluated,unknown source/conversion provenance,395.70GB total attachment,blocked

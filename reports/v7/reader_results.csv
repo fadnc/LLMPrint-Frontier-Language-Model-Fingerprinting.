@@ -1,0 +1,2 @@
+reader,source,validation_type,rows,classes,balanced_accuracy,macro_f1,log_loss,runtime_s,peak_rss_bytes,peak_gpu_bytes,status
+UltraBERT-380M,public five-fold Kaggle artifact,provisional reconstructed GroupKFold prediction,2699,18,0.896992,0.896658,0.407130,223,1548419072,1528823808,CHECKPOINT_LINEAGE_DISCREPANCY

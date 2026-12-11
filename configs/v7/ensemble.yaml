@@ -1,0 +1,10 @@
+baseline:
+  release: llmprint-v6-multilayer-claude-r1
+  public_submission: 59699955
+  public_score: 0.419
+components:
+  - ultrabert_380m
+selection:
+  require_aligned_oof: true
+  require_prompt_grouped_evaluation: true
+  require_complementarity: true

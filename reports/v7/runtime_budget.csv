@@ -1,0 +1,3 @@
+stage,accelerator,batch_size,max_length,load_seconds,predict_seconds,peak_rss_bytes,peak_gpu_allocated_bytes,peak_gpu_reserved_bytes,status
+UltraBERT fold OOF,Tesla T4,8,512,136.08,37.19,1532080128,1519795200,1528823808,COMPLETE
+UltraBERT visible test x5,Tesla T4,8,512,3.39,0.20,1548419072,1519795200,1526726656,COMPLETE

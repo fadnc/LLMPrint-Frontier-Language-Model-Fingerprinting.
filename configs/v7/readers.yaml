@@ -1,0 +1,12 @@
+readers:
+  ultrabert_380m:
+    source: pjmathematician/ultrabert-380m-ntl
+    license_declared: Apache-2.0
+    folds: 5
+    split: GroupKFold
+    group_column: prompt_id
+    max_length: 512
+    batch_size: 8
+    precision: float16
+    load_sequentially: true
+    internet_required: false
