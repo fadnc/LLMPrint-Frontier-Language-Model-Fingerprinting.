@@ -16,4 +16,8 @@
 
 **Observation:** Official code submission 59701815, `fad1928/llmprint-v7-ultrabert-neural` v1, scored 0.393. V6 remains at 0.419. Kaggle reported one submission remaining today after this result.
 
-**Decision:** Do not promote or blend UltraBERT based on its provisional 0.897 calculated grouped score. The gap between local calculation and public score strengthens the need to resolve checkpoint fold provenance. Keep the checkpoint matrix diagnostic queued.
+**Decision:** Do not promote or blend UltraBERT based on its provisional 0.897 calculated grouped score. The later checkpoint-by-fold matrix scored all 25 combinations between 0.724 and 0.976, contradicting held-fold exclusion. The public score and lineage evidence invalidate the local calculation for selection.
+
+## 2026-12-11 — Higher-potential public two-stage reader identified
+
+The public two-stage Qwen3-8B/14B LoRA notebook reports 0.592 public score and declares a CC BY-SA 4.0 dataset with attributable source datasets. Its attached base model sources are version-pinned official Qwen3 Apache-2.0 models. The released checkpoints train on the complete official training set, so they are competition-inference candidates but not valid local OOF models. A private path-explicit GPU reproduction is being prepared; its author-reported scores remain unverified.

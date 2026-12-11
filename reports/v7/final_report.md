@@ -14,11 +14,9 @@ Production preview stage time was 6.67 seconds total model loading and 1.72 seco
 
 The diagnostic reconstructed the public training notebook's `GroupKFold(5)` on all 2,699 official training rows. It verified 150 prompt groups, 30 held-out groups per fold, zero prompt overlap, exact local/Kaggle training ID order, all 18 classes and exact config class order. The resulting prediction score was 0.89699 balanced accuracy and 0.89666 macro F1.
 
-That result is not accepted as valid OOF evidence. It is sharply inconsistent with the publisher's stated OOF balanced accuracy of 0.408 and fold scores around 0.36–0.45. The dataset card also mentions external training data, while the inspected public training notebook reads official `train.csv`. Checkpoint training exclusions, source revisions and artifact lineage are therefore unresolved. The calculated 0.897 is reported as a forensic anomaly, not as a qualified validation score; no fusion selection used it.
+That result is not valid OOF evidence. A second Kaggle run scored every checkpoint against every reconstructed held-out fold. All 25 checkpoint/fold balanced accuracies ranged from 0.724 to 0.976; none of the five checkpoints shows the expected low performance on a fold it excluded. The public training notebook's fold-0 example and the uploaded checkpoint set therefore do not establish the uploaded weights' held-fold exclusions. The exact training lineage is unknown, but validation-row exposure is strongly indicated. See `ultrabert_fold_lineage_matrix.csv`. The 0.897 number is retained only as a forensic finding and was not used for selection.
 
-A follow-up private GPU diagnostic is queued to score each of the five checkpoints against all five reconstructed validation folds. This will test whether the uploaded fold directories are permuted or appear to include rows assigned to their purported holdout.
-
-The 0.393 public result is a direct warning against interpreting the provisional 0.897 local calculation as generalization. The latter remains invalid for model selection until checkpoint fold exclusions are reconciled.
+The 0.393 public score confirms poor transfer to the hidden distribution despite the high reconstructed train score. UltraBERT is rejected for promotion and not blended.
 
 ## Kaggle candidate
 
@@ -29,7 +27,12 @@ The competition overview permits freely and publicly available external data, in
 ## Decisions and next work
 
 - Keep V6 at 0.419 as champion; UltraBERT scored 0.393.
-- Investigate the checkpoint/OOF discrepancy by comparing public checkpoint fold lineage and, if needed, evaluating each checkpoint against every reconstructed fold. Do not use the 0.897 as a promotion signal.
+- Keep the UltraBERT lineage anomaly documented; exclude its calculated 0.897 from model selection.
+- Lineage investigation completed: all checkpoint/fold combinations score 0.724–0.976, indicating the public fold filenames do not provide held-out predictions for the reconstructed split.
 - Do not blend UltraBERT with V6 until OOF lineage is resolved or independent evaluation is available.
 - Continue artifact audits for smaller eligible readers. GLM likelihood weights remain blocked by unresolved mirror provenance and licensing.
 - This checkpoint demonstrates a functioning large-reader Kaggle GPU inference path, not a full-scale hidden-input runtime validation.
+
+## Higher-potential public reproduction in progress
+
+Nishant Dahal's public two-stage Qwen3 LoRA notebook reports 0.592 public and 0.593 grouped CV for its full 8B+14B+n-gram blend. The attached dataset declares CC BY-SA 4.0; official Qwen3 base model cards declare Apache-2.0. The released LoRAs were trained on all official rows, so the local CV claim is not reproducible as unbiased OOF from these checkpoints. A private, internet-disabled, path-explicit notebook is queued on Kaggle using pinned model versions. No V7 submission has been made for this candidate.

@@ -55,14 +55,34 @@
   "fold_lineage_diagnostic": {
     "notebook": "fad1928/llmprint-v7-ultrabert-fold-lineage-diagnostic",
     "version": 1,
-    "status": "QUEUED",
+    "status": "COMPLETE",
     "accelerator": "Tesla T4",
     "internet": false,
-    "purpose": "score every released fold checkpoint against every reconstructed prompt-group fold"
+    "purpose": "score every released fold checkpoint against every reconstructed prompt-group fold",
+    "balanced_accuracy_matrix_csv": "reports/v7/ultrabert_fold_lineage_matrix.csv",
+    "observed_range": [0.724074, 0.975926],
+    "interpretation": "all five checkpoints score high on every reconstructed fold; do not trust their reported held-fold OOF or use these results for candidate selection"
+  },
+  "two_stage_qwen_candidate": {
+    "source_notebook": "nishantdahal/two-stage-lora-on-the-public-pool",
+    "source_dataset": "nishantdahal/ntl-two-stage-lora",
+    "source_dataset_license": "CC BY-SA 4.0",
+    "model_sources": [
+      "qwen-lm/qwen-3/Transformers/8b-base/1",
+      "qwen-lm/qwen-3/Transformers/14b-base/1"
+    ],
+    "source_claimed_public_score": 0.592,
+    "source_claimed_blend_grouped_cv": 0.593,
+    "evaluation_note": "released LoRAs fine-tune on all 2,699 official rows; not valid OOF",
+    "local_notebook": "kaggle/v7_twostage/submission_v7_twostage.ipynb",
+    "kaggle_notebook": "fad1928/llmprint-v7-two-stage-qwen3-lora",
+    "version": 4,
+    "status": "QUEUED",
+    "internet": false
   },
   "notes": [
     "V6 remains production champion at 0.419; UltraBERT scored 0.393.",
-    "The UltraBERT OOF result is not accepted as valid because it conflicts sharply with the publisher-reported 0.408 and checkpoint exclusion is not independently verified.",
+    "UltraBERT checkpoint-by-fold evaluation shows every checkpoint scores 0.724-0.976 on all five folds; checkpoint exclusions are contradicted, so its 0.897 reconstructed score is in-sample/invalid evidence.",
     "Kaggle reported one competition submission remaining today after submission 59701815.",
     "Do not treat the three visible test rows as full-scale validation."
   ]
