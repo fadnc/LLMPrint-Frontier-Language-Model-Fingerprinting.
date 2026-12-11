@@ -19,7 +19,7 @@
 
 ## Novelty and evidence
 
-The manuscript does not propose LoRA, TF--IDF, LUAR/LUSR, contrastive learning, Sinkhorn normalization, or likelihood scoring as novel. Possible original contributions are the audited longitudinal comparisons, batch replay evidence, provenance workflow, checkpoint-lineage forensic result, and competition score outcome. Each is narrowly scoped to this project and benchmark. The V7 score is not evidence that its individual components cause the gain.
+Kumarage and Liu (2023) is a direct prior study: it combines 60 interpretable stylometric variables with RoBERTa representations for attribution among early LLM outputs. LLMPrint must not claim first use of stylometric analysis, feature fusion, or neural authorship attribution for LLMs. Its defensible distinction is the 18-label modern sibling-model competition, grouped/batch robustness history, external provenance audit, and longitudinal deployment evidence; even these are project-specific empirical observations, not yet independent confirmation. The manuscript does not propose LoRA, TF--IDF, LUAR/LUSR, contrastive learning, Sinkhorn normalization, or likelihood scoring as novel. Possible original contributions are the audited longitudinal comparisons, batch replay evidence, provenance workflow, checkpoint-lineage forensic result, and competition score outcome. Each is narrowly scoped to this project and benchmark. The V7 score is not evidence that its individual components cause the gain.
 
 ## Publication suitability
 

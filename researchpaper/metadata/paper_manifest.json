@@ -2,7 +2,7 @@
   "manuscript_version": "v0.1-v7-research-draft",
   "research_checkpoint": "V7 Qwen production release",
   "evidence_base_commit": "3ba4dfe",
-  "manifest_generation_commit": "3ba4dfe8cfd4f96a887e7a19ffaabf2a84466263",
+  "manifest_generation_commit": "07b3a20fb4e04c3c31c9318ddfe8979ff97b10fa",
   "generation_date": "2026-12-11",
   "included_experiments": [
     "V1-BASE",

@@ -5,7 +5,7 @@ Text provenance systems are increasingly asked to distinguish not only human fro
 
 We organize the paper around five questions: (RQ1) what signal is available to classical and neural representations; (RQ2) how sensitive is attribution to prompt and batch conditions; (RQ3) how does external-data provenance affect learning and evaluation; (RQ4) how discriminative are token likelihood features for model siblings; and (RQ5) what accuracy-resource trade-offs appear when using large pretrained readers? The empirical record addresses these questions unevenly. In particular, the likelihood study uses precomputed public features and exploratory fusion, while V7's public score is verified but its full adapter training lineage and unbiased local OOF probabilities are unavailable.
 
-Our contributions are empirical and infrastructural rather than a claim of a new attribution algorithm:
+Prior work has already combined interpretable stylometry with pretrained language-model representations for LLM attribution; we therefore frame LLMPrint as a longitudinal benchmark and deployment study, not the first neural stylometric attribution method \citep{kumarage2023neural}. Our contributions are empirical and infrastructural rather than a claim of a new attribution algorithm:
 \begin{itemize}
   \item We document a multi-release, prompt-grouped evaluation of 18-way frontier-model attribution, including negative results and deployment failures.
   \item We show within this project that batch-dependent topic refinement can create large gains under complete prompt-group evaluation that collapse under singleton inference.

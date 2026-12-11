@@ -20,3 +20,4 @@ C018,V2.2-D batch replay fell from 46.60% grouped to 40.67% singleton,E004,robus
 C019,V6 audit admitted 21386 Tier A records across eight labels with 6223 ancestries,E029,external data audit,verified historical,not uniformly distributed; 4435 of V5 5000 external rows overlapped pool
 C020,V7 inference integrates lexical SVC with 8B and 14B readers and batch stages,E030,architecture audit,verified source implementation,public third-party adapter; training lineage incomplete
 C021,V1 punctuation ablation and perturbation changed measured BA as recorded,E031,ablation,verified historical,not evidence of universally stable fingerprints
+C022,Kumarage and Liu (2023) already combine lexical/syntactic/structural stylometry with RoBERTa for LLM-source attribution,E032,prior work finding,publication and local PDF verified,therefore LLMPrint does not claim that methodological premise as novel; benchmark protocol differs

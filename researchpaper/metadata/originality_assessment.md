@@ -1,10 +1,11 @@
 ﻿# Originality and attribution assessment
 
-This paper is a longitudinal project study. It does not claim novel authorship features, pretrained encoders, LoRA, Sinkhorn normalization, or token-likelihood methods.
+This paper is a longitudinal project study. It does not claim novel authorship features, pretrained encoders, LoRA, Sinkhorn normalization, token-likelihood methods, or the general combination of stylometric features with PLM representations for LLM-source attribution. Kumarage and Liu (CyberC 2023; arXiv:2308.07305) already study 60 lexical, syntactic, and structural features and RoBERTa fusion across generated LLM text. Their paper is a direct predecessor and should be prominent in any publication version.
 
 | Element | Attribution category | Manuscript treatment |
 |---|---|---|
-| Character/word TF-IDF and stylometric features | Established methods; LLMPrint implementation | Cite stylometry work; report benchmark-specific experiments only |
+| Character/word TF-IDF and stylometric features | Established methods; LLMPrint implementation; direct conceptual overlap with Kumarage and Liu (2023) | Cite Kumarage and Liu and classic stylometry; report only the distinct 18-label prompt-grouped benchmark and longitudinal deployment evidence |
+| Stylometry plus PLM representation fusion | Established prior method in Kumarage and Liu (2023); LLMPrint did not reproduce their same RoBERTa-plus-60-feature architecture | Explicitly credit the prior; do not claim the general fusion idea as novel |
 | LUSR/LUAR representations | Third-party pretrained encoders | Attribute encoder design/checkpoints to their authors; distinguish downstream heads |
 | Contrastive learning | Established objective; project experiment | Describe the tested variant and its limited transfer evidence |
 | Topic-neighbor and batch normalization stages | Public competition methods integrated in prior project variants | Treat as reproduced/implemented methods, not novel; report sensitivity and weak public transfer |
