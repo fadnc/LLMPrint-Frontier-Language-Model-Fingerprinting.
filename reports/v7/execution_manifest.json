@@ -22,7 +22,10 @@
     "oof_status": "UNTRUSTED_PENDING_CHECKPOINT_LINEAGE_RESOLUTION",
     "max_rss_bytes": 1548419072,
     "max_gpu_reserved_bytes": 1528823808,
-    "output_schema": ["id", "model"]
+    "output_schema": [
+      "id",
+      "model"
+    ]
   },
   "ultrabert_production_candidate": {
     "notebook": "fad1928/llmprint-v7-ultrabert-neural",
@@ -46,7 +49,10 @@
     "stage_prediction_seconds": 1.721,
     "max_rss_bytes": 1483112448,
     "max_gpu_reserved_bytes": 796917760,
-    "submission_schema": ["id", "model"],
+    "submission_schema": [
+      "id",
+      "model"
+    ],
     "competition_submission_id": "59701815",
     "competition_status": "COMPLETE",
     "public_score": 0.393,
@@ -60,7 +66,10 @@
     "internet": false,
     "purpose": "score every released fold checkpoint against every reconstructed prompt-group fold",
     "balanced_accuracy_matrix_csv": "reports/v7/ultrabert_fold_lineage_matrix.csv",
-    "observed_range": [0.724074, 0.975926],
+    "observed_range": [
+      0.724074,
+      0.975926
+    ],
     "interpretation": "all five checkpoints score high on every reconstructed fold; do not trust their reported held-fold OOF or use these results for candidate selection"
   },
   "two_stage_qwen_candidate": {
@@ -76,14 +85,43 @@
     "evaluation_note": "released LoRAs fine-tune on all 2,699 official rows; not valid OOF",
     "local_notebook": "kaggle/v7_twostage/submission_v7_twostage.ipynb",
     "kaggle_notebook": "fad1928/llmprint-v7-two-stage-qwen3-lora",
-    "version": 4,
-    "status": "QUEUED",
-    "internet": false
+    "version": 5,
+    "status": "COMPLETE_VISIBLE_PREVIEW_SCALE_DIAGNOSTIC_QUEUED",
+    "internet": false,
+    "accelerator": "2x Tesla T4",
+    "visible_test_rows": 3,
+    "elapsed_seconds": 295.6377441883087,
+    "cumulative_stage_milestones_seconds": {
+      "ngram_model": 204,
+      "lora8b_model": 251,
+      "lora14b_model_and_completion": 296
+    },
+    "peak_memory": "not recorded by this notebook version",
+    "notebook_sha256": "f980a04402998d0a61317df2b6ba7daa412ad4043c5977d9bfa147833e714b56",
+    "output_sha256": "604c7a52a6ae9a4104176401650e32a9f225bd62803bfa7a3f7f71183da426a5",
+    "output_schema": [
+      "id",
+      "model"
+    ],
+    "output_ids_unique_and_ordered": true,
+    "competition_submission": "not submitted",
+    "previous_version_failure": {
+      "version": 4,
+      "error": "NameError: scipy.special.softmax was not imported; failure occurred before neural scoring"
+    },
+    "scalability_diagnostic": {
+      "notebook": "fad1928/llmprint-v7-qwen3-scalability-diagnostic",
+      "version": 1,
+      "status": "QUEUED",
+      "rows": 100,
+      "purpose": "runtime and memory only; no accuracy evaluation"
+    }
   },
   "notes": [
-    "V6 remains production champion at 0.419; UltraBERT scored 0.393.",
-    "UltraBERT checkpoint-by-fold evaluation shows every checkpoint scores 0.724-0.976 on all five folds; checkpoint exclusions are contradicted, so its 0.897 reconstructed score is in-sample/invalid evidence.",
-    "Kaggle reported one competition submission remaining today after submission 59701815.",
-    "Do not treat the three visible test rows as full-scale validation."
+    "V6 remains champion at public balanced accuracy 0.419; UltraBERT scored 0.393.",
+    "UltraBERT checkpoint-by-fold evaluation shows every checkpoint scores 0.724-0.976 on all five folds; its reconstructed 0.897 is invalid OOF evidence.",
+    "Qwen3 version 5 completed genuine offline visible-preview inference with both 8B and 14B LoRA readers on two Tesla T4 GPUs; three visible rows are not a runtime scalability validation.",
+    "Qwen3 version 4 failed before neural scoring because scipy.special.softmax was missing; version 5 adds the import and records source commit 3728aee.",
+    "Do not submit Qwen3 until the 100-row scalability diagnostic and runtime feasibility are known."
   ]
 }
