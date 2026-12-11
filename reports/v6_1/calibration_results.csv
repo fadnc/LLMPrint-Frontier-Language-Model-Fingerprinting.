@@ -1,0 +1,4 @@
+experiment,environment,candidate,metric,status,notes
+V6.1-E00,original_grouped,V5,ECE_10=0.13798;log_loss=1.73541;Brier=0.73495,COMPLETED,Archived V5 OOF replay
+V6.1-E00,original_grouped,V6_Claude_Google,ECE_10=0.15090;log_loss=1.71336;Brier=0.72650,COMPLETED,Archived candidate OOF replay; ECE regresses despite log loss and Brier improvements
+V6.1-E01,all_outer_environments,PB115_plus_V5_nested,NA,BLOCKED,No complete outer-fold V5 refitter; cached probability fusion remains exploratory

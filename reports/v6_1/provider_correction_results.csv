@@ -1,0 +1,3 @@
+experiment,environment,method,full_18_class_BA,status,notes
+V6.1-E05,original/topic/seeds103/271,PB115 mass-preserving GLM sibling correction,See likelihood_feature_ablation.csv,EXPLORATORY,Fixed strength 1 using archived V5 OOF probabilities; preserves sum of GLM class probabilities to numerical tolerance; not nested and ECE can degrade
+V6.1-E06,all_outer_environments,GLM provider mass correction,NA,NOT_RUN,Requires outer-fold calibrated provider head and complete nested base refits

@@ -1,0 +1,5 @@
+reader,artifact,license_status,training_provenance,fold_safe_OOF,competition_inference_eligibility,evaluation_decision
+UltraBERT,pjmathematician/ultrabert-380m-ntl,unresolved source-specific review,not independently verified,not verified,UNRESOLVED,Do not use for local official-row validation absent fold-specific checkpoint/provenance; inference eligibility not automatically disqualified
+ATLAS,josephadamski91/ntl-atlas-qwen3-8b-v1,unknown Kaggle license,not independently verified,not verified,UNRESOLVED,Quarantined pending license and provenance
+Qwen3 LoRA,nuridudak/ntl-q14-lora-v4,unknown Kaggle license,not independently verified,not verified,UNRESOLVED,Quarantined pending license and provenance
+Multi-depth adapters,dhruvtibarewal/nlm-l24-adapters-v5,declared MIT; upstream terms require review,not independently verified,not verified,UNRESOLVED,Public availability does not establish evaluation validity

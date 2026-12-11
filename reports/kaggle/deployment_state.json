@@ -83,6 +83,18 @@
       "manifest_sha256": "79eda3968d3385a2e342d77da569d45f64535f2786e75130e2ee18af8bbaab44",
       "files": 3,
       "verified_download_bytes": 198181
+    },
+    "v6head": {
+      "ref": "fad1928/llmprint-v6-multilayer-claude",
+      "url": "https://www.kaggle.com/datasets/fad1928/llmprint-v6-multilayer-claude",
+      "id": 14271910,
+      "version": 1,
+      "status": "DATASET_READY",
+      "private": true,
+      "packed": false,
+      "manifest_sha256": "ca1acec3bdae61a059bc259ae20e1ecd20480135a790e05ecdea61b4f78a76a9",
+      "files": 4,
+      "verified_download_bytes": 399822
     }
   },
   "notebooks": {
@@ -302,6 +314,41 @@
         "paired_feature_sha256": "55860b37a488c5a94533524973666b25b2474df1649a86ba11f1c62f1d61210a",
         "fold_group_overlap": 0
       }
+    },
+    "V6diag": {
+      "ref": "fad1928/llmprint-v6-multilayer-claude-diagnostic",
+      "accelerator": "CPU",
+      "status": "fad1928/llmprint-v6-multilayer-claude-diagnostic/1 has status \"KernelWorkerStatus.COMPLETE\"",
+      "started_at": "2026-12-11T11:08:44.963659+00:00",
+      "version": 1,
+      "code_sha256": "83c819d1acb244729449b07be8c7a9def8287fa42cc134664de0c67f4d0206fb",
+      "dataset_versions": {
+        "lexical": 1,
+        "neural": 1,
+        "v4head": 1,
+        "claudehead": 1,
+        "v6head": 1
+      },
+      "outputs": "artifacts/v2_2/kaggle_deploy/outputs/V6diag-1",
+      "checked_at": "2026-12-11T11:12:04.995930+00:00"
+    },
+    "V6": {
+      "ref": "fad1928/llmprint-v6-multilayer-claude-cpu",
+      "accelerator": "CPU",
+      "status": "fad1928/llmprint-v6-multilayer-claude-cpu/1 has status \"KernelWorkerStatus.COMPLETE\"",
+      "started_at": "2026-12-11T11:12:12.563881+00:00",
+      "version": 1,
+      "code_sha256": "bcb4ce9c0d999baeb7c08d82a21e7a007fc46555bfec430b3c54a94e9dc1831a",
+      "dataset_versions": {
+        "lexical": 1,
+        "neural": 1,
+        "v4head": 1,
+        "claudehead": 1,
+        "v6head": 1
+      },
+      "outputs": "artifacts/v2_2/kaggle_deploy/outputs/V6-1",
+      "checked_at": "2026-12-11T11:14:14.236351+00:00",
+      "release_name": "LLMPrint V6 multi-layer Claude specialist"
     }
   },
   "submissions": {

@@ -1,0 +1,7 @@
+candidate,rows,wall_seconds,init_seconds,peak_rss_bytes,peak_vram_allocated_bytes,peak_vram_reserved_bytes,measurement_status
+V6 Claude+Google candidate,3,11.3831158,24.5176833,2496167936,487595520,568328192,measured local CUDA full pipeline
+V6 Claude+Google candidate,100,7.6238334,24.5176833,2496167936,487595520,568328192,measured local CUDA full pipeline
+V6 Claude+Google candidate,1000,153.5216996,24.5176833,2496167936,487595520,568328192,measured local CUDA full pipeline
+V6 Claude+Google candidate,4000,223.7857103,24.5176833,2496167936,487595520,568328192,measured local CUDA full pipeline
+V6 Claude+Google candidate,6000,220.0357604,24.5176833,2496167936,487595520,568328192,measured local CUDA full pipeline
+V6 Claude+Google candidate CPU parity,3,11.7225262,27.1327129,not recorded,not applicable,not applicable,measured output agreement; no full-size CPU run

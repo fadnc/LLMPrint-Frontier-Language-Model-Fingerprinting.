@@ -1,0 +1,6 @@
+experiment,outer_environment,status,metrics,limitation
+V6.1-E01,original_grouped,BLOCKED,NA,"A leakage-safe nested run requires refitting the complete V5 lexical/LUSR/LUAR/V4 stack in each outer training fold, plus inner cross-fitting. No reusable full-stack fold trainer is present; cached V5 OOF probabilities do not prove outer-fold exclusion for this design."
+V6.1-E01,topic_held_out,BLOCKED,NA,"Same blocker: no complete V5 refitter with topic outer exclusion and nested inner predictions."
+V6.1-E01,grouped_seed_103,BLOCKED,NA,"Same blocker: existing V5 probabilities are exploratory OOF outputs and cannot replace the required outer-specific refits."
+V6.1-E01,grouped_seed_271,BLOCKED,NA,"Same blocker: existing V5 probabilities are exploratory OOF outputs and cannot replace the required outer-specific refits."
+V6.1-E01,PB115_conditional_only,COMPLETED,"conditional GLM-pair BA 94.67% original; 94.00% topic; 94.33% seed103; 94.33% seed271","This validates fold-local standardized PB115 classifier only, not nested full V5 fusion."

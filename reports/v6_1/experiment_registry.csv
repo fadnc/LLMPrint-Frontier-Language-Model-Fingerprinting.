@@ -1,0 +1,14 @@
+experiment,status,summary,artifact_or_report
+V6.1-E00,COMPLETED,Frozen V6 Claude+Google exact artifact audit and reused-corpus full-class evaluation,reports/v6_1/frozen_specialist_audit.md
+V6.1-E01,BLOCKED,Full nested PB115 fusion requires complete outer-fold V5 refitter; cached OOF not accepted,reports/v6_1/nested_fusion_results.csv
+V6.1-E02,COMPLETED,Flash-only 24 feature conditional evaluation and exploratory blend,reports/v6_1/likelihood_feature_ablation.csv
+V6.1-E03,COMPLETED,GLM-5.3-only 24 feature conditional evaluation and exploratory blend,reports/v6_1/likelihood_feature_ablation.csv
+V6.1-E04,COMPLETED,Feature subset comparisons include paired61 relative11 simple6,reports/v6_1/likelihood_feature_ablation.csv
+V6.1-E05,EXPLORATORY,Mass-preserving fixed fusion recorded but not nested; calibration regression noted,reports/v6_1/provider_correction_results.csv
+V6.1-E06,NOT_RUN,Learned provider mass correction needs full nested base refit,reports/v6_1/provider_correction_results.csv
+V6.1-E07,BLOCKED,Raw Kaggle GLM segment sources have unknown license and no verifiable source manifest,reports/v6_1/glm_artifact_provenance.csv
+V6.1-E08,BLOCKED,No eligible smaller quantized checkpoint with verified terms and measured feature compatibility,reports/v6_1/quantization_candidates.csv
+V6.1-E09,BLOCKED,No pinned eligible raw extractor checkpoint/runtime; PB115 is precomputed only,reports/v6_1/feature_lineage.md
+V6.1-E10,BLOCKED,Selective scoring requires real per-passage GLM likelihood runtime, reports/v6_1/queue_benchmarks.csv
+V6.1-E11,UNRESOLVED,Public reader licenses/training and fold-exclusion provenance unresolved,reports/v6_1/reader_eligibility.csv
+V6.1-E12,RUNNING,Separate frozen V6 candidate private Kaggle diagnostic is running,reports/kaggle/deployment_state.json

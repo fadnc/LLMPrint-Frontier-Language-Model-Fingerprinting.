@@ -1,0 +1,36 @@
+{
+  "branch": "research/v6-1-likelihood-deployment",
+  "base_checkpoint": "ab4f11b",
+  "generated_at": "2026-12-11",
+  "frozen_candidate": "claude_google",
+  "candidate_artifact_sha256": "ca35d05a2ea6c9d1d3e78b04ff27699294a568146461e5c45d03425e68b54e05",
+  "candidate_training_corpus_sha256": "b1ff51cda598e6487bffdf0a50d0496952d1134c69532021a192d866e9b4612f",
+  "pb115_file_sha256": {
+    "flash_features.csv": "35c2b383fb45d4797091d401f7e9d951051d68dbed8cb8eb6fd2c66ee5394f36",
+    "glm53_features.csv": "882b695788b06fdd5717bcab1cce663ea26628cecc6dcca237c3255f92a9817b",
+    "paired_token_features.parquet": "55860b37a488c5a94533524973666b25b2474df1649a86ba11f1c62f1d61210a",
+    "spec.json": "8b9513abdd1c07497a7a11daa3fbaa0c551bf22f120b51a974e8129124521488"
+  },
+  "test_status": "11 passed across tests/v5 and tests/v6; ruff passed for new scripts",
+  "kaggle": {
+    "authenticated_account": "fad1928",
+    "diagnostic_notebook": "fad1928/llmprint-v6-multilayer-claude-diagnostic",
+    "diagnostic_version": 1,
+    "diagnostic_status_at_manifest": "COMPLETE",
+    "competition_submission_id": null,
+    "existing_submission_59699382": "PENDING",
+    "diagnostic_url": "https://www.kaggle.com/code/fad1928/llmprint-v6-multilayer-claude-diagnostic",
+    "diagnostic_wall_seconds_100": 65.12411863,
+    "diagnostic_output_validation": "100 rows; id/model schema; IDs unique; no nulls; official 18 labels; all runtime stages ok",
+    "production_preview_url": "https://www.kaggle.com/code/fad1928/llmprint-v6-multilayer-claude-cpu",
+    "production_preview_status": "COMPLETE",
+    "production_preview_rows": 3,
+    "production_preview_stage_wall_seconds": 38.174944595,
+    "production_preview_peak_rss_bytes": 1810558976,
+    "hidden_scale_verified": false,
+    "submission_id": null
+  },
+  "nested_fusion": "BLOCKED; no complete full-stack outer-refit implementation",
+  "raw_glm_likelihood": "BLOCKED; source license/revision/tokenizer/runtime provenance unresolved",
+  "lockbox_accessed_after_freeze": false
+}

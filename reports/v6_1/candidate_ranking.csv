@@ -1,0 +1,4 @@
+candidate,local_full_class_evidence,external_evidence,calibration,runtime,eligibility,deployment_status,decision
+V5,grouped BA 42.97%; public Kaggle BA 0.409,none needed for baseline,reference ECE 0.13798,known CPU production recipe,previously deployed,PRODUCTION_CHAMPION,retain
+V6 Claude+Google frozen,original 44.75%; topic 41.68%; seeds 43.60% and 44.90%,one-time locked Claude conditional BA 55.00% vs V5 48.67%,ECE regresses by 1.29 pp; log loss/Brier improve,CUDA 6000 rows 220.04s; CPU tested 3 rows only,audited Tier A training sources and separate no-PB115 package,PRIVATE_KAGGLE_DIAGNOSTIC_RUNNING,diagnostic candidate; no competition promotion yet
+V5 plus PB115 paired61,exploratory archived OOF BA 46.82%; topic 43.60%,not independently confirmed,original ECE worsens to 0.16521,raw likelihood runtime unknown,raw GLM segment terms/provenance unresolved; feature table Kaggle metadata CC0,NOT_QUALIFIED,do not deploy

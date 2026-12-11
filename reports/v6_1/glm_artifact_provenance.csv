@@ -1,0 +1,5 @@
+artifact,source,revision_or_identity,format,size_bytes,license_evidence,provenance,decision
+PB115 paired likelihood features,lumibee/ntl-prefixb-full-115,source rows aligned to official 2699 IDs,CSV+Parquet,2737537,"Kaggle metadata CC0-1.0; original generation terms not independently verified","61 features plus paired raw score feature code embedded in public notebook; checkpoint/tokenizer/raw score provenance absent",eligible for local research under declared metadata; not sufficient to reproduce raw extraction
+GLM-5.3 segment A,jinghengwu/ntl-glm53-iq3xxs-segs-a,GLM-5.3 implied by dataset title,segmented GGUF,145071845248,"Kaggle license unknown","No source manifest/revision/checksum/license tie established",BLOCKED
+GLM-5.3 segment B,jinghengwu/ntl-glm53-iq3xxs-segs-b,GLM-5.3 implied by dataset title,segmented GGUF,133012209216,"Kaggle license unknown","No source manifest/revision/checksum/license tie established",BLOCKED
+GLM-5.3 Flash segments,jinghengwu/ntl-flash-iq3xxs-segs,GLM-5.3-Flash implied by dataset title,segmented GGUF,117614748000,"Kaggle license unknown","No source manifest/revision/checksum/license tie established",BLOCKED

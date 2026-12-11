@@ -1,0 +1,6 @@
+model,source,revision,quantization,size,license,provenance_status,local_extract_status,decision
+GLM-5.3-Flash,zai-org/GLM-5.3-Flash-BF16,f9fed3bbc82291073373d67452e9f25317ef7577,BF16 official,very large 320B total parameters,MIT per model card,official publisher source verified,not downloaded; local resources insufficient,not a local candidate
+GLM-5.3-Flash,ggml-org/GLM-5.3-Flash-GGUF,93ae818df1f051c6ae901ca798baf5e13be654b3,Q2_K_S,about 110 GB,other / unclear,source base linked to official weights but quantized mirror license remains unresolved,not downloaded,not eligible until license and conversion terms verified
+GLM-5.3-Flash,ggml-org/GLM-5.3-Flash-GGUF,93ae818df1f051c6ae901ca798baf5e13be654b3,Q2_K,about 134 GB,other / unclear,source base linked to official weights but quantized mirror license remains unresolved,not downloaded,not eligible until license and conversion terms verified
+GLM-5.3-Flash,backpack-run/GLM-5.3-Flash-GGUF,latest public metadata,Q4_K_M,about 180.5 GiB,MIT declared,third-party quantizer; large RAM requirement,not downloaded,not smaller/useful for current deployment
+GLM-5.3,zai-org/GLM-5.3,ba32f8c19c8738e2c57c71798c601d477a7bf844,official checkpoint,very large,other on model card,official identity but license terms require exact review,not downloaded,not a compact candidate

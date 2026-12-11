@@ -1,0 +1,86 @@
+{
+  "candidate": "claude_google",
+  "base": "V5 independent ensemble, applied to identical rows",
+  "encoder": "pinned LUSR; one inference pass; tokenizer cap 256",
+  "representations": "masked-mean pooled transformer hidden states 6 and 12; 768 dimensions each",
+  "claude_head": "64-unit GELU MLP; dropout 0.2 during training; seed 117; pooled specialist mix 0.30",
+  "google_head": "regularized binary LogisticRegression on layer-6 pooled embeddings; C=0.12; trained on official Gemini 3.6/3.8 rows",
+  "google_correction": "within 3.6/3.8 probability mass only; 0.30 correction; other Google labels unchanged",
+  "class_order": [
+    "gpt-5.5",
+    "gpt-5.6-luna",
+    "gpt-5.6-sol",
+    "gpt-5.6-terra",
+    "gpt-6-astra",
+    "gemini-3.1-pro-preview",
+    "gemini-3.6-flash",
+    "gemini-3.7-flash",
+    "gemini-3.8-flash",
+    "claude-fable-5",
+    "claude-opus-4-6",
+    "claude-opus-4-8",
+    "claude-opus-5",
+    "claude-sonnet-5",
+    "qwen3.8-max",
+    "glm-5.3",
+    "glm-5.3-flash",
+    "kimi-k3"
+  ],
+  "specialist_file": "artifacts\\v6\\specialists\\factor_D.npz",
+  "specialist_sha256": "ca35d05a2ea6c9d1d3e78b04ff27699294a568146461e5c45d03425e68b54e05",
+  "training_rows": 21754,
+  "training_corpus_sha256": "b1ff51cda598e6487bffdf0a50d0496952d1134c69532021a192d866e9b4612f",
+  "frozen_record": {
+    "name": "claude_google",
+    "research_commit": "c07167f1b6e2d16e29fe1beb334cb1bd53ae8fb1",
+    "seed": 117,
+    "mix": 0.3,
+    "layers": [
+      6,
+      12
+    ],
+    "training_rows": 21754,
+    "weights_sha256": "ca35d05a2ea6c9d1d3e78b04ff27699294a568146461e5c45d03425e68b54e05",
+    "training_sha256": "b1ff51cda598e6487bffdf0a50d0496952d1134c69532021a192d866e9b4612f",
+    "class_order": [
+      "claude-fable-5",
+      "claude-opus-4-6",
+      "claude-opus-4-8",
+      "claude-opus-5",
+      "claude-sonnet-5"
+    ],
+    "lockbox_accessed_at_freeze": false
+  },
+  "one_time_conditional_lockbox_result": {
+    "rows": 300,
+    "class_coverage": {
+      "claude-opus-5": 60,
+      "claude-sonnet-5": 60,
+      "claude-opus-4-8": 60,
+      "claude-fable-5": 60,
+      "claude-opus-4-6": 60
+    },
+    "prompt_ancestries": 60,
+    "conditional_v6_ba": 0.55,
+    "conditional_v5_ba": 0.4866666666666667,
+    "conditional_v6_f1": 0.5391032497602829,
+    "paired_ci": [
+      0.02,
+      0.10666666666666666
+    ],
+    "predictions": "five-class conditional"
+  },
+  "lockbox_used_for_any_tuning": false,
+  "independent_prediction_invariance": {
+    "cuda": {
+      "singleton_max_abs_diff": 0.00035364533926904307,
+      "reverse_max_abs_diff": 1.1102230246251565e-16
+    },
+    "cpu": {
+      "singleton_max_abs_diff": 2.7417935860585274e-07,
+      "reverse_max_abs_diff": 1.3877787807814457e-16
+    }
+  },
+  "runtime_scalability_source": "artifacts/v6_confirm_cuda.log; production candidate was enabled in scripts/v6_confirm.py; 3,100,1000,4000,6000 rows completed",
+  "candidate_has_pb115_dependency": false
+}

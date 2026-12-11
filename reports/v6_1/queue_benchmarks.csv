@@ -1,0 +1,6 @@
+strategy,coverage,accuracy,runtime,memory,status,notes
+all passages,100%,NA,NA,NA,BLOCKED,No eligible pinned GLM weights/raw extractor available
+independent GLM probability threshold,variable,NA,NA,NA,BLOCKED,Requires genuine raw likelihood inference
+independent uncertainty threshold,variable,NA,NA,NA,BLOCKED,Requires genuine raw likelihood inference
+combined provider probability and sibling margin,variable,NA,NA,NA,BLOCKED,Requires genuine raw likelihood inference
+ranked batch queue,variable,NA,NA,NA,BLOCKED,Reference transductive queue not tested; never treat as independent inference
