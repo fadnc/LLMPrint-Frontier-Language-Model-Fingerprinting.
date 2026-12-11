@@ -1,0 +1,9 @@
+{
+  "current_unique_prompts": 60,
+  "previous_unique_prompts": 108,
+  "exact_prompt_matches": 0,
+  "near_prompt_pairs": 0,
+  "cosine_threshold": 0.82,
+  "ancestry_groups": 60,
+  "labels_read": false
+}

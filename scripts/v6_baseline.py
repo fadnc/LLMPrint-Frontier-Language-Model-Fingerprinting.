@@ -69,7 +69,8 @@ def partitions(official, original):
         yield name, folds, read_oof(path, official, folds)[0]
 
 
-def head(train, labels, valid, seed, weights=None, external=None):
+def fit_head(train, labels, seed, weights=None, external=None):
+    """Fit the fixed V5 GELU head and return its preprocessing and parameters."""
     torch.manual_seed(seed)
     model = nn.Sequential(
         nn.Linear(train.shape[1], 64),
@@ -86,6 +87,11 @@ def head(train, labels, valid, seed, weights=None, external=None):
         if weights is not None:
             train, labels = train[weights], labels[weights]
         fit(model, scale.transform(train), labels, 8, 0.001, 571)
+    return model, scale
+
+
+def head(train, labels, valid, seed, weights=None, external=None):
+    model, scale = fit_head(train, labels, seed, weights, external)
     return predict(model, scale.transform(valid))
 
 
