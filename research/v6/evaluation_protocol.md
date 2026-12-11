@@ -1,0 +1,5 @@
+# V6 evaluation protocol
+
+The official original, seed-103, seed-271, and V5 topic partitions use exactly the archived group assignments. Inner selection uses three GroupKFold splits of outer training prompts. External-balanced arms use a deterministic class, source, or ancestry-interleaved order. Source-held-out development excludes the entire originating source and overlaps in known ancestry from fitting. Metrics include full taxonomy BA and conditional scores. Report paired prompt-bootstrap intervals and fixed length bands below 75, 75 to 124, 125 to 174 and at least 175 words.
+
+The original development split has been repeatedly studied. Select from a fixed, small family of candidates. A qualified candidate must show a positive original paired lower bound, improve the topic environment and lose at most one point on either fresh grouped partition. Examine per-provider regressions and operational checks before deployment. The locked Seyit labels remain unread by this study until an eligible candidate is frozen.

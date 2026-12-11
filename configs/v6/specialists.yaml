@@ -1,0 +1,9 @@
+claude:
+  hidden: 64
+  learning_rate: 0.001
+  epochs: 8
+google:
+  labels: [gemini-3.6-flash, gemini-3.8-flash]
+  mix: 0.30
+provider:
+  mix: 0.20

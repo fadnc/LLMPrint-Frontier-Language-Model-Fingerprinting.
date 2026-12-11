@@ -1,0 +1,56 @@
+{
+  "class_order": [
+    "gpt-5.5",
+    "gpt-5.6-luna",
+    "gpt-5.6-sol",
+    "gpt-5.6-terra",
+    "gpt-6-astra",
+    "gemini-3.1-pro-preview",
+    "gemini-3.6-flash",
+    "gemini-3.7-flash",
+    "gemini-3.8-flash",
+    "claude-fable-5",
+    "claude-opus-4-6",
+    "claude-opus-4-8",
+    "claude-opus-5",
+    "claude-sonnet-5",
+    "qwen3.8-max",
+    "glm-5.3",
+    "glm-5.3-flash",
+    "kimi-k3"
+  ],
+  "v5_manifest": "79eda3968d3385a2e342d77da569d45f64535f2786e75130e2ee18af8bbaab44",
+  "other_release_pins": {
+    "lexical": {
+      "manifest_sha256": "459353fb28d51d80f2142687468e52f744ba692a87480fe3a3e7b7f06d7ff570",
+      "files_checked": 42
+    },
+    "neural": {
+      "manifest_sha256": "bcf50f06f27090838544b3d7c555321136b2361d188ad33ba49c099f7b0b5702",
+      "files_checked": 14
+    },
+    "v4head": {
+      "manifest_sha256": "e294fc0a35a3578f16b2b8630c0a7a76a58feda4c60c6f01ada44e536af25d41",
+      "files_checked": 11
+    },
+    "claudehead": {
+      "manifest_sha256": "a3289a050424982c0a6b7fbcd5335ee0c2fae851b34cf668d58eca196c360833",
+      "files_checked": 2
+    }
+  },
+  "v5_rows_recovered_in_v6": 4435,
+  "v5_external_rows": 5000,
+  "prior_evaluation_overlap": {
+    "text": 0,
+    "prompt": 0
+  },
+  "lock_labels_read": false,
+  "verified_input_parquets": 9,
+  "v5_existing_invariance": {
+    "rows": 3,
+    "max_absolute_probability_change": 2.0920522614265025e-07,
+    "cpu_gpu_label_agreement": 3
+  },
+  "v5_notebook_cpu_gpu_labels": 3,
+  "official_sha256": "40a22ce8d88c5f46feb4637a099db815bef5f713ffe53e89dbe1b7b21de77707"
+}

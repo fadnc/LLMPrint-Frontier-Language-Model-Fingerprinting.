@@ -1,0 +1,6 @@
+seed: 117
+robustness_seeds: [117, 619]
+external_budgets: [5000, 10000, 15000, 21005]
+fusion_weight: 0.30
+linear_c: 0.12
+bootstrap_draws: 1000
