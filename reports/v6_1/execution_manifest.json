@@ -17,7 +17,7 @@
     "diagnostic_notebook": "fad1928/llmprint-v6-multilayer-claude-diagnostic",
     "diagnostic_version": 1,
     "diagnostic_status_at_manifest": "COMPLETE",
-    "competition_submission_id": null,
+    "competition_submission_id": "59699955",
     "existing_submission_59699382": "PENDING",
     "diagnostic_url": "https://www.kaggle.com/code/fad1928/llmprint-v6-multilayer-claude-diagnostic",
     "diagnostic_wall_seconds_100": 65.12411863,
@@ -28,7 +28,15 @@
     "production_preview_stage_wall_seconds": 38.174944595,
     "production_preview_peak_rss_bytes": 1810558976,
     "hidden_scale_verified": false,
-    "submission_id": null
+    "submission_id": null,
+    "competition_submission_status": "PENDING",
+    "competition_submission_url": "https://www.kaggle.com/code/fad1928/llmprint-v6-multilayer-claude-cpu",
+    "submission_limit_before_submit": {
+      "numToday": 2,
+      "numTotal": 13,
+      "numAllowedNow": 3
+    },
+    "submission_limit_after_submit": "2 remaining today"
   },
   "nested_fusion": "BLOCKED; no complete full-stack outer-refit implementation",
   "raw_glm_likelihood": "BLOCKED; source license/revision/tokenizer/runtime provenance unresolved",

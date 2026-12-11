@@ -330,7 +330,7 @@
         "v6head": 1
       },
       "outputs": "artifacts/v2_2/kaggle_deploy/outputs/V6diag-1",
-      "checked_at": "2026-12-11T11:12:04.995930+00:00"
+      "checked_at": "2026-12-11T11:19:24.459965+00:00"
     },
     "V6": {
       "ref": "fad1928/llmprint-v6-multilayer-claude-cpu",
@@ -347,7 +347,7 @@
         "v6head": 1
       },
       "outputs": "artifacts/v2_2/kaggle_deploy/outputs/V6-1",
-      "checked_at": "2026-12-11T11:14:14.236351+00:00",
+      "checked_at": "2026-12-11T11:19:35.384204+00:00",
       "release_name": "LLMPrint V6 multi-layer Claude specialist"
     }
   },
@@ -423,11 +423,20 @@
       "status": "SubmissionStatus.COMPLETE",
       "publicScore": "0.401",
       "privateScore": ""
+    },
+    "V6": {
+      "ref": "59699955",
+      "fileName": "submission.parquet",
+      "date": "2026-12-11 11:19:44.007000",
+      "description": "LLMPrint V6 multi-layer Claude specialist notebook v1",
+      "status": "SubmissionStatus.PENDING",
+      "publicScore": "",
+      "privateScore": ""
     }
   },
   "quota": {
-    "remaining": 0,
-    "checked_at": "2026-12-10T18:43:29.092108+00:00"
+    "remaining": 3,
+    "checked_at": "2026-12-11T11:19:40.311497+00:00"
   },
   "historical_scores": {
     "V1": {
