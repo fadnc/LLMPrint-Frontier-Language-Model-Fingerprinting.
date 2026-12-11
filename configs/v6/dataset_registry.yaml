@@ -1,0 +1,17 @@
+open_pool: crtproduction/name-that-llm-open-pool
+priority:
+  - crtproduction/name-that-llm-open-pool
+  - maniceet/name-that-llm-openrouter-openai-generations
+  - markbarney/ntl-matched-passages-five-models-1k
+  - zakirkhanaleemi/name-that-llm-benchmarks-proxy-generations
+  - lxdlxdlxd/ntl-synth-generations-v1
+  - prvsiyan/prvsiyans-extended-name-that-llm-dataset
+  - seyitkaangunes/ntl-extra-api-passages
+  - kaanefekeles/ntl-claude-api-generations
+originals:
+  - arxitekton/ntl-claude-gen-v1
+  - pjmathematician/ntl-train-prompts-reconstructed
+  - harshitkmr/ntl-google-gen-v1
+  - kilupy/ntl-claude-family-passages
+existing:
+  - alisheryusufov/name-that-llm-13k-api-responses-with-provenance

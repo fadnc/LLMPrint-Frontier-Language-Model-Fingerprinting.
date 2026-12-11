@@ -1,0 +1,9 @@
+exact_identity_only: true
+direct_routes:
+  Anthropic: [anthropic, anthropic-batch, anthropic-messages-api]
+  OpenAI: [openai, openai/flex]
+  Google: [google, vertex-ai]
+publisher_attested_without_returned: [seyitkaangunes/ntl-extra-api-passages]
+terms_cleared_for_classifier: [Anthropic, Google]
+gemini37_requires_independent_route_version: true
+refuse_proxy_aliases: true

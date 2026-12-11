@@ -1,0 +1,8 @@
+batch_rows: 4096
+response_near_cosine: 0.87
+prompt_near_cosine: 0.82
+minimum_words: 20
+maximum_words: 400
+evaluation_source: seyitkaangunes/ntl-extra-api-passages
+evaluation_groups: 60
+evaluation_seed: 611

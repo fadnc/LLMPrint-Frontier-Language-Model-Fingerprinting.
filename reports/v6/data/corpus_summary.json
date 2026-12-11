@@ -1,0 +1,89 @@
+{
+  "raw_materialized": 491840,
+  "unique_normalized": 404002,
+  "status_counts": {
+    "admitted": 21386,
+    "quarantine": 470154,
+    "evaluation": 300
+  },
+  "admitted_ancestries": 6223,
+  "evaluation_ancestries": 60,
+  "near_screen_executed": true,
+  "near_events": {
+    "protected_prompt_hits": 469
+  },
+  "protected_prompt_references": 258,
+  "corpora": {
+    "duplicate_citations.parquet": {
+      "sha256": "2412cf5dd1fcb486ab26a64f1b00df965e9e8e61b96a057c9cc3ce3be5caa8c2",
+      "bytes": 13699399,
+      "rows": 175676
+    },
+    "independent_evaluation.parquet": {
+      "sha256": "5a67e7ecee10815785abc10a1e33a8552d9e9233aeded8000be865a29894ab20",
+      "bytes": 139797,
+      "rows": 300
+    },
+    "prompt_balanced.parquet": {
+      "sha256": "0cfa9a1bafb78c7a92f7c0c417403790c4532d3caf350c00f668963d216aa105",
+      "bytes": 9439463,
+      "rows": 21386
+    },
+    "publisher_attested.parquet": {
+      "sha256": "b1ff51cda598e6487bffdf0a50d0496952d1134c69532021a192d866e9b4612f",
+      "bytes": 9468139,
+      "rows": 21386
+    },
+    "quarantine_index.parquet": {
+      "sha256": "b6e26e30194e39f2b8e94fdb7c74e0ca82bf3d2b305f6c90067fdc6bef299d01",
+      "bytes": 41969014,
+      "rows": 470154
+    },
+    "source_balanced.parquet": {
+      "sha256": "33098fc90ef671a9d6a44612fb5f349ac6c9b68b6ce01e72c60fa4c21118eb04",
+      "bytes": 2087161,
+      "rows": 4533
+    },
+    "specialist_anthropic.parquet": {
+      "sha256": "6cd791d9981bba8c220d45718069f403eea02a808b72173f62ce98f641eb4737",
+      "bytes": 9280604,
+      "rows": 21005
+    },
+    "specialist_google.parquet": {
+      "sha256": "c464c9a81358d648bd0c1d55f1cea377706a3549709e77007932057bd4ef0801",
+      "bytes": 188831,
+      "rows": 381
+    },
+    "strict.parquet": {
+      "sha256": "b1ff51cda598e6487bffdf0a50d0496952d1134c69532021a192d866e9b4612f",
+      "bytes": 9468139,
+      "rows": 21386
+    }
+  },
+  "admitted_sources": {
+    "kaanefekeles/ntl-claude-api-generations": 17968,
+    "lxdlxdlxd/ntl-synth-generations-v1": 1650,
+    "prvsiyan/prvsiyans-extended-name-that-llm-dataset": 1768
+  },
+  "training_provenance": {
+    "A": 21386
+  },
+  "evaluation_provenance": {
+    "B": 300
+  },
+  "verification": {
+    "unique_hashes": true,
+    "train_holdout_exact_text_overlap": 0,
+    "train_holdout_exact_ancestry_overlap": 0,
+    "all_artifact_hashes_passed": true
+  },
+  "local_disk_bytes": 1364825173,
+  "global_near_audit": {
+    "representatives": 404002,
+    "verified_candidates": 5277,
+    "saturated_anchors": 1669,
+    "same_or_unresolved_label": 77,
+    "cross_dataset": 36
+  },
+  "domain_shift_measured_sources": 4
+}
