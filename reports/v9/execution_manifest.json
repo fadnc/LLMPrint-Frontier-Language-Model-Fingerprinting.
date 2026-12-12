@@ -36,6 +36,13 @@
     "inference_execution": "queued_not_run",
     "inference_score": null
   },
+  "v9a": {
+    "notebook": "fad1928/llmprint-v9a-v7-atlas",
+    "notebook_version": 1,
+    "notebook_url": "https://www.kaggle.com/code/fad1928/llmprint-v9a-v7-atlas",
+    "execution_status": "not_run",
+    "submission_id": null
+  },
   "tests": {
     "v9_tests": "3 passed",
     "ruff": "passed"

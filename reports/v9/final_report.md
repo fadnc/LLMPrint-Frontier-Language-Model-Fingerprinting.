@@ -12,7 +12,7 @@ The public ATLAS package was found at `josephadamski91/ntl-atlas-qwen3-8b-v1`, d
 
 The adapter implements source-conditioned causal likelihood using shared LoRA A, label-specific LoRA B, one per-label control embedding and an argmax-product token readout over four temperatures. It evaluates all 18 labels per passage. The package says full FP16 model residency across CUDA devices is required; CPU offload is rejected. The adapter weights were not downloaded into the repository.
 
-A private offline diagnostic notebook is attached to the competition, ATLAS dataset and pinned Qwen base. Version 1 failed on an incorrect mount path. Version 2 reached the reviewed loader after correcting that path, then exposed a local verifier bug: the hash map is in `atlas_bundle.json`, not `checkpoint.json`. Version 3 contains both repairs and is currently queued on Kaggle. No ATLAS prediction has completed yet, so measured runtime, memory, and predictive results are pending. No V9 candidate has been submitted or promoted.
+A private offline diagnostic notebook is attached to the competition, ATLAS dataset and pinned Qwen base. Version 1 failed on an incorrect mount path. Version 2 reached the reviewed loader after correcting that path, then exposed a local verifier bug: the hash map is in `atlas_bundle.json`, not `checkpoint.json`. Version 3 contains both repairs and is currently queued on Kaggle. No ATLAS prediction has completed yet, so measured runtime, memory, and predictive results are pending. The V9-A V7+ATLAS production notebook is privately uploaded at version 1 but has not been run. No V9 candidate has been submitted or promoted.
 
 ## Other tracks
 
