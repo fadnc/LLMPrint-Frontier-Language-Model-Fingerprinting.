@@ -1,0 +1,56 @@
+{
+  "status": "exploratory_only_invalid_for_oof_claims",
+  "reason": "The published extraction recovers per-prompt fold using true labels.",
+  "rows": 2699,
+  "prompt_groups": 150,
+  "candidate_seed_zero_fold_sizes": [
+    540,
+    539,
+    540,
+    540,
+    540
+  ],
+  "readers": {
+    "q14v5": {
+      "sha256": "396ffdd5191c23fd46396827e26350700a151fe7afe640ce569a52bd6f1d2aff",
+      "shape": [
+        5,
+        2699,
+        18
+      ],
+      "fold_recovery_matches_candidate_seed_zero": 1.0,
+      "exploratory_balanced_accuracy_not_oof": 0.6346085011185683,
+      "exploratory_macro_f1_not_oof": 0.6338423906338405,
+      "exploratory_log_loss_not_oof": 1.1051224689061365
+    },
+    "q8v5": {
+      "sha256": "f031294b89f09f0d219fa4ed5c6c8f9b93a07e2443e151b2616b2bcf9180d2d1",
+      "shape": [
+        5,
+        2699,
+        18
+      ],
+      "fold_recovery_matches_candidate_seed_zero": 1.0,
+      "exploratory_balanced_accuracy_not_oof": 0.6145985582898335,
+      "exploratory_macro_f1_not_oof": 0.611899536619743,
+      "exploratory_log_loss_not_oof": 1.1029333054242805
+    },
+    "ll8v5": {
+      "sha256": "3882f4711b4a90ae1b1686a4bb5fe2dc91c5aef7370ec2dc95a7d3ae01ea3111",
+      "shape": [
+        5,
+        2699,
+        18
+      ],
+      "fold_recovery_matches_candidate_seed_zero": 1.0,
+      "exploratory_balanced_accuracy_not_oof": 0.596818294804872,
+      "exploratory_macro_f1_not_oof": 0.5966583667927492,
+      "exploratory_log_loss_not_oof": 1.1833225147396844
+    }
+  },
+  "geometric_3_2_1": {
+    "exploratory_balanced_accuracy_not_oof": 0.6427541635595326,
+    "exploratory_macro_f1_not_oof": 0.6410291961799491,
+    "exploratory_log_loss_not_oof": 1.0028584637515323
+  }
+}

@@ -1,3 +1,4 @@
 candidate,validation_protocol,balanced_accuracy,macro_f1,log_loss,brier,ece,runtime_seconds,status,notes
 v7_qwen,public-hidden-test,0.586,,,,,,verified-champion,Submission 59707527
 v8a_v7_plus_encoders,none,,,,,,,not-run,Fixed weights copied from a different published ensemble; exploratory until valid evaluation or actual Kaggle score
+modernbert_official_oof_standalone,official 5-fold grouped OOF,0.2241113596818295,0.21894311365756905,2.2372613064042985,0.8597969443068513,0.01986673777612657,1372.6574751470002,rejected-standalone,not comparable to V7 public score; no V7 OOF to validate blend

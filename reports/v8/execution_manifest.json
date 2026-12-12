@@ -73,7 +73,7 @@
     "measurement_context": "before integrated V8-A runtime runs; not a current quota reading",
     "refreshed_at_utc": "2026-12-12T00:00:00+00:00"
   },
-  "next_action": "Build V7 plus two encoders, then run a genuine full-pipeline Kaggle scale rehearsal.",
+  "next_action": "Obtain original L24 adapter trainer and fold manifest plus source-level rights; do not select or submit from label-informed reconstructed OOF.",
   "integrated_diagnostic": {
     "kernel": "fad1928/llmprint-v8a-ensemble-runtime-diagnostic",
     "version": 4,
@@ -139,12 +139,12 @@
     "lifetime_submissions": 16,
     "remaining_today": 0,
     "checked_at_utc": "2026-12-11 22:19 UTC",
-    "current_status": "not rechecked after that time"
+    "current_status": "last recorded zero remaining at 2026-12-11 22:19 UTC; current quota unverified; no candidate qualified and no V8 submission attempted"
   },
   "official_only_training": {
     "kernel": "fad1928/llmprint-v8-modernbert-oof-train",
     "version": 1,
-    "status": "RUNNING",
+    "status": "COMPLETE",
     "base_model": "answer-ai/modernbert/Transformers/large/2",
     "base_license": "Apache-2.0",
     "training_data": "official train.csv only",
@@ -154,6 +154,50 @@
     "epochs": 2,
     "training_started_utc": "2026-12-11",
     "accuracy_selected_on_OOF": false,
-    "next_action": "monitor execution and retrieve OOF artifacts"
+    "next_action": "reject standalone classifier; retain OOF diagnostics; preserve V7",
+    "kaggle_version": 1,
+    "kernel_runtime_seconds": 1372.6574751470002,
+    "rows": 2699,
+    "prompt_groups": 150,
+    "folds_prompt_overlap": 0,
+    "oof_balanced_accuracy": 0.2241113596818295,
+    "oof_macro_f1": 0.21894311365756905,
+    "top2_balanced_recall": 0.3904747700720855,
+    "top3_balanced_recall": 0.5312726820780513,
+    "provider_accuracy": 0.596887736198592,
+    "group_bootstrap_95_ci": [
+      0.20781251553566993,
+      0.24074074074074073
+    ],
+    "max_gpu_allocated_bytes": 9233220608,
+    "max_gpu_reserved_bytes": 9871294464,
+    "max_rss_bytes": 1784188928,
+    "checkpoint_policy": "fixed two epochs; no OOF checkpoint selection",
+    "kernel_outputs": "Kaggle output kernel source; fold checkpoints left remotely; only compact OOF files downloaded",
+    "oof_predictions_sha256": "5438928cf181e631f29bcf7915efd2ad242229ab3bb1e0132a1ed081ac32dbf7",
+    "official_train_sha256": "40a22ce8d88c5f46feb4637a099db815bef5f713ffe53e89dbe1b7b21de77707"
+  },
+  "public_l24_oof_audit": {
+    "dataset": "kaushikkaushik/ntl-honest-oof-l24-readers",
+    "dataset_license": "Apache-2.0 declared",
+    "source_adapters": "dhruvtibarewal/nlm-l24-adapters-v5",
+    "source_adapter_license": "MIT declared",
+    "rows": 2699,
+    "prompt_groups": 150,
+    "array_shape": [
+      5,
+      2699,
+      18
+    ],
+    "files": {
+      "q14v5": "396ffdd5191c23fd46396827e26350700a151fe7afe640ce569a52bd6f1d2aff",
+      "q8v5": "f031294b89f09f0d219fa4ed5c6c8f9b93a07e2443e151b2616b2bcf9180d2d1",
+      "ll8v5": "3882f4711b4a90ae1b1686a4bb5fe2dc91c5aef7370ec2dc95a7d3ae01ea3111"
+    },
+    "fold_assignment_audit": "label-informed worst-true-label fold recovery matches candidate sorted-prompt RandomState(0) round-robin for all rows; source trainer/fold manifest not independently available",
+    "metrics_status": "exploratory only; not accepted as valid OOF",
+    "metrics_file": "reports/v8/l24_oof_metrics_exploratory.csv",
+    "report": "reports/v8/l24_oof_forensic_audit.md",
+    "source_report": "research/v8/public_pipeline_findings.md"
   }
 }

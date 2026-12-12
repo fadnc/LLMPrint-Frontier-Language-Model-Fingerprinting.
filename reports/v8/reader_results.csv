@@ -2,3 +2,4 @@ reader,validation_protocol,rows,balanced_accuracy,macro_f1,log_loss,brier,ece,so
 v7_qwen,official-public-test,hidden-test,0.586,,,,,Kaggle-submission-59707527,verified-public-score,No comparable local OOF result
 modernbert_large,none,,,,,,,not-run,planned,Released full checkpoint is not a valid official-train OOF scorer
 desklib_deberta_large,none,,,,,,,not-run,planned,Released full checkpoint is not a valid official-train OOF scorer
+modernbert_official_oof,"5-fold StratifiedGroupKFold(prompt_id), seed 42",2699,0.2241113596818295,0.21894311365756905,2.2372613064042985,0.8597969443068513,0.01986673777612657,Kaggle kernel fad1928/llmprint-v8-modernbert-oof-train version 1; full OOF probabilities,completed-rejected-as-standalone,Official-only two-epoch fine-tuning; zero prompt overlap; grouped percentile bootstrap 95% CI 0.2078-0.2407; no comparable V7 OOF
