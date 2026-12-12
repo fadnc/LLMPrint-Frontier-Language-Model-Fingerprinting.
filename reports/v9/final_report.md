@@ -2,7 +2,7 @@
 
 ## Starting point
 
-Authenticated Kaggle CLI version 2.2.5 is logged in as `fad1928`; competition submissions history verifies V7 notebook version 5, submission 59707527, COMPLETE, public balanced accuracy 0.586. Kaggle's quota command reports 29.46 GPU hours remaining, refreshing 2026-12-19 UTC. The submission history command does not expose the remaining daily submission count, so that remains unknown.
+Authenticated Kaggle CLI version 2.2.5 is logged in as `fad1928`; competition submissions history verifies V7 notebook version 5, submission 59707527, COMPLETE, public balanced accuracy 0.586. The latest `kaggle quota --format json` query (2026-12-12) reports 28.80 GPU hours remaining, refreshing 2026-12-19 UTC. The submission history command does not expose the remaining daily submission count, so that remains unknown.
 
 V9 was branched from V8.2 commit `41cae26` as `research/v9-champion-centric-ensemble`. Existing uncommitted user changes were carried forward and left unstaged.
 
@@ -12,7 +12,7 @@ The public ATLAS package was found at `josephadamski91/ntl-atlas-qwen3-8b-v1`, d
 
 The adapter implements source-conditioned causal likelihood using shared LoRA A, label-specific LoRA B, one per-label control embedding and an argmax-product token readout over four temperatures. It evaluates all 18 labels per passage. The package says full FP16 model residency across CUDA devices is required; CPU offload is rejected. The adapter weights were not downloaded into the repository.
 
-A private offline diagnostic notebook is attached to the competition, ATLAS dataset and pinned Qwen base. Version 1 failed on an incorrect mount path. Version 2 reached the reviewed loader after correcting that path, then exposed a local verifier bug: the hash map is in `atlas_bundle.json`, not `checkpoint.json`. Version 3 contains both repairs and is currently queued on Kaggle. No ATLAS prediction has completed yet, so measured runtime, memory, and predictive results are pending. The V9-A V7+ATLAS production notebook is privately uploaded at version 1 but has not been run. No V9 candidate has been submitted or promoted.
+A private offline diagnostic notebook is attached to the competition, ATLAS dataset and pinned Qwen base. Version 1 failed on an incorrect mount path. Version 2 reached the reviewed loader after correcting that path, then exposed a local verifier bug: the hash map is in `atlas_bundle.json`, not `checkpoint.json`. Version 3 contains both repairs and remains queued on Kaggle. The V9-A V7+ATLAS notebook version 1 is also queued. Neither has produced outputs yet. Kaggle reports two GPU sessions as the current concurrent-session ceiling when attempting to push the independent reference-likelihood notebook; the available status endpoint returns `QUEUED` for both V9 jobs. No ATLAS prediction has completed yet, so measured runtime, memory, and predictive results are pending. The priority is to retrieve the ATLAS diagnostic output first, then run V9-A. No V9 candidate has been submitted or promoted.
 
 ## Other tracks
 

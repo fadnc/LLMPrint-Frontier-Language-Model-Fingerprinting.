@@ -13,7 +13,7 @@
     "cli_version": "2.2.5",
     "authenticated_username": "fad1928",
     "competition_access_verified": true,
-    "gpu_quota_hours_remaining": 28.93,
+    "gpu_quota_hours_remaining": 28.80,
     "gpu_quota_refresh": "2026-12-19T00:00:00+00:00",
     "submission_quota": "not exposed by the authenticated CLI history command"
   },
@@ -40,7 +40,8 @@
     "notebook": "fad1928/llmprint-v9a-v7-atlas",
     "notebook_version": 1,
     "notebook_url": "https://www.kaggle.com/code/fad1928/llmprint-v9a-v7-atlas",
-    "execution_status": "not_run",
+    "execution_status": "QUEUED",
+    "queued_version": 1,
     "submission_id": null
   },
   "tests": {
