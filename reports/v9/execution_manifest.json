@@ -27,7 +27,7 @@
     "adapter_sha256_expected": "29e9b32e09679ae4e3b2cdf0729c7011ecee730fdb0f20982593af0b40806106",
     "training_data_sha256": "40a22ce8d88c5f46feb4637a099db815bef5f713ffe53e89dbe1b7b21de77707",
     "diagnostic_kernel": "fad1928/llmprint-v9-atlas-genuine-inference-diagnostic",
-    "diagnostic_kernel_version": 3,
+    "diagnostic_kernel_version": 4,
     "diagnostic_kernel_status": "QUEUED",
     "previous_failures": [
       "Version 1: ATLAS mount used unqualified path; actual Kaggle mount includes owner namespace.",
@@ -38,10 +38,10 @@
   },
   "v9a": {
     "notebook": "fad1928/llmprint-v9a-v7-atlas",
-    "notebook_version": 1,
+    "notebook_version": 2,
     "notebook_url": "https://www.kaggle.com/code/fad1928/llmprint-v9a-v7-atlas",
     "execution_status": "QUEUED",
-    "queued_version": 1,
+    "queued_version": 2,
     "submission_id": null
   },
   "tests": {
