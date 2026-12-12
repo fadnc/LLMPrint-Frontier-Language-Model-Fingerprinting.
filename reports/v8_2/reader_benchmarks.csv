@@ -1,0 +1,10 @@
+reader,metric,protocol,rows,classes,value,evidence_type,source,limitations
+class_tagged_head,maximum probability absolute difference,stored reference replay,8,4,0.0,independent numerical reproduction,reports/v8_2/execution_manifest.json,This checks only the supplied feature-to-head affine transform; no model loaded
+class_tagged_head,maximum row probability-sum error,stored reference replay,8,4,2.220446049250313e-16,independent numerical reproduction,reports/v8_2/execution_manifest.json,No token likelihood extraction
+cl1_llama32_3b,balanced accuracy,public OOF archive replay,2699,18,0.598640,exploratory prior audit,reports/v8_2/final_report.md,per-fold best checkpoint selected by validation labels; optimistic
+cl1_olmo2_1b,balanced accuracy,public OOF archive replay,2699,18,0.581936,exploratory prior audit,reports/v8_2/final_report.md,per-fold best checkpoint selected by validation labels; optimistic
+cl1_granite33_2b,balanced accuracy,public OOF archive replay,2699,18,0.583823,exploratory prior audit,reports/v8_2/final_report.md,per-fold best checkpoint selected by validation labels; optimistic
+cl1_smollm2_1p7b,balanced accuracy,public OOF archive replay,2699,18,0.582695,exploratory prior audit,reports/v8_2/final_report.md,per-fold best checkpoint selected by validation labels; optimistic
+cl1_qwen3_4b_base,balanced accuracy,public OOF archive replay,2699,18,0.573067,exploratory prior audit,reports/v8_2/final_report.md,per-fold best checkpoint selected by validation labels; optimistic
+cl1_gemma3_1b,balanced accuracy,public OOF archive replay,2699,18,0.570808,exploratory prior audit,reports/v8_2/final_report.md,per-fold best checkpoint selected by validation labels; optimistic
+cl1_minicpm5_2b,balanced accuracy,public OOF archive replay,2699,18,0.553815,exploratory prior audit,reports/v8_2/final_report.md,per-fold best checkpoint selected by validation labels; optimistic

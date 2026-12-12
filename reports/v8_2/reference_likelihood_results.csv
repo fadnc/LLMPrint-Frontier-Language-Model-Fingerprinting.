@@ -1,0 +1,4 @@
+component,status,feature_count,rows_scored,metric,result,notes
+Llama reference-LM redivide,inspected statically,24,,not evaluated,,Reference notebook contains features in conjunction with GLM redivision; standalone use is a new experiment
+Class-conditioned GPT likelihood,implementation inspected; execution held,54,0,not evaluated,,No base model inference was run pending source-output use eligibility decision
+PB115 paired GLM likelihood,prior V6.1 investigation,61,2699,conditional GLM-pair BA,approximately 0.94-0.95,precomputed features only; raw scorer remains unavailable and artifact provenance blocked

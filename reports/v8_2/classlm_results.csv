@@ -1,0 +1,7 @@
+component,metric,protocol,rows,classes,value,evidence_type,decision,notes
+GPT class-tagged head,conditional balanced accuracy,author described prompt-grouped 5-fold on official GPT rows,600,4,0.672,author-reported,not reproduced,head fit on official GPT passages
+Reference ensemble GPT subset,conditional balanced accuracy,author reported,600,4,0.713,author-reported,not reproduced,base public stack
+Combined GPT subset,conditional balanced accuracy,author reported 0.5 fusion,600,4,0.748,author-reported,not reproduced,not validated against V7 OOF
+Combined full model,balanced accuracy gain,author reported OOF,2699,18,0.0067,author-reported,not reproduced,paired interval claimed by publisher; underlying predictions not audited
+Full public stack,public leaderboard score,author claimed Kaggle submission,hidden test,18,0.733,author-reported,not reproduced,reference stack includes GLM and other components
+Head transform,maximum reference p drift,8 stored reference vectors,8,4,0.0,independently reproduced numerical check,verified,head affine transform only; not neural inference

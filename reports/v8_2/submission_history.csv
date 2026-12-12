@@ -1,0 +1,4 @@
+submission_id,version,notebook,public_balanced_accuracy,status,source
+59707527,V7, fad1928/llmprint-v7-two-stage-qwen3-lora version 5,0.586,COMPLETE,kaggle competitions submissions -c name-that-llm
+59701815,V7 UltraBERT candidate, fad1928 public UltraBERT reader,0.393,COMPLETE,kaggle competitions submissions -c name-that-llm
+59699955,V6 multi-layer specialist, LLMPrint V6 multi-layer Claude specialist notebook v1,0.419,COMPLETE,kaggle competitions submissions -c name-that-llm

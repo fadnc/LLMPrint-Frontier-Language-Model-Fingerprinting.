@@ -1,0 +1,5 @@
+candidate,protocol,rows,balanced_accuracy,macro_f1,source,status,notes
+V7 Qwen,public competition score,hidden test,,,Kaggle submission 59707527,verified,public balanced accuracy 0.586; retained champion
+V7 plus CL5/CL6 reader,not evaluated,,,,none,blocked,readers not qualified due source provenance/fold-selection issues
+V7 plus class-tagged GPT head,not evaluated,,,,none,blocked,no V7 OOF matrix and GPT adapter execution held
+V7 plus Native Q8/L24,not evaluated,,,,none,blocked,adapter lineage unresolved; no valid aligned blend evidence

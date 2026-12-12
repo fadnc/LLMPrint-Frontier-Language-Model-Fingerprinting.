@@ -1,0 +1,10 @@
+experiment_id,description,status,result,evidence_or_blocker,next_action
+V8.2-E00,Verify V7 champion and authenticated submission history,Completed,submission 59707527 public BA 0.586,reports/v8_2/submission_history.csv,retain V7
+V8.2-E01,Static forensic review of eight supplied notebooks,Completed,8 notebooks 341 cells 151 extracted module instances,references/v8_2_public_notebooks/notebook_manifest.json,continue threat and license review before execution
+V8.2-E02,Shared module lineage and active reader config,Completed,common L24/native/GSQ code confirmed,research/v8_2/shared_lineage.md,do not treat notebooks as independent readers
+V8.2-E03,Replay class-tagged 54-feature head on stored reference features,Completed,max probability drift 0 on 8 rows,reports/v8_2/execution_manifest.json,does not verify token likelihood inference
+V8.2-E04,CL5 CL1 OOF and checkpoint selection audit,Completed,OOF archive row aligned; fold-specific best checkpoint chosen using validation labels,reports/v8_2/final_report.md,do not use metrics for selection or promotion
+V8.2-E05,CL5/CL6 genuine Kaggle GPU inference,Blocked,source rights and checkpoint provenance unresolved; CL6 files API returns 403,reports/v8_2/artifact_registry.csv,obtain complete licensing and trainer manifests
+V8.2-E06,Class-tagged Qwen3-4B likelihood inference,Blocked,output-source rights determination unresolved and package license metadata conflicts,reports/v8_2/classlm_results.csv,verify all source dataset provenance and applicable terms
+V8.2-E07,Native Q8/L24 GPU execution,Blocked,adapter training source/fold correspondence incomplete,reports/v8_2/reader_eligibility.csv,resolve provenance and retrieve exact pinned files
+V8.2-E08,Competition submission,Not started,no V8.2 candidate qualified and quota not freshly available,reports/v8_2/submission_history.csv,submit only after gates

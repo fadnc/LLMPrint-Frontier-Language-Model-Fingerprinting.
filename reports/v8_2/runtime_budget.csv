@@ -1,0 +1,8 @@
+component,measured_or_estimated,rows,load_seconds,inference_seconds,peak_ram_gb,peak_vram_gb,source,status
+V7 Qwen two-stage,measured,4000,,,,,reports/v7/execution_manifest.json,existing 2xT4 rehearsal; preserve as rollback
+ModernBERT large diagnostic,measured,4000,,39.04,1.76,2.86,reports/v8/final_report.md,previous V8 independent reader runtime only; no accuracy from diagnostic
+ModernBERT large diagnostic,measured,6000,,65.82,1.76,2.86,reports/v8/final_report.md,previous V8 independent reader runtime only
+DeBERTa-v3-large diagnostic,measured,4000,,47.62,2.86,4.66,reports/v8/final_report.md,previous V8 independent reader runtime only
+Class-tagged GPT likelihood,author estimate,,not verified,not verified,not verified,not verified,public dataset description,author reports T4 time; no LLMPrint measurement
+CL5/CL6 readers,not measured,,,,,,V8.2,not executed
+Native Q8,not measured,,,,,,V8.2,not executed
