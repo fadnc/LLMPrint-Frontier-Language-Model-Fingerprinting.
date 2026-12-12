@@ -1,6 +1,6 @@
 candidate,components,artifact_status,evaluation_status,runtime_status,blend_recipe,decision,next_gate
 V7,V7 Qwen3-8B/14B LoRA plus four-view n-gram,verified public deployment,public score 0.586; official OOF unavailable,4000-row rehearsal 1329.6s,champion exact production recipe,production champion,retain immutable
-V9-A,V7 plus ATLAS Qwen3-8B,ATLAS package rights and version pinned; runtime inference pending,no valid aligned V7 OOF for learned fusion,private Kaggle notebook version 1 created; not executed,arithmetic 0.80/0.20 V7/ATLAS,pending,execute genuine integration after standalone diagnostic succeeds
+V9-A,V7 plus ATLAS Qwen3-8B,ATLAS package rights and versions pinned; genuine inference passed,No valid aligned V7 OOF; 3-row diagnostic only,3-row private Kaggle execution passed; 4000-row full-scale runtime pending,arithmetic 0.80/0.20 V7/ATLAS,diagnostic_passed,full-scale 4000-row runtime rehearsal and candidate review
 V9-B,V7 plus ModernBERT plus DeBERTa,encoder source training rights unresolved,no complementary evaluation,prior diagnostic runtime exists,log-probability weights 1.0/0.25/0.10,pending rights,resolve the 45-source pool
 V9-C,V7 plus ATLAS plus qualified encoders,ATLAS eligible; encoders held,no valid ensemble OOF,not measured,predefined after qualification,not started,qualify components first
 V9-RL,standalone Qwen3-8B-Base likelihood classifier,base license verified,not run,not measured,standalone only initially,not started,feature extraction and grouped folds

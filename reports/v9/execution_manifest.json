@@ -28,19 +28,21 @@
     "training_data_sha256": "40a22ce8d88c5f46feb4637a099db815bef5f713ffe53e89dbe1b7b21de77707",
     "diagnostic_kernel": "fad1928/llmprint-v9-atlas-genuine-inference-diagnostic",
     "diagnostic_kernel_version": 4,
-    "diagnostic_kernel_status": "QUEUED",
+    "diagnostic_kernel_status": "COMPLETE",
     "previous_failures": [
       "Version 1: ATLAS mount used unqualified path; actual Kaggle mount includes owner namespace.",
       "Version 2: runtime verifier read a nonexistent files key from checkpoint.json instead of atlas_bundle.json."
     ],
-    "inference_execution": "queued_not_run",
+    "inference_execution": "COMPLETE: 3 rows; 50.54s load; 10.69s prediction; 2x Tesla T4",
+    "diagnostic_output": "artifacts/v9/atlas_diagnostic_v4/atlas_diagnostic.json",
+    "prediction_shape": [3, 18],
     "inference_score": null
   },
   "v9a": {
     "notebook": "fad1928/llmprint-v9a-v7-atlas",
     "notebook_version": 2,
     "notebook_url": "https://www.kaggle.com/code/fad1928/llmprint-v9a-v7-atlas",
-    "execution_status": "QUEUED",
+    "execution_status": "COMPLETE: three visible test rows; valid submission.parquet; 312s notebook runtime",
     "queued_version": 2,
     "submission_id": null
   },
