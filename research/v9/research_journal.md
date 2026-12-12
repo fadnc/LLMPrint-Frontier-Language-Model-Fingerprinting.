@@ -11,6 +11,8 @@
 - Built `AtlasReader`, class-alignment/blending utilities, tests, an offline diagnostic notebook, and a V9-A notebook derived from the unchanged V7 production notebook.
 - Kaggle diagnostic version 1 failed with a confirmed dataset mount-path mismatch. Version 2 resolved the mount and then failed on a verifier bug that read `files` from `checkpoint.json` rather than `atlas_bundle.json`. Both are implementation errors; neither reached model execution.
 - Version 3 was pushed with explicit mount candidates and complete manifest verification; current status is QUEUED. No ATLAS prediction has yet completed, so no runtime or accuracy is claimed.
+- Privately uploaded V9-A version 1, preserving the exact V7 notebook and appending the fixed 0.80/0.20 arithmetic blend. It has not been executed or submitted.
+- Implemented causal, mask-aware reference-likelihood feature extraction and tests; prepared a separate Qwen3-8B grouped-OOF notebook with fixed fold-local logistic regression. It has not been uploaded or run while the higher-priority ATLAS diagnostic is queued.
 
 ### Decisions
 

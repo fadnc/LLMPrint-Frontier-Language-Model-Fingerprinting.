@@ -16,7 +16,7 @@ A private offline diagnostic notebook is attached to the competition, ATLAS data
 
 ## Other tracks
 
-ModernBERT/DeBERTa rights remain unresolved for the published 45-source training pool. Existing V8 runtime diagnostics are reused rather than repeated. Class-tagged GPT remains subject to its prior source-rights and metadata blockers. V7 has no official-training OOF matrix, so the V9-A 0.80/0.20 arithmetic blend is a predefined exploratory recipe, not an estimated optimal fusion. Standalone reference-likelihood and frozen multi-depth features have not yet run.
+ModernBERT/DeBERTa rights remain unresolved for the published 45-source training pool. Existing V8 runtime diagnostics are reused rather than repeated. Class-tagged GPT remains subject to its prior source-rights and metadata blockers. V7 has no official-training OOF matrix, so the V9-A 0.80/0.20 arithmetic blend is a predefined exploratory recipe, not an estimated optimal fusion. A standalone Qwen3 reference-likelihood notebook is prepared locally with causal token alignment, padding exclusion, fixed fold-local logistic regression and five prompt-grouped folds; it has not been uploaded or run. Frozen multi-depth features have not run.
 
 ## Files and verification
 
@@ -25,6 +25,7 @@ ModernBERT/DeBERTa rights remain unresolved for the published 45-source training
 - Diagnostic notebook: `kaggle/v9_atlas_diagnostic/diagnostic_v9_atlas.ipynb`
 - Core code: `src/llmprint/v9/`
 - Builder: `scripts/v9/build_atlas_diagnostic.py`
+- Reference likelihood feature code/notebook: `src/llmprint/v9/reference_likelihood.py`, `kaggle/v9_reference_likelihood/reference_likelihood_v9.ipynb`
 - Tests: `tests/v9/`
 
-The V9 utility tests passed (3 tests); Ruff passed. Remote inference remains the next gate. Actual Kaggle logs for failed versions 1 and 2 are retained under `artifacts/v9/atlas_diagnostic_v1/` and `artifacts/v9/atlas_diagnostic_v2/`.
+The V9 utility tests passed (6 tests); Ruff passed. Remote inference remains the next gate. Actual Kaggle logs for failed versions 1 and 2 are retained under `artifacts/v9/atlas_diagnostic_v1/` and `artifacts/v9/atlas_diagnostic_v2/`.

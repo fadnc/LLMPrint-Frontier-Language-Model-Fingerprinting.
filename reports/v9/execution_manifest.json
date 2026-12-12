@@ -13,7 +13,7 @@
     "cli_version": "2.2.5",
     "authenticated_username": "fad1928",
     "competition_access_verified": true,
-    "gpu_quota_hours_remaining": 29.46,
+    "gpu_quota_hours_remaining": 28.93,
     "gpu_quota_refresh": "2026-12-19T00:00:00+00:00",
     "submission_quota": "not exposed by the authenticated CLI history command"
   },
@@ -44,8 +44,9 @@
     "submission_id": null
   },
   "tests": {
-    "v9_tests": "3 passed",
-    "ruff": "passed"
+    "v9_tests": "6 passed",
+    "ruff": "passed",
+    "reference_likelihood_notebook": "generated and statically compiled; not uploaded or run"
   },
   "submissions_made": [],
   "preserved_user_changes": true

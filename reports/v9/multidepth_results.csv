@@ -1,3 +1,3 @@
 experiment,representation,pooling,depths,validation,rows,balanced_accuracy,macro_f1,status,notes
-V9-MD00,Qwen3-8B-Base,last-layer,mean,,0,,,,not_started,No feature extraction run yet
-V9-MD01,Qwen3-8B-Base,selected-layer,last-token,"2,4,6,8,12,16,20,24",,,,,not_started,Do not call this L24 reproduction; frozen features only
+V9-MD00,Qwen3-8B-Base,last-layer,mean,,,,,not_started,No feature extraction run yet
+V9-MD01,Qwen3-8B-Base,selected-layer,last-token,"2,4,6,8,12,16,20,24",,,,not_started,Do not call this L24 reproduction; frozen features only
