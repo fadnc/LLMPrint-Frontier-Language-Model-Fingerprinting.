@@ -1,7 +1,8 @@
 rank,candidate,quality_evidence,eligibility,runtime,decision,next_gate
 1,V7 Qwen,verified public 0.586,verified prior deployment,measured 4000-row rehearsal,production champion,retain
 2,V7 plus class-tagged GPT head,promising but author-reported only,output-source and metadata conflicts unresolved,not measured locally,hold,verify source records/terms and reproduce genuine inference
-3,V7 plus CL5 Llama3.2 reader,public archive replay about 0.599 but optimistic,external rights and checkpoint serialization unresolved,not measured,blocked,obtain rights and train-independent checkpoint selection protocol
-4,V7 plus Native Q8,public architecture only,adapter source rights and manifest incomplete,not measured,hold,obtain pinned asset manifests and independently valid predictions
-5,V7 plus L24 fold readers,exploratory public OOF replay rejected in prior audit,source lineage and fold mapping unresolved,not measured,blocked,obtain original trainer folds and source rights
-6,GSQ-27B,author-reported pipeline contribution only,base identity and custom kernel provenance unresolved,unknown,blocked,verify model card and safe custom code
+3,Llama32 official-only pilot standalone,one fixed grouped fold BA 0.1815,official-only pilot uses upstream Llama3.2 base notice,measured on T4; 177s training,rejected,poor standalone result; no V7-aligned blend evidence
+4,V7 plus CL5 Llama3.2 reader,public archive replay about 0.599 but optimistic,external rights and checkpoint serialization unresolved,not measured,blocked,obtain rights and train-independent checkpoint selection protocol
+5,V7 plus Native Q8,public architecture only,adapter source rights and manifest incomplete,not measured,hold,obtain pinned asset manifests and independently valid predictions
+6,V7 plus L24 fold readers,exploratory public OOF replay rejected in prior audit,source lineage and fold mapping unresolved,not measured,blocked,obtain original trainer folds and source rights
+7,GSQ-27B,author-reported pipeline contribution only,base identity and custom kernel provenance unresolved,unknown,blocked,verify model card and safe custom code

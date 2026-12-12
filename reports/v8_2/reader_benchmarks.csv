@@ -1,6 +1,8 @@
 reader,metric,protocol,rows,classes,value,evidence_type,source,limitations
 class_tagged_head,maximum probability absolute difference,stored reference replay,8,4,0.0,independent numerical reproduction,reports/v8_2/execution_manifest.json,This checks only the supplied feature-to-head affine transform; no model loaded
 class_tagged_head,maximum row probability-sum error,stored reference replay,8,4,2.220446049250313e-16,independent numerical reproduction,reports/v8_2/execution_manifest.json,No token likelihood extraction
+llama32_3b_official_only_pilot,balanced accuracy,one fixed fold of five-fold StratifiedGroupKFold grouped by prompt_id,540,18,0.181481,measured on Kaggle T4,artifacts/v8_2/llama32_pilot_version2/kaggle.log,One epoch and one outer fold; exploratory not multi-seed or ensemble evidence
+llama32_3b_official_only_pilot,macro F1,one fixed fold of five-fold StratifiedGroupKFold grouped by prompt_id,540,18,0.105588,measured on Kaggle T4,artifacts/v8_2/llama32_pilot_version2/kaggle.log,Weak standalone result; not promoted
 cl1_llama32_3b,balanced accuracy,public OOF archive replay,2699,18,0.598640,exploratory prior audit,reports/v8_2/final_report.md,per-fold best checkpoint selected by validation labels; optimistic
 cl1_olmo2_1b,balanced accuracy,public OOF archive replay,2699,18,0.581936,exploratory prior audit,reports/v8_2/final_report.md,per-fold best checkpoint selected by validation labels; optimistic
 cl1_granite33_2b,balanced accuracy,public OOF archive replay,2699,18,0.583823,exploratory prior audit,reports/v8_2/final_report.md,per-fold best checkpoint selected by validation labels; optimistic

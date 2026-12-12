@@ -1,0 +1,53 @@
+[{"stream_name":"stderr","time":11.670373048,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":11.670420786,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":11.6704247,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":11.670427239,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":12.414631911,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":12.414663709,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":12.41466829,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":12.414671739,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":59.620969537,"data":"{'python': '3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]', 'torch': '2.11.0+cu130', 'transformers': '5.20.2', 'gpu': 'Tesla T4', 'vram_gb': 15.64}\n"}
+,{"stream_name":"stdout","time":59.621003795,"data":"{'train_rows': 2699, 'test_rows': 3, 'classes': 18, 'fit_rows': 2159, 'validation_rows': 540, 'held_prompt_groups': 30, 'prompt_overlap': 0}\n"}
+,{"stream_name":"stdout","time":60.033579211,"data":"{'base_dir': '/kaggle/input/datasets/aikhmelnytskyy/name-that-llm-cl5-bases-cpu-dataset/ntl_bases/m01', 'base_revision': 'd4446454d87d51aa42e1fb174f25acc5f8762331', 'base_license_note': 'Layers 0..13 of 28 (+ embeddings, tokenizer) of unsloth/Llama-3.2-3B (revision d4446454d87d51aa42e1fb174f25acc5f8762331), saved unchanged in bf16 for offline inference.\\nLicense of the original model: llama3.2. The full terms and any required attribution: https://huggingface.co/unsloth/Llama-3.2-3B (license files copied here if the repo has them).'}\n"}
+,{"stream_name":"stdout","time":615.408797716,"data":"{'step': 100, 'steps': 1080, 'mean_loss_so_far': nan, 'elapsed_s': 12, 'peak_vram_gb': 6.22}\n"}
+,{"stream_name":"stdout","time":623.400374829,"data":"{'step': 200, 'steps': 1080, 'mean_loss_so_far': nan, 'elapsed_s': 20, 'peak_vram_gb': 6.22}\n"}
+,{"stream_name":"stdout","time":631.536930157,"data":"{'step': 300, 'steps': 1080, 'mean_loss_so_far': nan, 'elapsed_s': 28, 'peak_vram_gb': 6.22}\n"}
+,{"stream_name":"stdout","time":639.577791277,"data":"{'step': 400, 'steps': 1080, 'mean_loss_so_far': nan, 'elapsed_s': 36, 'peak_vram_gb': 6.22}\n"}
+,{"stream_name":"stdout","time":647.676408453,"data":"{'step': 500, 'steps': 1080, 'mean_loss_so_far': nan, 'elapsed_s': 44, 'peak_vram_gb': 6.22}\n"}
+,{"stream_name":"stdout","time":655.898434328,"data":"{'step': 600, 'steps': 1080, 'mean_loss_so_far': nan, 'elapsed_s': 53, 'peak_vram_gb': 6.22}\n"}
+,{"stream_name":"stdout","time":664.207623797,"data":"{'step': 700, 'steps': 1080, 'mean_loss_so_far': nan, 'elapsed_s': 61, 'peak_vram_gb': 6.22}\n"}
+,{"stream_name":"stdout","time":672.372935186,"data":"{'step': 800, 'steps': 1080, 'mean_loss_so_far': nan, 'elapsed_s': 69, 'peak_vram_gb': 6.22}\n"}
+,{"stream_name":"stdout","time":680.767069615,"data":"{'step': 900, 'steps': 1080, 'mean_loss_so_far': nan, 'elapsed_s': 78, 'peak_vram_gb': 6.22}\n"}
+,{"stream_name":"stdout","time":689.491652035,"data":"{'step': 1000, 'steps': 1080, 'mean_loss_so_far': nan, 'elapsed_s': 86, 'peak_vram_gb': 6.22}\n"}
+,{"stream_name":"stderr","time":714.24491862,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":714.245520288,"data":"  File \"\u003cstring\u003e\", line 1, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":714.245558001,"data":"    import sys;import papermill as pm;pm.execute_notebook(\"__notebook__.ipynb\",\"__notebook__.ipynb\",progress_bar=False,log_output=True,stdout_file=sys.stdout,stderr_file=sys.stderr,allow_errors=False,timeout=43200)\n"}
+,{"stream_name":"stderr","time":714.245578513,"data":"                                      ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":714.245583481,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 131, in execute_notebook\n"}
+,{"stream_name":"stderr","time":714.245587856,"data":"    raise_for_execution_errors(nb, output_path)\n"}
+,{"stream_name":"stderr","time":714.245591761,"data":"    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":714.245595901,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 251, in raise_for_execution_errors\n"}
+,{"stream_name":"stderr","time":714.245608127,"data":"    raise error\n"}
+,{"stream_name":"stderr","time":714.245612305,"data":"papermill.exceptions.PapermillExecutionError: \n"}
+,{"stream_name":"stderr","time":714.245615609,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":714.24561927,"data":"Exception encountered at \"In [1]\":\n"}
+,{"stream_name":"stderr","time":714.245622772,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":714.245626037,"data":"AssertionError                            Traceback (most recent call last)\n"}
+,{"stream_name":"stderr","time":714.245629557,"data":"/tmp/ipykernel_22/4213122664.py in \u003ccell line: 0\u003e()\n"}
+,{"stream_name":"stderr","time":714.245632966,"data":"    140 \n"}
+,{"stream_name":"stderr","time":714.245636248,"data":"    141 val_prob = predict(train, val_idx)\n"}
+,{"stream_name":"stderr","time":714.245639543,"data":"--\u003e 142 assert val_prob.shape == (len(val_idx), len(classes)) and np.isfinite(val_prob).all()\n"}
+,{"stream_name":"stderr","time":714.24564308,"data":"    143 assert np.allclose(val_prob.sum(1), 1.0, atol=1e-5)\n"}
+,{"stream_name":"stderr","time":714.245646228,"data":"    144 val_y = y[val_idx]\n"}
+,{"stream_name":"stderr","time":714.245649645,"data":"\n"}
+,{"stream_name":"stderr","time":714.24565307,"data":"AssertionError: \n"}
+,{"stream_name":"stderr","time":714.245657009,"data":"\n"}
+,{"stream_name":"stderr","time":716.712149321,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":716.712181792,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":716.93585477,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":716.935879644,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":717.95204431,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":718.030277859,"data":"[NbConvertApp] Writing 31073 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":720.689756579,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":721.324233535,"data":"[NbConvertApp] Writing 352118 bytes to __results__.html\n"}
+]

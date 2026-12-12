@@ -6,3 +6,4 @@ DeBERTa-v3-large diagnostic,measured,4000,,47.62,2.86,4.66,reports/v8/final_repo
 Class-tagged GPT likelihood,author estimate,,not verified,not verified,not verified,not verified,public dataset description,author reports T4 time; no LLMPrint measurement
 CL5/CL6 readers,not measured,,,,,,V8.2,not executed
 Native Q8,not measured,,,,,,V8.2,not executed
+Llama32 official-only pilot,measured notebook wall time,540,not separately timed,177.159 training,2.207,9.569,private Kaggle notebook v2,one fold plus visible 3-row inference; base loading was not separately timed

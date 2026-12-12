@@ -1,0 +1,12 @@
+{
+  "verification": "passed",
+  "official_train_sha256": "40a22ce8d88c5f46feb4637a099db815bef5f713ffe53e89dbe1b7b21de77707",
+  "rows": 540,
+  "classes": 18,
+  "held_prompt_groups": 30,
+  "class_order_match": true,
+  "probability_rows_normalized": true,
+  "replayed_balanced_accuracy": 0.18148148148148147,
+  "replayed_macro_f1": 0.10558829041583065,
+  "maximum_row_sum_error": 1.3285898603498936e-07
+}

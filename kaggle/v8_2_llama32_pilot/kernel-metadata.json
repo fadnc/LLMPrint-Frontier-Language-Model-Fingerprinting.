@@ -1,0 +1,24 @@
+{
+  "id": "fad1928/llmprint-v8-2-llama32-official-only-pilot",
+  "title": "LLMPrint V8-2 Llama32 Official Only Pilot",
+  "code_file": "llama32_official_only_pilot.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": [
+    "nlp",
+    "llmprint",
+    "llama"
+  ],
+  "dataset_sources": [
+    "aikhmelnytskyy/name-that-llm-cl5-bases-cpu-dataset"
+  ],
+  "competition_sources": [
+    "name-that-llm"
+  ],
+  "kernel_sources": [],
+  "model_sources": []
+}

@@ -1,0 +1,41 @@
+[{"stream_name":"stderr","time":6.897186985,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":6.8972377,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":6.897242461,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":6.8972451249999995,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":7.460541751,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.460569932,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.460574523,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.460583126,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":32.315066145,"data":"{'python': '3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]', 'torch': '2.11.0+cu130', 'transformers': '5.20.2', 'gpu': 'Tesla T4', 'vram_gb': 15.64}\n"}
+,{"stream_name":"stdout","time":32.315123409,"data":"{'train_rows': 2699, 'test_rows': 3, 'classes': 18, 'fit_rows': 2159, 'validation_rows': 540, 'held_prompt_groups': 30, 'prompt_overlap': 0}\n"}
+,{"stream_name":"stdout","time":32.820550256,"data":"{'base_dir': '/kaggle/input/datasets/aikhmelnytskyy/name-that-llm-cl5-bases-cpu-dataset/ntl_bases/m01', 'base_revision': 'd4446454d87d51aa42e1fb174f25acc5f8762331', 'base_license_note': 'Layers 0..13 of 28 (+ embeddings, tokenizer) of unsloth/Llama-3.2-3B (revision d4446454d87d51aa42e1fb174f25acc5f8762331), saved unchanged in bf16 for offline inference.\\nLicense of the original model: llama3.2. The full terms and any required attribution: https://huggingface.co/unsloth/Llama-3.2-3B (license files copied here if the repo has them).'}\n"}
+,{"stream_name":"stdout","time":525.165636624,"data":"{'step': 100, 'steps': 1080, 'mean_loss_so_far': 3.34155, 'elapsed_s': 14, 'peak_vram_gb': 9.47}\n"}
+,{"stream_name":"stdout","time":537.399070534,"data":"{'step': 200, 'steps': 1080, 'mean_loss_so_far': 3.18522, 'elapsed_s': 26, 'peak_vram_gb': 9.47}\n"}
+,{"stream_name":"stdout","time":550.183433971,"data":"{'step': 300, 'steps': 1080, 'mean_loss_so_far': 3.11411, 'elapsed_s': 39, 'peak_vram_gb': 9.47}\n"}
+,{"stream_name":"stdout","time":563.176464543,"data":"{'step': 400, 'steps': 1080, 'mean_loss_so_far': 3.05877, 'elapsed_s': 52, 'peak_vram_gb': 9.47}\n"}
+,{"stream_name":"stdout","time":576.600219321,"data":"{'step': 500, 'steps': 1080, 'mean_loss_so_far': 3.00516, 'elapsed_s': 65, 'peak_vram_gb': 9.57}\n"}
+,{"stream_name":"stdout","time":590.80356305,"data":"{'step': 600, 'steps': 1080, 'mean_loss_so_far': 2.9639, 'elapsed_s': 79, 'peak_vram_gb': 9.57}\n"}
+,{"stream_name":"stdout","time":605.898646243,"data":"{'step': 700, 'steps': 1080, 'mean_loss_so_far': 2.92717, 'elapsed_s': 94, 'peak_vram_gb': 9.57}\n"}
+,{"stream_name":"stdout","time":622.020268106,"data":"{'step': 800, 'steps': 1080, 'mean_loss_so_far': 2.87952, 'elapsed_s': 110, 'peak_vram_gb': 9.57}\n"}
+,{"stream_name":"stdout","time":638.191679929,"data":"{'step': 900, 'steps': 1080, 'mean_loss_so_far': 2.83527, 'elapsed_s': 127, 'peak_vram_gb': 9.57}\n"}
+,{"stream_name":"stdout","time":653.712089693,"data":"{'step': 1000, 'steps': 1080, 'mean_loss_so_far': 2.79546, 'elapsed_s': 142, 'peak_vram_gb': 9.57}\n"}
+,{"stream_name":"stdout","time":688.653482992,"data":"{\n"}
+,{"stream_name":"stdout","time":688.653520634,"data":"  \"balanced_accuracy\": 0.18148148148148147,\n"}
+,{"stream_name":"stdout","time":688.653533734,"data":"  \"macro_f1\": 0.10558829041583065,\n"}
+,{"stream_name":"stdout","time":688.653549532,"data":"  \"validation_rows\": 540,\n"}
+,{"stream_name":"stdout","time":688.653557875,"data":"  \"held_groups\": 30,\n"}
+,{"stream_name":"stdout","time":688.653563338,"data":"  \"training_seconds\": 177.159,\n"}
+,{"stream_name":"stdout","time":688.653567641,"data":"  \"peak_vram_allocated_gb\": 9.069,\n"}
+,{"stream_name":"stdout","time":688.653576262,"data":"  \"peak_vram_reserved_gb\": 9.569,\n"}
+,{"stream_name":"stdout","time":688.65358114,"data":"  \"peak_cpu_rss_gb\": 2.207\n"}
+,{"stream_name":"stdout","time":688.653585327,"data":"}\n"}
+,{"stream_name":"stdout","time":688.653589345,"data":"{'visible_test_inference_rows': 3, 'probability_shape': [3, 18], 'all_rows_normalized': True}\n"}
+,{"stream_name":"stderr","time":694.419808833,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":694.419836418,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":694.550398831,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":694.550422944,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":695.33233391,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":695.407141715,"data":"[NbConvertApp] Writing 29733 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":697.909891539,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":698.435336351,"data":"[NbConvertApp] Writing 352384 bytes to __results__.html\n"}
+]

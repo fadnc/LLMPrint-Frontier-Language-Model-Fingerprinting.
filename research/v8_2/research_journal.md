@@ -12,7 +12,10 @@
 - Kaggle submissions history reverified V7 submission `59707527` at public BA `0.586`.
 - No additional neural reader was run on Kaggle in this checkpoint. Newly supplied trained readers are held for source rights, metadata conflicts, checkpoint selection bias or inaccessible files. V7 remains champion.
 - Added isolated feature/mass-preservation helpers and six passing tests; Ruff passes.
+- A first private Kaggle Llama32 official-only pilot (version 1) reached the training loop but fp16 trainable weights caused NaN loss. The actual traceback was retrieved and investigated.
+- Repaired training precision (fp32 trainable layers/final norm with fp16 autocast and gradient scaling) and reran as notebook version 2. Kaggle reported COMPLETE: one fixed fold, 540 held-out rows/30 prompts, BA 0.1815, macro F1 0.1056, training 177.159 s, peak reserved VRAM 9.569 GB, peak process RSS 2.207 GB. Visible three-row inference was finite and normalized.
+- Retrieved and independently replayed the probability artifact against the official training SHA-256; class order, indices, group count and metrics matched. Weak result rejected as a production candidate.
 
 ### Decision
 
-Do not submit or launch large-reader inference yet. Next eligible step is to resolve class-tagged panel source provenance and applicable output terms, or obtain an inference artifact with clear source rights and a leakage-safe evaluation/deployment recipe. Then run its genuine model path on a private Kaggle GPU diagnostic; do not substitute the saved head check for that run.
+Do not submit the pilot. Next eligible step is to resolve class-tagged panel source provenance and applicable output terms, or obtain an inference artifact with clear source rights and a leakage-safe evaluation/deployment recipe. V7 remains champion; there are no V7-aligned OOF probabilities for learned ensemble fitting.
