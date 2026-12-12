@@ -44,13 +44,15 @@
     "notebook_url": "https://www.kaggle.com/code/fad1928/llmprint-v9a-v7-atlas",
     "execution_status": "COMPLETE: three visible test rows; valid submission.parquet; 312s notebook runtime",
     "queued_version": 2,
-    "submission_id": null
+    "submission_id": "59774444",
+    "submission_status": "PENDING",
+    "public_balanced_accuracy": null
   },
   "tests": {
     "v9_tests": "6 passed",
     "ruff": "passed",
     "reference_likelihood_notebook": "generated and statically compiled; not uploaded or run"
   },
-  "submissions_made": [],
+  "submissions_made": ["59774444"],
   "preserved_user_changes": true
 }
