@@ -1,0 +1,3 @@
+candidate,rows,v7_seconds,atlas_seconds,encoder_seconds,fusion_seconds,total_seconds,peak_ram_gb,peak_vram_gb,status,evidence,notes
+V9-A,3,,,,,,,,prepared,not_run,Initial private diagnostic; no blend yet
+V9-A,4000,,,,,,,,not_started,not_run,Full-size production feasibility gate

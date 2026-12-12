@@ -1,0 +1,2 @@
+experiment,reference_model,feature_set,evaluation,rows,balanced_accuracy,macro_f1,log_loss,brier,ece,status,notes
+V9-RL00,Qwen3-8B-Base,causal passage likelihood summary,official StratifiedGroupKFold grouped by prompt_id,,,,,,,not_started,No V7-aligned OOF matrix; evaluate standalone only first

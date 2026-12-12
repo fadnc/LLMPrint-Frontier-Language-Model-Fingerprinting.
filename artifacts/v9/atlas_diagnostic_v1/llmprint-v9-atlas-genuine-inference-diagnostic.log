@@ -1,0 +1,96 @@
+[{"stream_name":"stderr","time":5.785433189,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":5.785468279,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":6.568170115,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":6.568197509,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":6.568202338,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":6.568206587,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":7.133500091,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.1335303,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.133535093,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.133539247,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":26.724965862,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":26.725744702,"data":"  File \"\u003cstring\u003e\", line 1, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":26.726930308,"data":"    import sys;import papermill as pm;pm.execute_notebook(\"__notebook__.ipynb\",\"__notebook__.ipynb\",progress_bar=False,log_output=True,stdout_file=sys.stdout,stderr_file=sys.stderr,allow_errors=False,timeout=43200)\n"}
+,{"stream_name":"stderr","time":26.726958322,"data":"                                      ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":26.726963849,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 131, in execute_notebook\n"}
+,{"stream_name":"stderr","time":26.726968533,"data":"    raise_for_execution_errors(nb, output_path)\n"}
+,{"stream_name":"stderr","time":26.726972917,"data":"    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":26.726977098,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 251, in raise_for_execution_errors\n"}
+,{"stream_name":"stderr","time":26.726981385,"data":"    raise error\n"}
+,{"stream_name":"stderr","time":26.72698581,"data":"papermill.exceptions.PapermillExecutionError: \n"}
+,{"stream_name":"stderr","time":26.726989999,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":26.72699444,"data":"Exception encountered at \"In [1]\":\n"}
+,{"stream_name":"stderr","time":26.726998865,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":26.727003373,"data":"AssertionError                            Traceback (most recent call last)\n"}
+,{"stream_name":"stderr","time":26.727007181,"data":"/tmp/ipykernel_22/1605485451.py in \u003ccell line: 0\u003e()\n"}
+,{"stream_name":"stderr","time":26.727011928,"data":"     24 ]\n"}
+,{"stream_name":"stderr","time":26.727033342,"data":"     25 assert torch.cuda.is_available(), \"ATLAS requires Kaggle GPU\"\n"}
+,{"stream_name":"stderr","time":26.727037526,"data":"---\u003e 26 assert (ATLAS_ROOT / \"adapters.safetensors\").is_file(), f\"Missing adapter under {ATLAS_ROOT}\"\n"}
+,{"stream_name":"stderr","time":26.727041773,"data":"     27 assert (BASE_ROOT / \"config.json\").is_file(), f\"Missing pinned Qwen base under {BASE_ROOT}\"\n"}
+,{"stream_name":"stderr","time":26.727045834,"data":"     28 test = pd.read_csv(COMP_ROOT / \"test.csv\")\n"}
+,{"stream_name":"stderr","time":26.727049524999998,"data":"\n"}
+,{"stream_name":"stderr","time":26.727053042,"data":"AssertionError: Missing adapter under /kaggle/input/ntl-atlas-qwen3-8b-v1/atlas_adapter/atlas_adapter\n"}
+,{"stream_name":"stderr","time":26.727056893,"data":"\n"}
+,{"stream_name":"stderr","time":28.846646112,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":28.846689751,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":28.978232812999998,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":28.978253139,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":29.757982378,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":29.803136126,"data":"[NbConvertApp] ERROR | Notebook JSON is invalid: Additional properties are not allowed ('execution_count', 'outputs' were unexpected)\n"}
+,{"stream_name":"stderr","time":29.803156143,"data":"\n"}
+,{"stream_name":"stderr","time":29.803160552,"data":"Failed validating 'additionalProperties' in markdown_cell:\n"}
+,{"stream_name":"stderr","time":29.803164316,"data":"\n"}
+,{"stream_name":"stderr","time":29.803167809,"data":"On instance['cells'][1]:\n"}
+,{"stream_name":"stderr","time":29.803171416,"data":"{'cell_type': 'markdown',\n"}
+,{"stream_name":"stderr","time":29.803175051,"data":" 'execution_count': None,\n"}
+,{"stream_name":"stderr","time":29.80317861,"data":" 'id': 'f2c36485',\n"}
+,{"stream_name":"stderr","time":29.803182065,"data":" 'metadata': {'papermill': {'duration': 0.002528,\n"}
+,{"stream_name":"stderr","time":29.803185794,"data":"                            'end_time': '2026-12-12T10:42:54.899881+00:00',\n"}
+,{"stream_name":"stderr","time":29.803189649,"data":"                            'exception': False,\n"}
+,{"stream_name":"stderr","time":29.803193314,"data":"                            'start_time': '2026-12-12T10:42:54.897353+00:00',\n"}
+,{"stream_name":"stderr","time":29.803197221,"data":"                            'status': 'completed'},\n"}
+,{"stream_name":"stderr","time":29.803200874,"data":"              'tags': []},\n"}
+,{"stream_name":"stderr","time":29.803204356,"data":" 'outputs': ['...0 outputs...'],\n"}
+,{"stream_name":"stderr","time":29.80320798,"data":" 'source': '# LLMPrint V9 ATLAS genuine-inference diagnostic\\n'\n"}
+,{"stream_name":"stderr","time":29.803211656,"data":"           '\\n'\n"}
+,{"stream_name":"stderr","time":29.803215474,"data":"           'This private, ...'}\n"}
+,{"stream_name":"stderr","time":29.833759749,"data":"[NbConvertApp] ERROR | Notebook JSON is invalid: Additional properties are not allowed ('execution_count', 'outputs' were unexpected)\n"}
+,{"stream_name":"stderr","time":29.833779774,"data":"\n"}
+,{"stream_name":"stderr","time":29.833783992,"data":"Failed validating 'additionalProperties' in markdown_cell:\n"}
+,{"stream_name":"stderr","time":29.833799945,"data":"\n"}
+,{"stream_name":"stderr","time":29.833803652,"data":"On instance['cells'][0]:\n"}
+,{"stream_name":"stderr","time":29.833807304,"data":"{'cell_type': 'markdown',\n"}
+,{"stream_name":"stderr","time":29.833810822,"data":" 'execution_count': None,\n"}
+,{"stream_name":"stderr","time":29.833814227,"data":" 'id': 'f2c36485',\n"}
+,{"stream_name":"stderr","time":29.833817821,"data":" 'metadata': {'papermill': {'duration': 0.002528,\n"}
+,{"stream_name":"stderr","time":29.833821596,"data":"                            'end_time': '2026-12-12T10:42:54.899881+00:00',\n"}
+,{"stream_name":"stderr","time":29.833825425,"data":"                            'exception': False,\n"}
+,{"stream_name":"stderr","time":29.833829067,"data":"                            'start_time': '2026-12-12T10:42:54.897353+00:00',\n"}
+,{"stream_name":"stderr","time":29.833832802,"data":"                            'status': 'completed'},\n"}
+,{"stream_name":"stderr","time":29.833836523,"data":"              'tags': []},\n"}
+,{"stream_name":"stderr","time":29.833840142,"data":" 'outputs': ['...0 outputs...'],\n"}
+,{"stream_name":"stderr","time":29.833843795,"data":" 'source': '# LLMPrint V9 ATLAS genuine-inference diagnostic\\n'\n"}
+,{"stream_name":"stderr","time":29.833847569,"data":"           '\\n'\n"}
+,{"stream_name":"stderr","time":29.83385118,"data":"           'This private, ...'}\n"}
+,{"stream_name":"stderr","time":29.834434083,"data":"[NbConvertApp] Writing 20360 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":32.43037059,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":32.473293172,"data":"[NbConvertApp] ERROR | Notebook JSON is invalid: Additional properties are not allowed ('execution_count', 'outputs' were unexpected)\n"}
+,{"stream_name":"stderr","time":32.473318458,"data":"\n"}
+,{"stream_name":"stderr","time":32.473321744,"data":"Failed validating 'additionalProperties' in markdown_cell:\n"}
+,{"stream_name":"stderr","time":32.47332437,"data":"\n"}
+,{"stream_name":"stderr","time":32.473326592,"data":"On instance['cells'][0]:\n"}
+,{"stream_name":"stderr","time":32.473329025,"data":"{'cell_type': 'markdown',\n"}
+,{"stream_name":"stderr","time":32.473335644,"data":" 'execution_count': None,\n"}
+,{"stream_name":"stderr","time":32.4733381,"data":" 'id': 'f2c36485',\n"}
+,{"stream_name":"stderr","time":32.47334057,"data":" 'metadata': {'papermill': {'duration': 0.002528,\n"}
+,{"stream_name":"stderr","time":32.473342972,"data":"                            'end_time': '2026-12-12T10:42:54.899881+00:00',\n"}
+,{"stream_name":"stderr","time":32.47334543,"data":"                            'exception': False,\n"}
+,{"stream_name":"stderr","time":32.473347795,"data":"                            'start_time': '2026-12-12T10:42:54.897353+00:00',\n"}
+,{"stream_name":"stderr","time":32.473350957,"data":"                            'status': 'completed'},\n"}
+,{"stream_name":"stderr","time":32.473368093,"data":"              'tags': []},\n"}
+,{"stream_name":"stderr","time":32.473371935,"data":" 'outputs': ['...0 outputs...'],\n"}
+,{"stream_name":"stderr","time":32.47337571,"data":" 'source': '# LLMPrint V9 ATLAS genuine-inference diagnostic\\n'\n"}
+,{"stream_name":"stderr","time":32.473379895,"data":"           '\\n'\n"}
+,{"stream_name":"stderr","time":32.473384229,"data":"           'This private, ...'}\n"}
+,{"stream_name":"stderr","time":32.945687732,"data":"[NbConvertApp] Writing 333898 bytes to __results__.html\n"}
+]

@@ -1,0 +1,45 @@
+{
+  "research_phase": "V9 champion-centric neural ensemble and likelihood expansion",
+  "branch": "research/v9-champion-centric-ensemble",
+  "base_commit": "41cae26",
+  "champion": {
+    "version": "V7 Qwen",
+    "submission_id": "59707527",
+    "public_balanced_accuracy": 0.586,
+    "notebook": "fad1928/llmprint-v7-two-stage-qwen3-lora",
+    "version_number": 5
+  },
+  "kaggle": {
+    "cli_version": "2.2.5",
+    "authenticated_username": "fad1928",
+    "competition_access_verified": true,
+    "gpu_quota_hours_remaining": 29.46,
+    "gpu_quota_refresh": "2026-12-19T00:00:00+00:00",
+    "submission_quota": "not exposed by the authenticated CLI history command"
+  },
+  "atlas": {
+    "dataset": "josephadamski91/ntl-atlas-qwen3-8b-v1",
+    "dataset_version": 1,
+    "dataset_id": 12657014,
+    "base_model": "qwen-lm/qwen-3/Transformers/8b-base/1",
+    "base_instance_version_id": 363140,
+    "base_revision": "49e3418fbbbca6ecbdf9608b4d22e5a407081db4",
+    "adapter_sha256_expected": "29e9b32e09679ae4e3b2cdf0729c7011ecee730fdb0f20982593af0b40806106",
+    "training_data_sha256": "40a22ce8d88c5f46feb4637a099db815bef5f713ffe53e89dbe1b7b21de77707",
+    "diagnostic_kernel": "fad1928/llmprint-v9-atlas-genuine-inference-diagnostic",
+    "diagnostic_kernel_version": 3,
+    "diagnostic_kernel_status": "QUEUED",
+    "previous_failures": [
+      "Version 1: ATLAS mount used unqualified path; actual Kaggle mount includes owner namespace.",
+      "Version 2: runtime verifier read a nonexistent files key from checkpoint.json instead of atlas_bundle.json."
+    ],
+    "inference_execution": "queued_not_run",
+    "inference_score": null
+  },
+  "tests": {
+    "v9_tests": "3 passed",
+    "ruff": "passed"
+  },
+  "submissions_made": [],
+  "preserved_user_changes": true
+}

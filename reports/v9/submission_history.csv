@@ -1,0 +1,3 @@
+candidate,notebook,version,submission_id,public_balanced_accuracy,status
+V7,fad1928/llmprint-v7-two-stage-qwen3-lora,5,59707527,0.586,verified champion
+V9-A,,,,,not submitted

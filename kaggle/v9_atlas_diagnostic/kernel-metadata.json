@@ -1,0 +1,20 @@
+{
+  "id": "fad1928/llmprint-v9-atlas-genuine-inference-diagnostic",
+  "title": "LLMPrint V9 Atlas Genuine Inference Diagnostic",
+  "code_file": "diagnostic_v9_atlas.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": false,
+  "dataset_sources": [
+    "josephadamski91/ntl-atlas-qwen3-8b-v1"
+  ],
+  "competition_sources": [
+    "name-that-llm"
+  ],
+  "kernel_sources": [],
+  "model_sources": [
+    "qwen-lm/qwen-3/Transformers/8b-base/1"
+  ]
+}

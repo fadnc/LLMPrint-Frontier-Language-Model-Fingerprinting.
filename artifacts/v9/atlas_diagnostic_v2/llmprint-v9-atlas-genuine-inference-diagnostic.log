@@ -1,0 +1,59 @@
+[{"stream_name":"stderr","time":6.934240688,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":6.934294724,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":6.934300564,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":6.934304074,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":7.485281669,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.485313387,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.485318301,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.485322127,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":24.411679017,"data":"RELEASE v9-atlas-diagnostic-r1\n"}
+,{"stream_name":"stdout","time":24.412897796,"data":"PYTHON 3.13.16 TORCH 2.11.0+cu130 TRANSFORMERS 5.20.2\n"}
+,{"stream_name":"stdout","time":24.447474297,"data":"GPU {\"count\": 2, \"memory_bytes\": [15636037632, 15636037632], \"names\": [\"Tesla T4\", \"Tesla T4\"]}\n"}
+,{"stream_name":"stdout","time":24.448391056,"data":"INPUT_ROWS 3 VISIBLE_DIAGNOSTIC_ROWS 3\n"}
+,{"stream_name":"stdout","time":24.461519091,"data":"Writing /kaggle/working/v9_atlas_reader.py\n"}
+,{"stream_name":"stderr","time":28.083746604,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":28.084359414,"data":"  File \"\u003cstring\u003e\", line 1, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":28.084367849,"data":"    import sys;import papermill as pm;pm.execute_notebook(\"__notebook__.ipynb\",\"__notebook__.ipynb\",progress_bar=False,log_output=True,stdout_file=sys.stdout,stderr_file=sys.stderr,allow_errors=False,timeout=43200)\n"}
+,{"stream_name":"stderr","time":28.084371632,"data":"                                      ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":28.084374441,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 131, in execute_notebook\n"}
+,{"stream_name":"stderr","time":28.084377052,"data":"    raise_for_execution_errors(nb, output_path)\n"}
+,{"stream_name":"stderr","time":28.084379368,"data":"    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":28.08438171,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 251, in raise_for_execution_errors\n"}
+,{"stream_name":"stderr","time":28.084384147,"data":"    raise error\n"}
+,{"stream_name":"stderr","time":28.084386435,"data":"papermill.exceptions.PapermillExecutionError: \n"}
+,{"stream_name":"stderr","time":28.084388728,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":28.084391158,"data":"Exception encountered at \"In [3]\":\n"}
+,{"stream_name":"stderr","time":28.084393654,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":28.084411058,"data":"KeyError                                  Traceback (most recent call last)\n"}
+,{"stream_name":"stderr","time":28.084415022,"data":"/tmp/ipykernel_23/1803472094.py in \u003ccell line: 0\u003e()\n"}
+,{"stream_name":"stderr","time":28.084418987,"data":"     20 )\n"}
+,{"stream_name":"stderr","time":28.08443197,"data":"     21 load_started = time.perf_counter()\n"}
+,{"stream_name":"stderr","time":28.084435743,"data":"---\u003e 22 reader.load()\n"}
+,{"stream_name":"stderr","time":28.084439035,"data":"     23 load_seconds = time.perf_counter() - load_started\n"}
+,{"stream_name":"stderr","time":28.08444242,"data":"     24 texts = test[\"text\"].fillna(\"\").astype(str).tolist()[:3]\n"}
+,{"stream_name":"stderr","time":28.084445932,"data":"\n"}
+,{"stream_name":"stderr","time":28.084463837,"data":"/kaggle/working/v9_atlas_reader.py in load(self)\n"}
+,{"stream_name":"stderr","time":28.084466473,"data":"    113         ):\n"}
+,{"stream_name":"stderr","time":28.084468727,"data":"    114             raise ValueError(\"Mounted base is not the pinned Qwen3-8B architecture\")\n"}
+,{"stream_name":"stderr","time":28.084471182,"data":"--\u003e 115         cfg = self._verify_package()\n"}
+,{"stream_name":"stderr","time":28.084473492,"data":"    116         if str(self.package_root) not in sys.path:\n"}
+,{"stream_name":"stderr","time":28.084475758,"data":"    117             sys.path.insert(0, str(self.package_root))\n"}
+,{"stream_name":"stderr","time":28.084478019,"data":"\n"}
+,{"stream_name":"stderr","time":28.084480134,"data":"/kaggle/working/v9_atlas_reader.py in _verify_package(self)\n"}
+,{"stream_name":"stderr","time":28.084482414,"data":"     89         if bundle.get(\"files\", {}).get(\"checkpoint.json\") != ATLAS_CHECKPOINT_SHA256:\n"}
+,{"stream_name":"stderr","time":28.084484928,"data":"     90             raise ValueError(\"ATLAS bundle and checkpoint manifest disagree\")\n"}
+,{"stream_name":"stderr","time":28.084487313,"data":"---\u003e 91         for relative, expected in checkpoint[\"files\"].items():\n"}
+,{"stream_name":"stderr","time":28.084490245,"data":"     92             path = self.package_root / relative\n"}
+,{"stream_name":"stderr","time":28.084492917,"data":"     93             if not path.is_file():\n"}
+,{"stream_name":"stderr","time":28.08450832,"data":"\n"}
+,{"stream_name":"stderr","time":28.084512097,"data":"KeyError: 'files'\n"}
+,{"stream_name":"stderr","time":28.084515893,"data":"\n"}
+,{"stream_name":"stderr","time":30.144189445,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":30.14422344,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":30.273707276,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":30.273738296,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":31.222106814,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":31.293226545,"data":"[NbConvertApp] Writing 25132 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":33.988024085,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":34.498711614,"data":"[NbConvertApp] Writing 340014 bytes to __results__.html\n"}
+]
