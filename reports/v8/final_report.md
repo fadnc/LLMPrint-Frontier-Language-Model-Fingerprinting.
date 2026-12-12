@@ -87,3 +87,8 @@ The V8-A production notebook is a draft only. No V8 reader candidate is qualifie
 - Runtime results: `research/v8/kaggle_output/v8_encoder_runtime.csv`
 - Artifact manifest: `research/v8/kaggle_output/v8_encoder_manifest.json`
 - Integrated run logs: `research/v8/v8a_output/version_1_kaggle_log.txt`
+
+
+## Additional public OOF evidence
+
+A forensic audit verified the explicit five-fold Qwen3-8B LoRA OOF indices and logits from the Utkarsh artifact: BA 0.5594, macro F1 0.5545, log loss 1.2483. A second Lightning Qwen/encoder package has a verifiable nested prompt-group fold plan, matching official-train checksum and exact row alignment; its nested context-6 BA replays to 0.5716 (calibrated 0.5749). These are local official-corpus validation results from public artifacts, not Kaggle scores. The former still needs source-pool rights review; the latter is batch-context-dependent and neither can be tested for complementary correction against V7 because V7 has no valid OOF matrix. No model is promoted. V7 remains at verified public BA 0.586. See [the audit](public_oof_reader_audit.md) and [metrics](public_oof_reader_metrics.csv).

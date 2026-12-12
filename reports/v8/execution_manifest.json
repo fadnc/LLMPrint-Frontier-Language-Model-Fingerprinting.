@@ -199,5 +199,16 @@
     "metrics_file": "reports/v8/l24_oof_metrics_exploratory.csv",
     "report": "reports/v8/l24_oof_forensic_audit.md",
     "source_report": "research/v8/public_pipeline_findings.md"
+  },
+  "public_oof_audit": {
+    "report": "reports/v8/public_oof_reader_audit.md",
+    "metrics_csv": "reports/v8/public_oof_reader_metrics.csv",
+    "machine_results": "reports/v8/public_oof_reader_audit.json",
+    "official_train_sha256": "40a22ce8d88c5f46feb4637a099db815bef5f713ffe53e89dbe1b7b21de77707",
+    "utkarsh_oof_verified": true,
+    "utkarsh_ba": 0.5593686303753418,
+    "lightning_nested_context6_ba": 0.5715734526472782,
+    "lightning_calibrated_context6_ba": 0.5749117573949789,
+    "qualification": "No candidate qualified; no V7 OOF probabilities for leakage-safe complementarity; V7 remains champion."
   }
 }
