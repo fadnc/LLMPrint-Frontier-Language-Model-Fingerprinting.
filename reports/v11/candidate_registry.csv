@@ -1,0 +1,7 @@
+candidate,architecture,evaluation_status,eligibility_status,decision
+V11-A,V9-C plus 3-way official-only Gemini specialist,NOT_EVALUATED_ON_V9,"Official-only fit; no external outputs used","Do not submit: no V9-aligned OOF and V5-based gain is small/inconclusive."
+V11-B,V9-C plus 3-way and Claude specialists,NOT_EVALUATED_ON_V9,"Claude source eligibility remains source-specific in V6 audit; no V9-aligned OOF","Do not submit: prior V6 joint correction is on V5 OOF only."
+V11-C,V9-C plus multi-depth LUSR specialist,NOT_EVALUATED_ON_V9,"Existing frozen LUSR checkpoint/cache verified","No new multi-depth model tested against V9."
+V11-D,V9-C plus public Qwen reader,NOT_RUN,"Reader checkpoint, fold provenance, and pool rights not sufficiently established","Blocked pending exact artifact and training-use evidence."
+V11-E,V9-C plus likelihood specialist,NOT_RUN,"GLM mirrors and class-tagged GPT rights unresolved","Blocked."
+V9-C,V7 plus ATLAS plus ModernBERT plus DeBERTa,COMPETITION_SCORE_VERIFIED,"Previously qualified artifacts","Retain champion at public BA 0.605 (submission 59795450)."

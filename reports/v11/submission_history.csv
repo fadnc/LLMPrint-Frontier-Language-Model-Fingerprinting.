@@ -1,0 +1,5 @@
+candidate,submission_id,public_balanced_accuracy,status,phase
+V7,59707527,0.586,COMPLETE,rollback
+V9-A,59774444,0.587,COMPLETE,previous candidate
+V9-C,59795450,0.605,COMPLETE,current champion
+V11,"","",NOT_SUBMITTED,"No V11 candidate met evidence gate; V9-C OOF unavailable and improvements on V5 baseline were inconclusive."

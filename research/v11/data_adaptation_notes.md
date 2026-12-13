@@ -1,0 +1,9 @@
+# V11 data-adaptation notes
+
+The audited V6 Tier A pool contains 21,386 examples, 21,005 Claude examples, and 381 Gemini examples across eight target labels. It is not balanced or entirely new: 4,435 normalized records overlap the external sample used in V5. The 300-record Tier B Claude lockbox is excluded from this phase and its labels are not used.
+
+The V6 audit records selected direct-route Gemini rows from the Prvsiyan extended dataset (CC BY 4.0 declaration, reconstructed prompts excluded). A V11 review of current Google terms found a broad restriction concerning use of Google-generated content to develop ML models. V6's source audit did not establish terms applicable at each row's generation time or written permission. Consequently, external-only and pooled V11 fits are quarantined from qualification and future use pending resolution; see `reports/v11/gemini_rights_review.md`. This report treats provenance, publisher license, provider terms, competition eligibility, and training-use permission as separate questions.
+
+The Gemini experiment is an adaptation comparison, not evidence that more data improves performance: for the three-way head, the external-only model underperformed official-only (0.511 vs 0.649 conditional BA), and equal-class/source pooling was 0.627. Only 381 external Google passages are available, from a single eligible source. No Gemini 3.7 external target labels were fabricated.
+
+The Claude data-scaling, source-balancing, layer fusion, and source-held-out analyses were completed in V6 and are reused as historical evidence in the V11 deliverables. They were not rerun here. The V10 sparse TF-IDF result (external pooling decreased BA) is specific to that sparse full-taxonomy setup and does not imply all external data or provider specialists are harmful.

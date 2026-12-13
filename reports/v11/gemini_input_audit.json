@@ -1,0 +1,31 @@
+{
+  "official_rows": 2699,
+  "official_classes": 18,
+  "external_admitted_rows": 381,
+  "external_class_counts": {
+    "gemini-3.1-pro-preview": 128,
+    "gemini-3.6-flash": 127,
+    "gemini-3.8-flash": 126
+  },
+  "external_source_counts": {
+    "prvsiyan/prvsiyans-extended-name-that-llm-dataset": 381
+  },
+  "external_unique_ancestries": 378,
+  "ancestry_panels_with_multiple_models": 3,
+  "external_direct_route_only": true,
+  "external_3_7_rows": 0,
+  "cache_fingerprints": {
+    "official": "858cabfe09e248784ca6b55cfd1f6567e86b539ebe22dfadd4e6e3de2ff9979f",
+    "external": "353bf01aebd212cc926ca21d41f452dc4f12d367513b2a19d25fc4c4d03d0c24"
+  },
+  "manifest_sha256": "b1ff51cda598e6487bffdf0a50d0496952d1134c69532021a192d866e9b4612f",
+  "strict_equal_publisher_attested": true,
+  "external_labels": [
+    "gemini-3.1-pro-preview",
+    "gemini-3.6-flash",
+    "gemini-3.8-flash"
+  ],
+  "prior_lockbox_used": false,
+  "provider_training_use_status": "UNRESOLVED_PENDING_GENERATION_TIME_TERMS_OR_WRITTEN_PERMISSION",
+  "external_trained_results_quarantined": true
+}

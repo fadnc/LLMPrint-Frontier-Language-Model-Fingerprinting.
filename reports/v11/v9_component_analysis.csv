@@ -1,0 +1,4 @@
+candidate,public_submission_id,public_balanced_accuracy,components,component_oof_available,valid_component_attribution,notes
+V7,59707527,0.586,"Qwen3 readers plus lexical pipeline",false,false,"Pinned rollback; no aligned V7 OOF matrix verified."
+V9-A,59774444,0.587,"V7 plus ATLAS",false,false,"Completed competition score; marginal reader contribution not isolated."
+V9-C,59795450,0.605,"V7 plus ATLAS plus ModernBERT plus DeBERTa",false,false,"Current champion; full hidden run completed but component gains cannot be attributed without aligned OOF or controlled independent evaluation."

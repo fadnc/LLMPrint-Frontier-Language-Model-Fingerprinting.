@@ -1,0 +1,22 @@
+# Fixed V11 Gemini specialist experiment budget.
+seed: 117
+fold_seeds: [42, 103, 271]
+representations:
+  - layer6_mean
+  - layer6_12_mean_concat
+specialists:
+  - name: official_four_way
+    labels: [gemini-3.1-pro-preview, gemini-3.6-flash, gemini-3.7-flash, gemini-3.8-flash]
+    arms: [official]
+  - name: covered_three_way
+    labels: [gemini-3.1-pro-preview, gemini-3.6-flash, gemini-3.8-flash]
+    arms: [official]
+    external_arms_status: QUARANTINED_PENDING_PROVIDER_TERMS_REVIEW
+  - name: flash_pair
+    labels: [gemini-3.6-flash, gemini-3.8-flash]
+    arms: [official]
+    external_arms_status: QUARANTINED_PENDING_PROVIDER_TERMS_REVIEW
+external_training_rights_cleared: false
+correction_strengths: [0.30]
+correction_modes: [arithmetic]
+bootstrap_draws: 2000

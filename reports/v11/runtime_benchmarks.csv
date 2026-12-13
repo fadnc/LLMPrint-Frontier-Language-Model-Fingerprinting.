@@ -1,0 +1,4 @@
+experiment,device,rows,measured_seconds,peak_vram_bytes,peak_ram_bytes,status,notes
+V11_Gemini_cached_specialist,CPU,2699,"","","",COMPLETED,"Elapsed time and peak process RAM were not instrumented; four environments, two representation views, and specialist arms completed. No neural backbone loaded."
+V6_LUSR_external_extraction,RTX_3050,21386,119.63,475443200,"",COMPLETED,"Historical extraction, not rerun in V11; 12-layer pooled cache."
+V9-C_full_hidden_runtime,dual_T4,"","","","",NOT_EXPOSED,"Kaggle CLI returned the completed public score but not full hidden-run duration or peak RAM/VRAM. Three-row smoke runtime is not a full-size measurement."

@@ -1,0 +1,7 @@
+# Public Qwen reader review
+
+The project page by Nihal Sulaiman describes a 38,935-passage pool drawn from 15 public datasets, filtered for formatting, duplicates, and overlap; two-stage LoRA fine-tuning of Qwen2.5-7B and GLM-4-9B; and ensembles incorporating public Qwen3, Llama, likelihood, and other components. It reports leak-free prompt-grouped OOF balanced accuracy of 0.615 for a Qwen3-8B reader and 0.596 for Llama-3.1-8B, and a public score of 0.663. The page also says the competition is ongoing and private leaderboard decides the final ranking. These are author-reported external results, not LLMPrint measurements.
+
+The page is useful for methodology: it explicitly warns that full-data-trained public members produce in-sample leakage if evaluated on the same official passages, and describes fold-specific held-out adapters for its OOF results. It does not expose a pinned, inference-ready checkpoint or downloadable fold artifacts in the public project page inspected for V11. Current repository checks likewise do not establish checkpoint-to-fold correspondence or licensing/route permission for the entire 38,935-record pool. Thus the reader and data pool were not executed or integrated in this phase. The reported result does not prove that passage count caused the score.
+
+Source: [Nihal Sulaiman, Name That LLM project page](https://nihalsulaiman.com/kaggle/name-that-llm/), accessed 2026-12-14. This is a project page, not a peer-reviewed paper or independently reproduced result.

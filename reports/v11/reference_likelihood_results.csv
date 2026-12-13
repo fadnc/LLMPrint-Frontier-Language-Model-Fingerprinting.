@@ -1,0 +1,4 @@
+experiment,status,reason
+unchanged_reference_lm_likelihood,BLOCKED,"No new causal-LM scoring run was performed in this V11 checkpoint; the existing V9 notebook is prepared but not executed, and likelihood metrics from precomputed PB115 are not a substitute for inference on fresh passages."
+class_tagged_gpt,BLOCKED,"Source-use rights and license metadata remain unresolved in V8.2/V9 notes."
+glm_5_3_and_flash,BLOCKED,"The 395.70 GB mirror set still lacks verified conversion provenance and applicable permissions."

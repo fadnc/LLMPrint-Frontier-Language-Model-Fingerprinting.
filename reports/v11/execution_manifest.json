@@ -1,0 +1,73 @@
+{
+  "phase": "LLMPrint V11 provider specialists",
+  "generated_at_utc": "2026-12-13T19:55:52.042285+00:00",
+  "branch": "research/v11-provider-specialists",
+  "head_commit_before_manifest": "128cb6afbc7c36d841830ffb3ad11738338e909a",
+  "working_tree_preserved_user_changes": true,
+  "evaluation": {
+    "environments": [
+      "original_grouped_seed_42",
+      "topic_held_out",
+      "grouped_seed_103",
+      "grouped_seed_271"
+    ],
+    "base_oof": "V5 reconstructed and checksum-pinned OOF probabilities from V6",
+    "official_rows": 2699,
+    "official_prompt_groups": 150,
+    "classes": 18,
+    "v9_oof_available": false,
+    "external_lockbox_labels_read": false
+  },
+  "specialist": {
+    "representations": [
+      "mean layer 6",
+      "mean layer 6 concatenated with mean layer 12"
+    ],
+    "classifier": "fold-local StandardScaler + LogisticRegression(C=0.12, max_iter=1000)",
+    "arms": [
+      "official-only four-class",
+      "official-only three-class",
+      "external-only three-class",
+      "equal-class/source pooled three-class",
+      "3.6/3.8 controls"
+    ],
+    "fusion": "arithmetic, mass-preserving, strength=0.30",
+    "external_gemini_37_rows": 0,
+    "google_external_training_terms_status": "UNRESOLVED; external-only and pooled exploratory run artifacts quarantined",
+    "future_external_training_enabled": false
+  },
+  "verified_file_sha256": {
+    "official_training_csv": "40a22ce8d88c5f46feb4637a099db815bef5f713ffe53e89dbe1b7b21de77707",
+    "publisher_attested_parquet": "b1ff51cda598e6487bffdf0a50d0496952d1134c69532021a192d866e9b4612f",
+    "official_mean_cache": "b34969f5be301788b8eb9a997c41bebf972ef758a605ec167eacc22d7cdf7307",
+    "external_mean_cache": "07d78504c9d246eff0584197958b143db145e9aa9e93ec0c92fd811dd00ed2db",
+    "gemini_results": "528a906542749a376475cfe75a47ffdfc134f8adb5c8456786ad1b580f829e8b"
+  },
+  "verified_corpus_manifest_sha256": "4f71d664aedf6a86bfcd0adb7c7f55f78401971f3b8037e857cc2ecde2d3d9e3",
+  "runtime": {
+    "execution_device": "CPU for cached-feature classifier fits",
+    "backbone_loaded": false,
+    "elapsed_seconds": null,
+    "peak_ram_bytes": null,
+    "reason": "The run was not instrumented for wall time or process peak RAM; no precise values are inferred.",
+    "historical_lusr_external_extraction_seconds": 119.63128220001818,
+    "historical_lusr_peak_vram_bytes": 475443200
+  },
+  "deployment": {
+    "candidate_submitted": false,
+    "reason": "No V9-aligned OOF matrix; V5-based gains are small and prompt-bootstrap intervals cross zero.",
+    "production_champion": {
+      "version": "V9-C",
+      "submission_id": "59795450",
+      "public_balanced_accuracy": 0.605
+    },
+    "authenticated_submission_history_checked": true,
+    "submission_quota_remaining": null,
+    "submission_quota_note": "The supported Kaggle CLI reports submission history but not remaining daily competition submissions.",
+    "gpu_quota_last_checked": {
+      "remaining_hours": 27.1,
+      "total_hours": 30.0,
+      "refresh_utc": "2026-12-19T00:00:00+00:00"
+    }
+  }
+}
