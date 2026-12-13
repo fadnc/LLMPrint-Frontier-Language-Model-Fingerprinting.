@@ -60,3 +60,7 @@ Local verification passed 17 unit tests. To run or resume the same deployment, s
 The diagnostic never enters the submission queue. A production version advances only when its preceding variant has returned a score.
 
 The official competition pages retrieved through the Kaggle SDK allow publicly available pretrained models and require offline notebooks, a nine-hour runtime limit, and a Parquet output. The rules do not prohibit comparing unlabeled test passages within a batch. Variant D uses only the mounted test texts for those comparisons. [Competition rules](https://www.kaggle.com/competitions/name-that-llm/rules)
+
+## Later release history (verified 2026-12-13)
+
+The earlier deployment snapshot above is historical and ended at V4. Subsequent authenticated Kaggle results are recorded in [`submission_history.csv`](submission_history.csv): V5 scored 0.409 (59683300), V6 0.419 (59699955), V7 Qwen 0.586 (59707527), V9-A 0.587 (59774444), and V9-C 0.605 (59795450). V9-C is the latest verified public-score best. V7 remains retained as a rollback; the public score does not establish private-leaderboard performance.

@@ -1,5 +1,15 @@
 # V9 research journal
 
+## 2026-12-13 — V9-C competition result and handoff
+
+- Authenticated Kaggle history returned V9-C submission `59795450` as COMPLETE with public balanced accuracy **0.605**.
+- This is +0.018 over V9-A (`59774444`, 0.587) and +0.019 over V7 (`59707527`, 0.586). V9-C becomes the highest verified public candidate; V7 remains pinned as immutable rollback.
+- This score establishes a successful full hidden-test rerun. Kaggle's CLI response does not expose the full rerun runtime or peak resource use. The earlier three-visible-row run remains only a smoke test.
+- The result does not identify which added component caused the gain: V9-B was not submitted, V7 has no aligned OOF matrix, and V9-C uses a fixed exploratory blend. Public score is not an independent internal validation estimate.
+- Reviewed the previously missing screenshot after it appeared in the workspace. It shows a 556.85 GB mounted set including Open Pool, supplementary generation pools, reader artifacts, and GLM shards. These are overlapping inputs, not automatically independent datasets; the strict V6 corpus audit still admits 21,386 rows across eight labels and leaves 470,154 rows quarantined/evaluation/duplicate citations.
+- V10 should test the marginal value of legally admitted, class-covered external sources with fold-specific readers and source-held-out evaluation. Do not treat pool size or attachment size as evidence of predictive value. The GLM mirror collection remains on hold pending artifact rights and provenance.
+- Target 0.700 remains aspirational; current best verified public BA is 0.605.
+
 ## 2026-12-13 — V9-B/C execution checkpoint
 
 - Verified V9-A submission `59774444` at public BA 0.587; V7 remains the immutable production fallback at 0.586.

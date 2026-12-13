@@ -7,3 +7,8 @@ E,59626558,2026-12-10 00:21:21.797000,LLMPrint V2.2 pinned E notebook v1,Submiss
 V3,59627476,2026-12-10 00:49:31.833000,LLMPrint V3 topic-residual notebook v1,SubmissionStatus.COMPLETE,0.371,
 V31A,59628151,2026-12-10 01:13:23.517000,LLMPrint V3.1a Claude specialist notebook v1,SubmissionStatus.COMPLETE,0.373,
 V4,59639863,2026-12-10 06:53:40.407000,LLMPrint V4 independent LUAR-Claude notebook v1,SubmissionStatus.COMPLETE,0.401,
+V5,59683300,2026-12-11 03:36:41.243000,LLMPrint V5 pooled Claude specialist,SubmissionStatus.COMPLETE,0.409,
+V6,59699955,2026-12-11 11:19:44.007000,LLMPrint V6 multi-layer Claude specialist notebook v1,SubmissionStatus.COMPLETE,0.419,
+V7,59707527,2026-12-11 15:12:32.793000,LLMPrint V7 two-stage Qwen3 8B+14B LoRA,SubmissionStatus.COMPLETE,0.586,
+V9-A,59774444,2026-12-12 21:57:00.590000,LLMPrint V9-A V7 plus ATLAS,SubmissionStatus.COMPLETE,0.587,
+V9-C,59795450,2026-12-13 07:36:30.883000,LLMPrint V9-C V7 plus ATLAS ModernBERT DeBERTa,SubmissionStatus.COMPLETE,0.605,
