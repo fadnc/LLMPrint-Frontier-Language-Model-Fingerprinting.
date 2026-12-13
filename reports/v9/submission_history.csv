@@ -1,3 +1,4 @@
 candidate,notebook,version,submission_id,public_balanced_accuracy,status
 V7,fad1928/llmprint-v7-two-stage-qwen3-lora,5,59707527,0.586,verified champion
-V9-A,fad1928/llmprint-v9a-v7-atlas,2,59774444,,pending
+V9-A,fad1928/llmprint-v9a-v7-atlas,2,59774444,0.587,complete
+V9-C,fad1928/llmprint-v9c-v7-atlas-encoders,1,59795450,,pending

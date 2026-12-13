@@ -1,5 +1,14 @@
 # V9 research journal
 
+## 2026-12-13 — V9-B/C execution checkpoint
+
+- Verified V9-A submission `59774444` at public BA 0.587; V7 remains the immutable production fallback at 0.586.
+- Reassessed encoder eligibility as separate fields: the Kaggle package declares Apache-2.0; competition rules allow public pretrained models; the publisher's 45-source training-pool provenance is not fully independently verified; no redistribution or new training is performed. Full-data encoders remain ineligible for official-row OOF claims.
+- Built V9-B (V7 + ModernBERT + DeBERTa) and V9-C (V7 + both encoders + ATLAS) from the pinned existing inference implementations. The recipes use fixed exploratory log-probability weights and preserve V9-A's fixed ATLAS blend in C.
+- Private Kaggle genuine inference passed: B v1 ran 3 visible rows in 287.21 s; C v1 ran 3 visible rows in 352.85 s. Both checked all model artifact hashes and class mappings and emitted valid `id, model` Parquet. Visible outputs are not accuracy evidence.
+- Submitted V9-C as `59795450`; status PENDING at checkpoint. V9-B was not separately submitted due to the two-candidate V9 round limit (V9-A and V9-C).
+- Static notebook AST, CSV/JSON structure checks, Ruff, and six V9 unit tests passed.
+
 ## 2026-12-12 — Champion freeze and ATLAS gate
 
 - Created `research/v9-champion-centric-ensemble` from V8.2 commit `41cae26`; preserved all existing uncommitted user changes.

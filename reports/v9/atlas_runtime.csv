@@ -1,3 +1,5 @@
 stage,rows,status,load_seconds,inference_seconds,total_seconds,peak_process_rss_gb,peak_allocated_vram_gb,peak_reserved_vram_gb,accelerator,evidence,notes
 private_atlas_diagnostic,3,complete,50.54,10.69,61.23,1.76,7.94,8.03,2x Tesla T4,Kaggle kernel v4; artifacts/v9/atlas_diagnostic_v4/atlas_diagnostic.json,Actual three visible test passages; offline inference; no accuracy evaluation; peak VRAM reported per T4
 v9a_integrated_rehearsal,3,complete,,,,,,,"2x Tesla T4",Kaggle kernel v2 logs,End-to-end notebook runtime 312s; actual V7 plus ATLAS pipeline and valid three-row parquet; no full-size runtime or accuracy evaluation
+v9b_integrated_rehearsal,3,complete,,,,,,,"2x Tesla T4",Kaggle kernel fad1928/llmprint-v9b-v7-encoders v1,End-to-end notebook runtime 287.21s; ModernBERT 1.52s stage and DeBERTa 0.33s inference; actual V7 plus both encoders; visible rows only
+v9c_integrated_rehearsal,3,complete,36.94,9.67,352.85,,,,"2x Tesla T4",Kaggle kernel fad1928/llmprint-v9c-v7-atlas-encoders v1,Actual V7 plus ModernBERT plus DeBERTa plus ATLAS; visible rows only; no accuracy evaluation

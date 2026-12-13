@@ -1,3 +1,5 @@
 candidate,rows,v7_seconds,atlas_seconds,encoder_seconds,fusion_seconds,total_seconds,peak_ram_gb,peak_vram_gb,status,evidence,notes
 V9-A,3,,,,,,,"2x Tesla T4",diagnostic_passed,Kaggle kernel v2 output,3-row visible-test execution passed with predefined arithmetic blend 0.80 V7 / 0.20 ATLAS; no accuracy claim
 V9-A,4000,,,,,,,,not_started,not_run,Full-size production feasibility gate
+V9-B,3,,,,,,,"2x Tesla T4",diagnostic_passed,Kaggle kernel v1; artifacts/v9/v9b_v1/v7_manifest.json,287.21s full notebook; three-row visible test; no accuracy claim
+V9-C,3,,,,,,,"2x Tesla T4",submitted_pending_score,Kaggle kernel v1; submission 59795450; artifacts/v9/v9c_v1/v7_manifest.json,352.85s full notebook; three-row diagnostic succeeded; competition score pending

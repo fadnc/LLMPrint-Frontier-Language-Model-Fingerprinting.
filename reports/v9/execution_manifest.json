@@ -13,9 +13,9 @@
     "cli_version": "2.2.5",
     "authenticated_username": "fad1928",
     "competition_access_verified": true,
-    "gpu_quota_hours_remaining": 28.80,
+    "gpu_quota_hours_remaining": 27.10,
     "gpu_quota_refresh": "2026-12-19T00:00:00+00:00",
-    "submission_quota": "not exposed by the authenticated CLI history command"
+    "submission_quota": "daily quota not exposed by history command; latest history shows one submission today and four remaining as of 2026-12-13"
   },
   "atlas": {
     "dataset": "josephadamski91/ntl-atlas-qwen3-8b-v1",
@@ -45,14 +45,39 @@
     "execution_status": "COMPLETE: three visible test rows; valid submission.parquet; 312s notebook runtime",
     "queued_version": 2,
     "submission_id": "59774444",
-    "submission_status": "PENDING",
-    "public_balanced_accuracy": null
+    "submission_status": "COMPLETE",
+    "public_balanced_accuracy": 0.587
+  },
+  "latest_public_best": {
+    "candidate": "V9-A",
+    "submission_id": "59774444",
+    "public_balanced_accuracy": 0.587,
+    "delta_vs_v7": 0.001,
+    "v7_retained_as_immutable_production": true
   },
   "tests": {
     "v9_tests": "6 passed",
     "ruff": "passed",
     "reference_likelihood_notebook": "generated and statically compiled; not uploaded or run"
   },
-  "submissions_made": ["59774444"],
+  "submissions_made": ["59774444", "59795450"],
+  "v9b": {
+    "notebook": "fad1928/llmprint-v9b-v7-encoders",
+    "version": 1,
+    "status": "COMPLETE: three visible rows; 287.21s; valid submission.parquet",
+    "output_manifest": "artifacts/v9/v9b_v1/v7_manifest.json",
+    "public_score": null,
+    "submission_id": null
+  },
+  "v9c": {
+    "notebook": "fad1928/llmprint-v9c-v7-atlas-encoders",
+    "version": 1,
+    "status": "COMPLETE diagnostic; competition submission PENDING",
+    "diagnostic_runtime_seconds": 352.85,
+    "submission_id": "59795450",
+    "public_balanced_accuracy": null
+  },
+  "quota_checked_at": "2026-12-13",
+  "quota_source": "kaggle quota --format json; authenticated competitions submissions history",
   "preserved_user_changes": true
 }
