@@ -1,0 +1,40 @@
+experiment_id: V10-D01
+name: audited_multisource_data_ablation
+official_train: data/raw/train.csv
+official_sha256: 40a22ce8d88c5f46feb4637a099db815bef5f713ffe53e89dbe1b7b21de77707
+external_strict: data/external/v6/canonical/strict.parquet
+external_strict_sha256: b1ff51cda598e6487bffdf0a50d0496952d1134c69532021a192d866e9b4612f
+external_source_balanced: data/external/v6/canonical/source_balanced.parquet
+folds: 5
+group_column: prompt_id
+random_seed: 42
+conditions:
+  - official_only
+  - kaanefekeles_only
+  - lxdlxdlxd_only
+  - prvsiyan_only
+  - strict_all_sources
+  - source_balanced
+external_class_mass_relative_to_official: 1.0
+features:
+  character:
+    analyzer: char
+    ngram_range: [2, 5]
+    max_features: 80000
+    min_df: 2
+    sublinear_tf: true
+  word:
+    ngram_range: [1, 2]
+    max_features: 40000
+    min_df: 2
+    sublinear_tf: true
+classifier:
+  type: LogisticRegression
+  solver: liblinear
+  C: 1.0
+  max_iter: 250
+bootstrap:
+  unit: prompt_id
+  replicates: 1000
+  seed: 24301
+purpose: "Measure admitted external-source value on official prompt-grouped folds; not a production V7/V9 comparison."

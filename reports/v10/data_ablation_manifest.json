@@ -1,0 +1,70 @@
+{
+  "experiment_id": "V10-D01",
+  "status": "COMPLETED",
+  "seed": 42,
+  "n_splits": 5,
+  "group_column": "prompt_id",
+  "official_rows": 2699,
+  "official_prompt_groups": 150,
+  "class_order": [
+    "claude-fable-5",
+    "claude-opus-4-6",
+    "claude-opus-4-8",
+    "claude-opus-5",
+    "claude-sonnet-5",
+    "gemini-3.1-pro-preview",
+    "gemini-3.6-flash",
+    "gemini-3.7-flash",
+    "gemini-3.8-flash",
+    "glm-5.3",
+    "glm-5.3-flash",
+    "gpt-5.5",
+    "gpt-5.6-luna",
+    "gpt-5.6-sol",
+    "gpt-5.6-terra",
+    "gpt-6-astra",
+    "kimi-k3",
+    "qwen3.8-max"
+  ],
+  "strict_external_rows": 21386,
+  "strict_external_source_counts": {
+    "kaanefekeles/ntl-claude-api-generations": 17968,
+    "prvsiyan/prvsiyans-extended-name-that-llm-dataset": 1768,
+    "lxdlxdlxd/ntl-synth-generations-v1": 1650
+  },
+  "strict_external_class_counts": {
+    "claude-fable-5": 4815,
+    "claude-sonnet-5": 4780,
+    "claude-opus-4-8": 4712,
+    "claude-opus-4-6": 4694,
+    "claude-opus-5": 2004,
+    "gemini-3.1-pro-preview": 128,
+    "gemini-3.6-flash": 127,
+    "gemini-3.8-flash": 126
+  },
+  "source_balanced_rows": 4533,
+  "input_checksums": {
+    "official_train_sha256": "40a22ce8d88c5f46feb4637a099db815bef5f713ffe53e89dbe1b7b21de77707",
+    "strict_parquet_sha256": "b1ff51cda598e6487bffdf0a50d0496952d1134c69532021a192d866e9b4612f",
+    "source_balanced_parquet_sha256": "33098fc90ef671a9d6a44612fb5f349ac6c9b68b6ce01e72c60fa4c21118eb04"
+  },
+  "external_class_mass_relative_to_official": 1.0,
+  "bootstrap": {
+    "unit": "prompt_id",
+    "replicates": 1000,
+    "seed": 24301
+  },
+  "output_predictions": "D:\\PRJKT\\py\\LLMPrint-Frontier-Language-Model-Fingerprinting\\artifacts\\v10\\data_ablation",
+  "interpretation_limit": "Sparse TF-IDF data ablation; not a V7/V9 neural-stack ablation or independent test.",
+  "conditions_evaluated": [
+    "official_only",
+    "source_balanced"
+  ],
+  "conditions_deferred": [
+    "kaanefekeles_only",
+    "lxdlxdlxd_only",
+    "prvsiyan_only",
+    "strict_all_sources"
+  ],
+  "execution_note": "A first attempt was interrupted during the larger single-source fit; official-only and source-balanced conditions were then rerun to completion."
+}\n
