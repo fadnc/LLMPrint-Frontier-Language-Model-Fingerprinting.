@@ -27,6 +27,28 @@ def build(rows: int = 4000) -> None:
     if old not in cell.source:
         raise RuntimeError("V9-C input-loading block no longer matches the audited source")
     cell.source = cell.source.replace(old, new)
+    cell.source = cell.source.replace(
+        "import torch\n",
+        "import torch\nimport psutil\n",
+        1,
+    ).replace(
+        "assert torch.cuda.is_available(), 'GPU required for Qwen3 reader inference.'",
+        "assert torch.cuda.is_available(), 'GPU required for Qwen3 reader inference.'\n"
+        "for _device in range(torch.cuda.device_count()): torch.cuda.reset_peak_memory_stats(_device)",
+        1,
+    )
+    final_cell = notebook.cells[14]
+    final_cell.source = final_cell.source.replace(
+        "elapsed=time.time()-T0\n",
+        "elapsed=time.time()-T0\n"
+        "gpu_memory=[{'device':i,'peak_allocated_bytes':int(torch.cuda.max_memory_allocated(i)),'peak_reserved_bytes':int(torch.cuda.max_memory_reserved(i))} for i in range(torch.cuda.device_count())]\n"
+        "process_rss_bytes=int(psutil.Process().memory_info().rss)\n",
+        1,
+    ).replace(
+        "'elapsed_seconds':elapsed,'output_schema':check.columns.tolist()",
+        "'elapsed_seconds':elapsed,'gpu_peak_memory':gpu_memory,'process_rss_bytes':process_rss_bytes,'output_schema':check.columns.tolist()",
+        1,
+    )
     notebook.nbformat_minor = 5
     notebook.cells.append(
         nbformat.v4.new_markdown_cell(

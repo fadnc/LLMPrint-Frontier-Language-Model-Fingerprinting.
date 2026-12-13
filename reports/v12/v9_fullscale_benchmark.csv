@@ -1,6 +1,6 @@
 candidate,rows,stage,seconds,peak_ram_gib,peak_vram_gib,status,evidence,notes
 V9-C,3,complete_notebook,352.85,,,,completed,historical reports/v9/ensemble_runtime.csv,Not a V12 run; hidden submission score exists but server runtime is not exposed
-V9-C,100,,,,,not_run,,Queued until QLoRA pilot completes; no custom diagnostic input yet
-V9-C,1000,,,,,not_run,,Queued until QLoRA pilot completes; no custom diagnostic input yet
-V9-C,4000,,,,,not_run,,Queued until QLoRA pilot completes; no custom diagnostic input yet
-V9-C,6000,,,,,not_run,,Queued until QLoRA pilot completes; no custom diagnostic input yet
+V9-C,100,,,,,not_run,,No isolated 100-row stage measured
+V9-C,1000,,,,,not_run,,No isolated 1000-row stage measured
+V9-C,4000,,,,,blocked_session_limit,,Private GPU kernel push rejected: maximum batch GPU session count of 2 reached; diagnostic notebook is ready
+V9-C,6000,,,,,not_run,,No 6000-row run; no full-scale throughput evidence

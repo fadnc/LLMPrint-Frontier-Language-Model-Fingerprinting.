@@ -7,7 +7,7 @@
   "model_license": "Apache-2.0",
   "external_training_data": false,
   "locked_evaluation_accessed": false,
-  "status": "qlora_pilot_queued_after_pretraining_setup_fixes",
+  "status": "qlora_queued_runtime_diagnostic_blocked_by_gpu_session_limit",
   "official_rows": 2699,
   "prompt_groups": 150,
   "classes": 18,
@@ -20,6 +20,8 @@
   "v9_oof_available": false,
   "qlora_notebook": "fad1928/llmprint-v12-qlora-pilot v6",
   "qlora_status": "queued",
+  "v9_runtime_notebook": "fad1928/llmprint-v12-v9c-runtime-only",
+  "v9_runtime_notebook_status": "push_rejected_maximum_batch_gpu_session_count_2",
   "bnb_wheel": "bitsandbytes 0.51.0; private Kaggle dataset fad1928/bitsandbytes-0510-cuda13",
   "bnb_wheel_sha256": "9ba3e1fdb5744408447501cdd47f65a348fe32701f4e93dc15e4896bff678fe4",
   "tests": "4 passed; Ruff clean"

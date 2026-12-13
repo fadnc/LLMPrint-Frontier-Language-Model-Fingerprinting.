@@ -32,4 +32,7 @@ and the 64x64 NF4 preflight passed on the Kaggle T4 runtime. NF4 loading of the 
 checkpoint then succeeded. The next run stopped before training because the current
 Kaggle Transformers `TrainingArguments` rejects `warmup_ratio`; it was replaced with
 the equivalent fixed 16-step warmup (about 5% of the planned 324 optimizer updates).
-Pilot version 6 is queued. No training result is claimed until that run completes.
+Pilot version 6 is queued. A V9-C 4,000-row runtime-only notebook was prepared, but
+Kaggle rejected its push because the account hit the maximum batch GPU session count
+of two. Both execution tracks are waiting for a GPU session slot. No training or
+runtime result is claimed until those runs complete.

@@ -99,8 +99,9 @@ Therefore no V12+V9 accuracy claim is made.
 The historical V9-C notebook completed its 3-visible-row diagnostic in 352.85
 seconds; that is not a full-size runtime measurement. A separate, private,
 offline, runtime-only notebook for 4,000 official passage texts has been prepared at
-`kaggle/v12_v9_runtime/`. It will compute no accuracy and has not yet run. The
-6,000-row benchmark also remains outstanding. The 9-hour runtime budget is not
+`kaggle/v12_v9_runtime/`. Kaggle rejected its push because the account reached the
+maximum batch GPU session count of two; no runtime result was produced. The 100-,
+1,000- and 6,000-row runs also remain outstanding. The 9-hour runtime budget is not
 certified for V9-C from the current evidence.
 
 ## Decisions
