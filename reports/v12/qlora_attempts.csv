@@ -1,0 +1,6 @@
+notebook_version,dependency,checkpoint_load,nf4_preflight,training_started,status
+1,failed: installed bitsandbytes too old,no,no,no,failed
+2,private 0.46.1 wheel mounted path unresolved,no,no,no,failed
+3,0.46.1 installed,failed CUDA 13 native library,no,no,failed
+5,official 0.51.0 wheel installed,passed,passed,failed before Trainer creation,failed
+6,official 0.51.0 wheel installed,pending,pending,pending,queued

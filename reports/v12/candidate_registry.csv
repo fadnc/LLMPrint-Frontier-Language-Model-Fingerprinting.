@@ -1,0 +1,5 @@
+candidate,components,evaluation_evidence,rights,offline_inference,runtime,status,decision
+V9-C,V7 Qwen plus ATLAS plus ModernBERT plus DeBERTa,public BA 0.605; V9 OOF unavailable,existing eligibility review,verified historical submission,hidden runtime unavailable,production_champion,retain
+V12-A,Qwen3-8B-Base multi-depth frozen features plus V9-C,component below V5 OOF; no V9 OOF,official base Apache-2.0; official data only,feature extraction completed; no production inference path,feature extraction 520.4 sec for 2699 rows,not_qualified,reject frozen probe for promotion
+V12-B,Qwen3-8B-Base reference likelihood plus V9-C,likelihood BA 0.1545; no V9 OOF,official base Apache-2.0; official data only,feature extraction completed; no production inference path,part of same extraction run,not_qualified,reject likelihood probe for promotion
+V12-C,Qwen3-8B-Base QLoRA official-only classifier,one outer fold planned; no completed metrics yet,official base Apache-2.0; official data only,not yet passed,not measured,queued,hold for pilot outcome

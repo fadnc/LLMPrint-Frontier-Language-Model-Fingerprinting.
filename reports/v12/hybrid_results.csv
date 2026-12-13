@@ -1,0 +1,6 @@
+candidate,components,rows,classes,balanced_accuracy,macro_f1,paired_delta_vs_v5,paired_ci_low,paired_ci_high,evaluation,status,decision,notes
+H01,Qwen3-8B-Base layer-6 mean pooled linear probe,2699,18,0.404879,0.403167,-0.024800,-0.045531,-0.003305,official_seed42_grouped_same_fold_exploratory,completed,rejected,Selected among eight layers after inspection; post-selection interval is exploratory; V9-C probabilities unavailable
+H02,Qwen3-8B-Base multi-depth PCA probe,2699,18,0.378576,0.379446,-0.051104,-0.069993,-0.030741,official_seed42_grouped_same_fold_exploratory,completed,rejected,Fold-local PCA and logistic regression; V9-C probabilities unavailable
+H03,Qwen3-8B-Base reference likelihood classifier,2699,18,0.154502,0.136910,-0.275178,-0.297778,-0.252150,official_seed42_grouped_same_fold_exploratory,completed,rejected,Reference-model likelihood only; not likelihood under target generators
+H04,Layer probability average across eight probes,2699,18,0.403371,0.399198,-0.026309,-0.046296,-0.005508,official_seed42_grouped_same_fold_exploratory,completed,rejected,Equal-weight post-hoc layer ensemble; below V5 OOF
+H05,V9-C plus V12 new features,,,18,,,,,not_evaluated,blocked,not qualified,No valid aligned V9-C OOF probabilities

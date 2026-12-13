@@ -1,0 +1,34 @@
+experiment_id: V12-C01
+status: planned
+data_source: official_competition_training_only
+outer_protocol:
+  kind: archived_prompt_grouped_fold
+  seed: 42
+  pilot_fold: 0
+inner_protocol:
+  kind: StratifiedGroupKFold
+  n_splits: 5
+  shuffle: true
+  seed: 1212
+model_source: qwen-lm/qwen-3/Transformers/8b-base/1
+model_revision: 49e3418fbbbca6ecbdf9608b4d22e5a407081db4
+quantization: nf4_4bit_double_quant
+lora:
+  rank: 16
+  alpha: 32
+  dropout: 0.05
+  target_modules: [q_proj, k_proj, v_proj, o_proj]
+  modules_to_save: [score]
+sequence:
+  max_length: 384
+  dynamic_padding: true
+training:
+  per_device_batch_size: 1
+  gradient_accumulation_steps: 16
+  max_epochs: 3
+  early_stopping_patience: 1
+  learning_rate: 0.0002
+  warmup_ratio: 0.05
+  scheduler: cosine
+  max_grad_norm: 1.0
+external_data: false

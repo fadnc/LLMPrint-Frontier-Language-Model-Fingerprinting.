@@ -1,0 +1,5 @@
+candidate,baseline,delta_balanced_accuracy,paired_prompt_bootstrap_95_low,paired_prompt_bootstrap_95_high,fold_manifest_equal,interpretation
+layer02_mean,V5_archived_OOF_baseline,-0.024799900571712608,-0.04553075301709049,-0.003305369127516707,True,same official examples and exact grouped folds; development-corpus evidence
+multidepth_mean_pca,V5_archived_OOF_baseline,-0.051103653989560016,-0.06999256824280793,-0.030740740740740735,True,same official examples and exact grouped folds; development-corpus evidence
+likelihood_only,V5_archived_OOF_baseline,-0.27517772806363416,-0.297778028028028,-0.2521495245245245,True,same official examples and exact grouped folds; development-corpus evidence
+mean_layer_probability_ensemble,V5_archived_OOF_baseline,-0.02630872483221469,-0.04629648272433516,-0.005507757757757758,True,same official examples and exact grouped folds; development-corpus evidence

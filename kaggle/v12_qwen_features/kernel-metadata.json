@@ -1,0 +1,18 @@
+{
+  "id": "fad1928/llmprint-v12-qwen-features",
+  "title": "LLMPrint V12 Qwen Features",
+  "code_file": "v12_qwen_features.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": false,
+  "dataset_sources": [],
+  "competition_sources": [
+    "name-that-llm"
+  ],
+  "kernel_sources": [],
+  "model_sources": [
+    "qwen-lm/qwen-3/Transformers/8b-base/1"
+  ]
+}

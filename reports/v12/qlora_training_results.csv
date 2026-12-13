@@ -1,0 +1,6 @@
+experiment_id,notebook_version,status,model,outer_fold,updates,epochs,balanced_accuracy,macro_f1,paired_v5_delta,training_seconds,gpu_hours,peak_vram_gib,peak_ram_gib,notes
+V12-C01,1,failed_pretraining,Qwen3-8B-Base,0,,,,,,,,,,Offline bitsandbytes version below Transformers minimum; no model training
+V12-C01,2,failed_pretraining,Qwen3-8B-Base,0,,,,,,,,,,Wheel attached but mounted path assumption wrong; no model training
+V12-C01,3,failed_pretraining,Qwen3-8B-Base,0,,,,,,,,,,bitsandbytes 0.46.1 had no CUDA 13 binary; NF4 conversion failed before training
+V12-C01,5,failed_pretraining,Qwen3-8B-Base,0,,,,,,,,,,Official bitsandbytes 0.51 CUDA 13 native NF4 check and model load passed; current Transformers rejected warmup_ratio before training
+V12-C01,6,queued,Qwen3-8B-Base,0,,,,,,,,,,Fixed warmup_steps=16; awaiting Kaggle execution

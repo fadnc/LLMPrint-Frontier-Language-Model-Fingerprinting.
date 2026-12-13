@@ -1,0 +1,3 @@
+candidate,submission_id,public_balanced_accuracy,notebook,notebook_version,status
+V9-C,59795450,0.605,fad1928/llmprint-v9c-v7-atlas-encoders,1,verified_champion
+V12,,,,,none

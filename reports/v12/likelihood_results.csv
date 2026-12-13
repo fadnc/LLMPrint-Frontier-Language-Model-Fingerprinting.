@@ -1,0 +1,2 @@
+experiment,feature_count,feature_sha256,balanced_accuracy,status,interpretation
+V12-B01_Qwen3-8B_reference_likelihood_only,28,a876d70bfcd406cda3b6a19ea2f7e9b23cf292877d5a4ac82a1e14f7f5e5a2c4,0.1545016157096694,completed_official_grouped_oof,weak standalone signal; no V9-aligned fusion possible

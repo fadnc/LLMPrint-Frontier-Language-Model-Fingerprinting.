@@ -1,0 +1,19 @@
+experiment_id: V12-A01
+status: planned
+data_source: official_competition_training_only
+competition: name-that-llm
+model_source: qwen-lm/qwen-3/Transformers/8b-base/1
+model_revision: 49e3418fbbbca6ecbdf9608b4d22e5a407081db4
+license: Apache-2.0
+precision: float16
+max_length: 512
+batch_size: 1
+selected_layer_count: 8
+pooling: [masked_mean, last_nonpadding, first_quarter_mean, last_quarter_mean]
+folds:
+  kind: StratifiedGroupKFold
+  n_splits: 5
+  shuffle: true
+  seed: 42
+learned_transforms_fold_local: true
+external_data: false

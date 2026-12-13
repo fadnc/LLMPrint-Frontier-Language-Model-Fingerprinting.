@@ -1,0 +1,5 @@
+experiment_id,hypothesis,model,data,evaluation,status,result,decision
+V12-A01,Intermediate Qwen layers provide attribution signal,Qwen3-8B-Base,2699 official train rows,5-fold prompt grouped seed42,completed,8 layer probes and pooling variants; best BA 0.404879,reject as standalone candidate
+V12-B01,Reference-model token likelihood complements authorship features,Qwen3-8B-Base,2699 official train rows,5-fold prompt grouped seed42,completed,BA 0.154502,reject; no V9 fusion without aligned OOF
+V12-C01,Improved grouped QLoRA can beat frozen representations,Qwen3-8B-Base,official train rows only,one untouched outer fold with inner grouped checkpoint selection,queued,not measured,awaiting genuine training execution
+V12-D01,V9-C runtime remains within nine-hour limit,V9-C production notebook and official texts,runtime only; no accuracy analysis,100/1000/4000/6000 rows,not_run,not measured,run only after QLoRA kernel ends and quota is checked

@@ -1,0 +1,2 @@
+experiment_id,outer_fold,model_revision,train_manifest_sha256,validation_manifest_sha256,adapter_sha256,head_sha256,oof_status,status
+V12-C01,0,49e3418fbbbca6ecbdf9608b4d22e5a407081db4,,,,not_full_oof,planned
