@@ -1,0 +1,4 @@
+submission_id,candidate,notebook,version,status,public_balanced_accuracy
+59913498,V9-B,fad1928/llmprint-v9b-v7-encoders,1,COMPLETE,0.607
+59795450,V9-C,fad1928/llmprint-v9c-v7-atlas-encoders,1,COMPLETE,0.605
+59707527,V7,fad1928/llmprint-v7-two-stage-qwen3-lora,5,COMPLETE,0.586

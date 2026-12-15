@@ -1,0 +1,12 @@
+{
+  "official_train_sha256": "40a22ce8d88c5f46feb4637a099db815bef5f713ffe53e89dbe1b7b21de77707",
+  "rows": 2699,
+  "prompt_groups": 150,
+  "classes": 18,
+  "fold_manifest_aligned": true,
+  "v5_oof_sha256": "4ef7027e34ddbcde73b299c7ffb69c2a42225fd0cce284988d4193aca94ed12c",
+  "qwen_oof_files": {
+    "layer02": "161b507bb3de7d625250e4a9522fa20a3e8e3c6cdc4555157b15c4717d223127",
+    "likelihood": "7a922d6190c11b92686f8f2009353bab311bf18127dfd20d18fd04d5a0197499"
+  }
+}

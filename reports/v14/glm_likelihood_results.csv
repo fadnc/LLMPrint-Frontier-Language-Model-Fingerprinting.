@@ -1,0 +1,3 @@
+track,status,reason,last_verified
+GLM-5.3 paired likelihood,BLOCKED,"No newly verified official or traceable quantized checkpoint; prior 395.7 GB mirror remains unresolved for conversion lineage and applicable rights",V13/V6.1 audit
+GLM-5.3 Flash likelihood,BLOCKED,"No newly verified official or traceable quantized checkpoint; dynamic-input extraction unavailable",V13/V6.1 audit

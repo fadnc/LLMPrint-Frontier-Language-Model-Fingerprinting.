@@ -1,0 +1,8 @@
+candidate,architecture,public_score,submission_id,status,decision
+V14-A,V9-B plus context correction,0.607,59913498,not_evaluated_on_leaderboard,reject context correction pending valid nested or independent evidence
+V14-B,V9-B plus GLM likelihood,, ,blocked,GLM source and conversion provenance unresolved
+V14-C,V9-B plus GPT class-conditioned likelihood,, ,blocked,adapter training sources and rights unresolved
+V14-D,V9-B plus public neural reader,, ,not_executed,fold correspondence and complementary OOF unavailable
+V9-B,V7 plus ModernBERT and DeBERTa without ATLAS,0.607,59913498,verified_champion,retain
+V9-C,V7 plus ATLAS plus ModernBERT and DeBERTa,0.605,59795450,rollback,retain
+V7,V7 Qwen two-stage,0.586,59707527,rollback,retain

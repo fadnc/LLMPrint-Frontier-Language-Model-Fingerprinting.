@@ -1,0 +1,6 @@
+﻿model,training_data,OOF,license_or_rights,execution,status
+V9-B,public pretrained Qwen adapters plus encoder package,not applicable to submitted full-data readers,prior V9 rights review,submitted,verified public champion at 0.607
+V12 Qwen layer 2,official train folds,valid aligned five-fold OOF,unchanged Qwen3-8B base Apache-2.0,offline cached OOF,research only
+GLM pair,third-party large mirrors,unverified,conversion provenance and rights unresolved,not run,blocked
+GPT class-tagged reader,external matched prompt corpus,fold provenance unavailable,training sources and usage rights unresolved,not run,blocked
+L24/Native Q8/CL5-CL7,public reader artifacts,fold correspondence incomplete,source provenance review incomplete,not run,not qualified

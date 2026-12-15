@@ -1,0 +1,6 @@
+experiment,status,evidence,decision
+V14-OOF-01,completed,reports/v14/oof_complementarity.csv and oof_blend_results.csv,layer02 is complementary in exploratory post-hoc blends; nested confirmation required
+V14-CTX-01,completed,reports/v14/context_robustness.csv,semantic and mutual kNN corrections did not improve the fixed exploratory base robustly
+V14-GLM-01,blocked,reports/v13 and prior V6/V6.1 provenance reviews,no new eligible dynamic likelihood artifact
+V14-GPT-01,blocked,reports/v8_2/classlm_gpt4 provenance review,usage rights and source panel provenance unresolved
+V14-READERS-01,blocked_or_not_executed,existing V8.2 artifact registry,no new eligible inference reader with aligned OOF discovered

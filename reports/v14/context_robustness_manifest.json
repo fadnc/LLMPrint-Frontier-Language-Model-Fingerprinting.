@@ -1,0 +1,10 @@
+{
+  "rows": 2699,
+  "groups": 150,
+  "folds": 5,
+  "base_recipe": "V5 OOF geometric blend with Qwen layer02 OOF at strength 0.25",
+  "base_is_posthoc_exploratory": true,
+  "reordered_predictions_invariant": true,
+  "no_labels_used_for_neighbors_or_correction": true,
+  "singleton_max_probability_change": 0.0
+}

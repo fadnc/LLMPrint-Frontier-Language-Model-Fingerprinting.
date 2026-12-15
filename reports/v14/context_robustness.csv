@@ -1,0 +1,28 @@
+method,strength,retention,trials,mean_ba,mean_delta_vs_fixed_blend,delta_sd_across_trials,protocol,max_probability_change
+semantic_knn,0.1,1.0,5,0.458927203065134,-0.00407407407407413,0.004611073925181044,OOF predictions; features from unchanged Qwen base; fold-local inference batches; post-hoc exploratory blend,
+semantic_knn,0.1,0.75,60,0.4568389569855085,-0.0036127626977770647,0.005668514936458376,OOF predictions; features from unchanged Qwen base; fold-local inference batches; post-hoc exploratory blend,
+semantic_knn,0.1,0.5,60,0.4575316310026286,-0.003737553383881215,0.008725337610586203,OOF predictions; features from unchanged Qwen base; fold-local inference batches; post-hoc exploratory blend,
+semantic_knn,0.1,0.25,60,0.45449832317887867,-0.006299739355294917,0.016846729600156454,OOF predictions; features from unchanged Qwen base; fold-local inference batches; post-hoc exploratory blend,
+semantic_knn,0.25,1.0,5,0.4500255427841635,-0.012975734355044755,0.009169468182345444,OOF predictions; features from unchanged Qwen base; fold-local inference batches; post-hoc exploratory blend,
+semantic_knn,0.25,0.75,60,0.44903838693702075,-0.014437663297828718,0.010625956600331192,OOF predictions; features from unchanged Qwen base; fold-local inference batches; post-hoc exploratory blend,
+semantic_knn,0.25,0.5,60,0.4450125165177708,-0.014735642185440097,0.014420343026618297,OOF predictions; features from unchanged Qwen base; fold-local inference batches; post-hoc exploratory blend,
+semantic_knn,0.25,0.25,60,0.4508098074764741,-0.01739678017455796,0.02127683967381594,OOF predictions; features from unchanged Qwen base; fold-local inference batches; post-hoc exploratory blend,
+semantic_knn,0.5,1.0,5,0.4274329501915709,-0.03556832694763732,0.012176017081039846,OOF predictions; features from unchanged Qwen base; fold-local inference batches; post-hoc exploratory blend,
+semantic_knn,0.5,0.75,60,0.42711232859544135,-0.03708829349946722,0.014418363056918218,OOF predictions; features from unchanged Qwen base; fold-local inference batches; post-hoc exploratory blend,
+semantic_knn,0.5,0.5,60,0.4217902428897301,-0.0393863007632853,0.012928560415875716,OOF predictions; features from unchanged Qwen base; fold-local inference batches; post-hoc exploratory blend,
+semantic_knn,0.5,0.25,60,0.4238744094503898,-0.04283306320888021,0.028676331416065237,OOF predictions; features from unchanged Qwen base; fold-local inference batches; post-hoc exploratory blend,
+mutual_knn,0.1,1.0,5,0.4596807151979566,-0.0033205619412516206,0.0035605624162070664,OOF predictions; features from unchanged Qwen base; fold-local inference batches; post-hoc exploratory blend,
+mutual_knn,0.1,0.75,60,0.45901247465074274,-0.0033647897903492734,0.004715468684417778,OOF predictions; features from unchanged Qwen base; fold-local inference batches; post-hoc exploratory blend,
+mutual_knn,0.1,0.5,60,0.4623103291282425,-0.000742266549384124,0.00697896290024741,OOF predictions; features from unchanged Qwen base; fold-local inference batches; post-hoc exploratory blend,
+mutual_knn,0.1,0.25,60,0.45989396965295654,-0.0038370590617322594,0.012931830130652218,OOF predictions; features from unchanged Qwen base; fold-local inference batches; post-hoc exploratory blend,
+mutual_knn,0.25,1.0,5,0.4555938697318007,-0.007407407407407462,0.006279935169560426,OOF predictions; features from unchanged Qwen base; fold-local inference batches; post-hoc exploratory blend,
+mutual_knn,0.25,0.75,60,0.4526802316138082,-0.008675935010599555,0.008707532802661852,OOF predictions; features from unchanged Qwen base; fold-local inference batches; post-hoc exploratory blend,
+mutual_knn,0.25,0.5,60,0.452364438055765,-0.009924351566078423,0.01407087807057823,OOF predictions; features from unchanged Qwen base; fold-local inference batches; post-hoc exploratory blend,
+mutual_knn,0.25,0.25,60,0.452409935743269,-0.011152312193978851,0.017717030667567916,OOF predictions; features from unchanged Qwen base; fold-local inference batches; post-hoc exploratory blend,
+mutual_knn,0.5,1.0,5,0.44189016602809705,-0.02111111111111118,0.014320455503097147,OOF predictions; features from unchanged Qwen base; fold-local inference batches; post-hoc exploratory blend,
+mutual_knn,0.5,0.75,60,0.44048023765834304,-0.022549722238065194,0.012215575431532313,OOF predictions; features from unchanged Qwen base; fold-local inference batches; post-hoc exploratory blend,
+mutual_knn,0.5,0.5,60,0.4415896754742878,-0.021899319800076582,0.015851553680664248,OOF predictions; features from unchanged Qwen base; fold-local inference batches; post-hoc exploratory blend,
+mutual_knn,0.5,0.25,60,0.42954698850532186,-0.030645409117631348,0.03125833026408561,OOF predictions; features from unchanged Qwen base; fold-local inference batches; post-hoc exploratory blend,
+singleton_identity,0.1,0.0003705075954057058,2699,0.46302759134973903,0.0,0.0,Singleton inference falls back exactly to independent base probabilities,0.0
+singleton_identity,0.25,0.0003705075954057058,2699,0.46302759134973903,0.0,0.0,Singleton inference falls back exactly to independent base probabilities,0.0
+singleton_identity,0.5,0.0003705075954057058,2699,0.46302759134973903,0.0,0.0,Singleton inference falls back exactly to independent base probabilities,0.0

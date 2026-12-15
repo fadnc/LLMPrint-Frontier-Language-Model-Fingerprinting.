@@ -1,0 +1,9 @@
+{
+  "branch": "research/v14-contextual-attribution",
+  "production_champion": {"candidate": "V9-B", "public_balanced_accuracy": 0.607, "submission_id": "59913498"},
+  "rollback_candidates": [{"candidate":"V9-C","score":0.605,"submission_id":"59795450"},{"candidate":"V7","score":0.586,"submission_id":"59707527"}],
+  "experiments": {"oof_complementarity":"completed_exploratory", "context_robustness":"completed_no_robust_gain", "glm_likelihood":"blocked_provenance", "gpt_likelihood":"blocked_rights_and_lineage", "new_reader":"not_executed"},
+  "v9b_runtime_4000_seconds": 1589.65,
+  "v9c_runtime_4000_seconds": 16480.40,
+  "v14_submission_made": false
+}
