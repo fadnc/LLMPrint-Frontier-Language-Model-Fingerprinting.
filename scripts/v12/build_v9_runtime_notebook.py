@@ -33,15 +33,17 @@ def build(rows: int = 4000) -> None:
         1,
     ).replace(
         "assert torch.cuda.is_available(), 'GPU required for Qwen3 reader inference.'",
-        "assert torch.cuda.is_available(), 'GPU required for Qwen3 reader inference.'\n"
-        "for _device in range(torch.cuda.device_count()): torch.cuda.reset_peak_memory_stats(_device)",
+        "assert torch.cuda.is_available(), 'GPU required for Qwen3 reader inference.'",
         1,
     )
     final_cell = notebook.cells[14]
     final_cell.source = final_cell.source.replace(
         "elapsed=time.time()-T0\n",
         "elapsed=time.time()-T0\n"
-        "gpu_memory=[{'device':i,'peak_allocated_bytes':int(torch.cuda.max_memory_allocated(i)),'peak_reserved_bytes':int(torch.cuda.max_memory_reserved(i))} for i in range(torch.cuda.device_count())]\n"
+        "gpu_memory=[]\n"
+        "for i in range(torch.cuda.device_count()):\n"
+        " try: gpu_memory.append({'device':i,'peak_allocated_bytes':int(torch.cuda.max_memory_allocated(i)),'peak_reserved_bytes':int(torch.cuda.max_memory_reserved(i))})\n"
+        " except RuntimeError as exc: gpu_memory.append({'device':i,'measurement_error':str(exc)})\n"
         "process_rss_bytes=int(psutil.Process().memory_info().rss)\n",
         1,
     ).replace(
@@ -62,7 +64,7 @@ def build(rows: int = 4000) -> None:
     nbformat.write(notebook, OUT / "v9c_runtime_only.ipynb")
     metadata = {
         "id": "fad1928/llmprint-v12-v9c-runtime-only",
-        "title": "LLMPrint V12 V9-C Runtime Only 4K",
+        "title": "LLMPrint V12 V9C Runtime Only",
         "code_file": "v9c_runtime_only.ipynb",
         "language": "python",
         "kernel_type": "notebook",

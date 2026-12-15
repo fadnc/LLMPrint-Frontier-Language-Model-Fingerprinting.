@@ -3,4 +3,4 @@ V12-C01,1,failed_pretraining,Qwen3-8B-Base,0,,,,,,,,,,Offline bitsandbytes versi
 V12-C01,2,failed_pretraining,Qwen3-8B-Base,0,,,,,,,,,,Wheel attached but mounted path assumption wrong; no model training
 V12-C01,3,failed_pretraining,Qwen3-8B-Base,0,,,,,,,,,,bitsandbytes 0.46.1 had no CUDA 13 binary; NF4 conversion failed before training
 V12-C01,5,failed_pretraining,Qwen3-8B-Base,0,,,,,,,,,,Official bitsandbytes 0.51 CUDA 13 native NF4 check and model load passed; current Transformers rejected warmup_ratio before training
-V12-C01,6,queued,Qwen3-8B-Base,0,,,,,,,,,,Fixed warmup_steps=16; awaiting Kaggle execution
+V12-C01,6,completed_rejected,Qwen3-8B-Base,0,162,3,0.266667,0.249741,-0.159259,4588.02,unknown,6.54,2.01,Outer 540-row/30-prompt fold; same-fold V5 BA 0.425926; paired prompt-bootstrap delta CI [-0.205556,-0.111111]; no more folds

@@ -32,7 +32,16 @@ and the 64x64 NF4 preflight passed on the Kaggle T4 runtime. NF4 loading of the 
 checkpoint then succeeded. The next run stopped before training because the current
 Kaggle Transformers `TrainingArguments` rejects `warmup_ratio`; it was replaced with
 the equivalent fixed 16-step warmup (about 5% of the planned 324 optimizer updates).
-Pilot version 6 is queued. A V9-C 4,000-row runtime-only notebook was prepared, but
-Kaggle rejected its push because the account hit the maximum batch GPU session count
-of two. Both execution tracks are waiting for a GPU session slot. No training or
-runtime result is claimed until those runs complete.
+The QLoRA pilot completed one untouched outer seed-42 fold (540 rows, 30 prompt
+groups), with checkpoint selection on an inner grouped split. It scored BA 0.2667
+versus archived V5 OOF 0.4259 on identical IDs. The paired delta was -0.1593, with
+95% prompt-bootstrap interval [-0.2056, -0.1111]. It corrected 66 V5 errors and
+introduced 152. The recipe is rejected; no remaining folds will be trained.
+
+After the QLoRA kernel exited, a private V9-C 4,000-row runtime-only rehearsal was
+submitted as `fad1928/llmprint-v12-v9c-runtime-only`. Its first attempt stopped in
+the added CUDA memory profiler before loading a reader (`Invalid device argument`);
+the inference code did not run. The profiler was made best-effort and a corrected
+retry was pushed. Kaggle currently reports the retry as `QUEUED`; its latest version
+number is not confirmed. It uses official passage text for timing only and computes
+no accuracy. Runtime and memory remain pending.

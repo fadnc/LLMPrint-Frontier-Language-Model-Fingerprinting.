@@ -1,6 +1,6 @@
 {
   "id": "fad1928/llmprint-v12-v9c-runtime-only",
-  "title": "LLMPrint V12 V9-C Runtime Only 4K",
+  "title": "LLMPrint V12 V9C Runtime Only",
   "code_file": "v9c_runtime_only.ipynb",
   "language": "python",
   "kernel_type": "notebook",

@@ -15,14 +15,15 @@ multi-depth PCA probe scored 0.3786; reference-model likelihood alone scored 0.1
 V5 OOF scored 0.4297 on the identical rows and folds. These are development-corpus
 results and are not independent external confirmation.
 
-An official-only QLoRA pilot was prepared with one untouched outer prompt-group fold
-and inner grouped checkpoint selection. Three actual Kaggle failures were diagnosed
-and corrected in sequence: offline package minimum, dataset mount path, then CUDA 13
-binary compatibility. The official `bitsandbytes` 0.51.0 wheel now passes a native
-NF4 preflight and loads the 8B checkpoint. The next run reached Trainer setup but
-stopped because the Kaggle Transformers build rejects `warmup_ratio`; it has been
-replaced with 16 warmup steps. Notebook version 6 is queued. No QLoRA training metric
-is available yet.
+An official-only QLoRA pilot completed on one untouched outer prompt-group fold,
+with checkpoint selection on an inner grouped split. It scored **0.2667 BA** and
+**0.2497 macro F1**, versus **0.4259 BA** and **0.4217 macro F1** for archived V5 OOF
+on the exact same 540 rows and 30 prompt groups. The paired prompt-bootstrap delta
+was **-0.1593** (95% interval **[-0.2056, -0.1111]**). QLoRA provider accuracy was
+0.6759 versus 0.7500 for V5; top-2 was 0.4722 versus 0.6259; top-3 was 0.6315 versus
+0.7722. It corrected 66 V5 errors but introduced 152. Log loss was 1.9508 versus
+1.7226. This is a clear negative one-fold result; we reject this recipe and will not
+spend quota on the other folds.
 
 ## New extraction and evaluation
 
@@ -79,8 +80,13 @@ The pilot is a single outer fold (seed 42, fold 0), with an inner grouped split
 (seed 1212) used for checkpoint selection. It uses official train text only, Qwen3-
 8B-Base revision `49e3418fbbbca6ecbdf9608b4d22e5a407081db4`, NF4 double quantization,
 rank-16 LoRA on q/k/v/o projections, max length 384, batch size 1, accumulation 16,
-three planned epochs, gradient checkpointing/clipping, and a 16-step warmup. The
-outer fold has not yet been evaluated. This is one pilot, not a complete OOF result.
+three epochs, gradient checkpointing/clipping, and a 16-step warmup. It completed 162
+optimizer updates in 4,588 seconds. Peak allocated VRAM on `cuda:0` was 6.54 GiB
+(7.10 GiB reserved), and process RSS was 2.01 GiB. The held-out IDs exactly match
+archived seed-42 fold 0. Adapter SHA-256:
+`66b13fa378f0b9b29a44089018584a95dc344533a8d8a19067a4e85670165566`. Detailed
+metrics and class recalls are in `qlora_fold0_comparison.json`. This remains one
+fold, not a complete OOF result.
 
 An unmodified official PyPI wheel was added as a private Kaggle dataset. The final
 wheel is bitsandbytes 0.51.0, MIT-licensed, SHA-256
@@ -99,10 +105,16 @@ Therefore no V12+V9 accuracy claim is made.
 The historical V9-C notebook completed its 3-visible-row diagnostic in 352.85
 seconds; that is not a full-size runtime measurement. A separate, private,
 offline, runtime-only notebook for 4,000 official passage texts has been prepared at
-`kaggle/v12_v9_runtime/`. Kaggle rejected its push because the account reached the
-maximum batch GPU session count of two; no runtime result was produced. The 100-,
-1,000- and 6,000-row runs also remain outstanding. The 9-hour runtime budget is not
-certified for V9-C from the current evidence.
+`kaggle/v12_v9_runtime/`. Its initial push was blocked at the account's two-session
+GPU limit; after the QLoRA run exited, the corrected private diagnostic launched as
+`fad1928/llmprint-v12-v9c-runtime-only` completed a 4,000-row runtime-only rehearsal
+on two Tesla T4 GPUs in 16,480 seconds. ATLAS inference took 14,907 seconds and
+dominated runtime. Peak allocated VRAM was 7.95 and 8.71 GiB across the two devices,
+and process RSS was 3.26 GiB. The generated Parquet contained 4,000 unique IDs, the
+expected columns and all 18 labels. Inputs were cyclically sampled from official
+training text, so this run measured no accuracy. The 100-, 1,000- and 6,000-row runs
+remain outstanding. The 9-hour runtime budget is not certified for V9-C from current
+evidence.
 
 ## Decisions
 
@@ -110,10 +122,9 @@ certified for V9-C from the current evidence.
 - Do not promote the frozen Qwen probes, likelihood model, or their fixed ensemble.
 - Do not fuse with V9-C until row-aligned V9 probabilities are available or an
   independent evaluation is constructed.
-- Allow one corrected QLoRA pilot to finish. If it does not start after the current
-  queued run, document the platform blocker rather than making repeated quota-heavy
-  retries.
-- Run the V9-C 4,000-row runtime-only rehearsal only after the QLoRA session exits.
+- Reject this official-only QLoRA recipe. Its held-out fold score is substantially
+  below V5, so do not expand it to five folds or submit it.
+- Keep the 9-hour runtime certification open until a 6,000-row rehearsal is measured.
 - No V12 candidate has qualified for Kaggle submission; no submission was made.
 
 ## Reproduction

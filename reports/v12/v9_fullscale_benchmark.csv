@@ -2,5 +2,5 @@ candidate,rows,stage,seconds,peak_ram_gib,peak_vram_gib,status,evidence,notes
 V9-C,3,complete_notebook,352.85,,,,completed,historical reports/v9/ensemble_runtime.csv,Not a V12 run; hidden submission score exists but server runtime is not exposed
 V9-C,100,,,,,not_run,,No isolated 100-row stage measured
 V9-C,1000,,,,,not_run,,No isolated 1000-row stage measured
-V9-C,4000,,,,,blocked_session_limit,,Private GPU kernel push rejected: maximum batch GPU session count of 2 reached; diagnostic notebook is ready
+V9-C,4000,full_runtime_only,16480.40,3.26,8.89,completed,fad1928/llmprint-v12-v9c-runtime-only completed output manifest,ATLAS inference 14906.76s; two T4 GPUs; cyclic official texts; output schema and 4000 unique IDs validated; no accuracy computed
 V9-C,6000,,,,,not_run,,No 6000-row run; no full-scale throughput evidence
