@@ -1,2 +1,2 @@
 ﻿submission_id,candidate,notebook,version,status,public_balanced_accuracy,description
-59913498,V9-B,fad1928/llmprint-v9b-v7-encoders,1,PENDING,,V7 plus ModernBERT and DeBERTa without ATLAS
+59913498,V9-B,fad1928/llmprint-v9b-v7-encoders,1,COMPLETE,0.607,V7 plus ModernBERT and DeBERTa without ATLAS
