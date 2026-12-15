@@ -1,0 +1,2 @@
+﻿candidate,rows,total_seconds,peak_process_ram_gib,peak_gpu_allocated_gib,status,notes
+V9-B,4000,1589.65,4.03,"3.46;8.71",completed,"Two T4 runtime-only diagnostic; no accuracy computed; output parquet validated"
